@@ -73,3 +73,5 @@ valeurs:
     nom: Établissement (ou employeur déclarant)
   consultation-par-an-et-par-habitant:
     nom: "Consultation par an et par habitant (standardisé)"
+  metre-carre-de-surface-utile-nette-par-poste-de-travail:
+    nom: "Mètre carré de surface utile nette (SUN) par poste de travail"

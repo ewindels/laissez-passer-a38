@@ -27,6 +27,12 @@ valeurs:
     nom: Autorisations d'engagement
   cp:
     nom: Crédits de paiement
+  restes-a-payer:
+    nom: Restes à payer
+    # les engagements non couverts par des paiements au 31 décembre de l'exercice
+  solde-budgetaire:
+    nom: Solde budgétaire
+    # les recettes moins les crédits de paiement d'un compte ; `poste:solde` est le solde d'un impôt
   cout:
     nom: Coût
     # le produit auquel on renonce : une exonération de cotisations, une dépense fiscale

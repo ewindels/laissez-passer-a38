@@ -326,3 +326,15 @@ valeurs:
     motifs:
     - ^nombre annuel des tues( a un mois| a trente jours)? france metropolitaine et departements d outre mer$
     - nombre annuel des tues( a un mois| a trente jours)? france metropolitaine et departements d outre mer$
+  rendement-d-occupation-des-surfaces:
+    nom: Rendement d'occupation des surfaces
+    # l'unité dit la surface : utile nette (SUN), puis utile brute (SUB) ; les deux ne se comparent pas
+    motifs:
+    - ^rendement d occupation des surfaces( nombre de m2 de sun par poste de travail)?$
+  proportion-de-surfaces-de-bureaux-remis-au-domaine-inoccupees-depuis-36-mois-ou-plus:
+    nom: Proportion de surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
+    # en surface ; l'indicateur en valeur comptable est un autre
+    motifs:
+    - ^proportion de surfaces de bureaux remis au domaine inoccupees depuis 36 mois ou plus\b
+    implique:
+      unite: pourcentage
