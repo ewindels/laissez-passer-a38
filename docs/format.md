@@ -322,6 +322,23 @@ guillemet).
 - Une rangée sans montant n'est un groupe que si la rangée suivante est un niveau sous elle.
 - Le rôle (total, sous-total, « dont »), le code (« 03 », « P144 ») et le fait qu'une rangée somme ses enfants
   ne s'écrivent pas : ils se dérivent du libellé et des montants.
+- **Bandes à sous-en-têtes par case (sans colonne de libellés)** : quand un tableau empile plusieurs bandes où
+  chaque case porte son propre libellé au-dessus de son montant sous des en-têtes communs, on garde une seule
+  grille avec les seuls en-têtes communs ; chaque bande de libellés s'écrit en rangée de corps suivie de ses
+  rangées de montants, et les montants superposés s'écrivent sur des rangées consécutives sans `+` (la première
+  colonne portant des montants).
+
+  ```markdown
+  | AE | CP 2019 | CP 2020 |
+  | --- | --- | --- |
+  | Engagements au 31/12/2018 | CP demandés sur AE antérieures<br>CP PLF / CP FDC | Estimation CP 2020 |
+  | 350 | 280 | 70 |
+  |  | 0 |  |
+  | AE nouvelles 2019 | CP demandés sur AE nouvelles<br>CP PLF / CP FDC | Estimation CP 2020 |
+  | 391 | 203 | 136 |
+  |  | 0 |  |
+  | Totaux | 483 | 206 |
+  ```
 
 ### 5.6 Les cellules
 
