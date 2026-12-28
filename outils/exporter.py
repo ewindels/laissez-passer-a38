@@ -25,7 +25,7 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 DEFAUT = RACINE / ".cache" / "a38.sqlite"
 
 _PAGE = re.compile(r"^<!-- p\. (\d+) -->$", re.M)
-_BLOC_ID = re.compile(r'^<!-- (tableau|champs)\b[^>]*\bid=(?:"([^"]+)"|(\S+))', re.M)
+_BLOC_ID = re.compile(r'^<!-- (tableau|figure|encadre|champs)\b[^>]*\bid=(?:"([^"]+)"|(\S+))', re.M)
 
 SCHEMA = """
 CREATE TABLE meta (

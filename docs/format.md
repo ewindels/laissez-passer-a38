@@ -1,19 +1,29 @@
-# Le corpus en Markdown — format v1
+# Le corpus en Markdown — format v2
 
-*Version 1, 24 décembre 2026. Un fichier Markdown par document, qui fait foi. Le lecteur strict est
-`outils/format.py`. L'annexe dit comment ce format a été éprouvé.*
+*Version 2, 28 décembre 2026. Un fichier Markdown par document, qui fait foi. Le lecteur strict est
+`outils/format.py`. L'annexe dit comment la v1 a été éprouvée.*
 
 ## 1. Principe
 
 - **Un document = un fichier `.md`, et il fait foi.** On ne revient jamais au PDF pour le reconstruire : le
   document entre une fois (l'import), puis s'améliore par des modifications du fichier, relues.
-- **Le fichier dit ce que dit la source, pas comment la page était dessinée.** Toute modification doit pouvoir
-  se vérifier en ouvrant la source à la bonne page, sans rien d'autre.
-- **La mise en page se normalise, le texte imprimé ne change pas.** On retire colonnes vides, en-têtes répétés,
-  coupures entre pages. Une erreur de la source va dans `errata` (section 3.2), pas dans le texte.
+- **Verbatim structuré : le texte imprimé ne change pas, la structure se normalise.** Toute modification doit
+  pouvoir se vérifier en ouvrant la source à la bonne page, sans rien d'autre :
+  - *Touchable (structure et composition)* : les conteneurs de blocs (`tableau`, `figure`, `encadre`, `champs`),
+    le rattachement des titres et pieds de tableau/figure à leur bloc, la hiérarchie du plan (`#`), les artefacts
+    purement mécaniques de composition (tableaux coupés entre pages, colonnes vides, en-têtes répétés, césures
+    de fin de ligne, lettrines, puces typographiques converties en `- `), et le retrait du chrome de page
+    répétitif (pieds de page, numéros de page imprimés).
+  - *Intouchable (contenu imprimé)* : les mots, l'orthographe (une erreur sûre de la source va dans `errata`,
+    section 3.2, jamais dans le corps), les nombres et leurs formats (`1 234,5`, `n.d.`, `12 %`), les
+    formulations exactes des titres, unités, sources et notes, la casse imprimée. La normalisation sémantique
+    (unités canoniques, facteurs, grandeurs, périmètres) est le rôle de `points/*.tsv`.
+- **Les balises HTML ne portent que des métadonnées techniques** (`id`, `pages` ou `feuille`/`plage`, `lignes`).
+  Tout texte imprimé sur le PDF vit dans le corps Markdown de sa région, jamais dans un attribut HTML.
 - **Un seul lecteur**, `lire`, sert à la CI pour refuser un fichier et à tous les outils pour le lire. Un
-  fichier qu'il refuse n'entre pas.
-- **Tout le reste est dérivé** (HTML, JSON, Parquet, séries), par des outils qui ne lisent que le Markdown.
+  fichier qu'il refuse n'entre pas. Le mode `--strict` (`lire(texte, strict=True)`) impose en outre toutes les
+  règles v2 sur les fichiers migrés ou nouveaux.
+- **Tout le reste est dérivé** (HTML, JSON, SQLite, séries), par des outils qui ne lisent que le Markdown.
 
 ## 2. Le dépôt
 
@@ -158,19 +168,21 @@ Les blocs se séparent par une ligne vide. Dans l'ordre du document :
 | Bloc | Écriture | Règle |
 | --- | --- | --- |
 | Page | `<!-- p. 12 -->` | Avant le premier bloc de chaque page. Numéro de page du PDF. |
-| Titre courant, pied de page | `<!-- entete-page: Programme 178 -->`, `<!-- pied-page: … -->` | Juste après le marqueur de page. Hors du texte, mais gardé : il porte un contexte (mission, programme de la page). Pas de `--` dans le texte. |
-| Titre | `## Texte` | De `#` à `######`. Le niveau est relatif : seul l'ordre des niveaux compte. Une source qui a plus de six niveaux de titre fond les niveaux en trop dans le sixième (section 9). |
-| Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
-| Liste | `- texte` | Un élément par ligne. |
-| Note | `[^3]: texte` | Le numéro imprimé. |
-| Champs (fiche) | région `<!-- champs id=… -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé** valeur`. `id` obligatoire, unique dans le document (même espace que les tableaux, section 7). |
-| Sommaire | région `<!-- sommaire -->` … `<!-- /sommaire -->` | `- Titre — p. 12`, deux espaces de retrait par niveau. |
+| Titre courant | `<!-- entete-page: Programme 178 -->` | Juste après le marqueur de page, **uniquement** s'il porte un contexte absent du flux (mission, programme de la page). Le chrome répétitif (numéro de page, titre du rapport, URL, pieds de page) est omis. Pas de `--` dans le texte. (`<!-- pied-page: … -->` est obsolète en v2.) |
+| Titre | `## Texte` | De `#` à `######`. Réservé **exclusivement au plan logique** du document (ni page de couverture redondante avec l'en-tête YAML, ni titre de tableau, figure ou encadré). Le niveau est continu (pas de saut de `#` à `###`). Une source qui a plus de six niveaux de titre fond les niveaux en trop dans le sixième (section 9). |
+| Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Les artefacts purement mécaniques (césures de fin de ligne, lettrines) sont recollés. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
+| Liste | `- texte` | Un élément par ligne. Les puces typographiques du PDF (`●`, `❑`, `▪`, `➢`) se convertissent en `- `. |
+| Note de bas de page | `[^3]: texte` | Le numéro imprimé, appelé `[^3]` dans le texte. La portée d'une note est **la page courante** : pas deux définitions `[^n]:` de même numéro sur une même page (signal d'erreur de parsing). |
 | Tableau | région `<!-- tableau … -->` … `<!-- /tableau -->` | Section 5. |
+| Figure / Graphique | région `<!-- figure … -->` … `<!-- /figure -->` | Section 5.7. |
+| Encadré | région `<!-- encadre … -->` … `<!-- /encadre -->` | Section 5.8. |
+| Champs (fiche) | région `<!-- champs id=… [pages=…] -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé** : valeur` (l'ancienne forme `- **Libellé** valeur` reste lue en compatibilité). `id` obligatoire, unique dans le document (même espace que tableaux, figures et encadrés, section 7). |
+| Sommaire | région `<!-- sommaire -->` … `<!-- /sommaire -->` | `- Titre — p. 12`, deux espaces de retrait par niveau. Conservé en tête de document (fusionné en un seul bloc s'il s'étale sur plusieurs pages) : sert de table d'orientation et de contrôle croisé avec les titres `#`. |
 
 Tout autre commentaire HTML est refusé. La provenance d'un passage est sa page et le titre sous lequel il est ;
 un paragraphe n'a pas d'identifiant.
 
-## 5. Les tableaux
+## 5. Les tableaux, figures et encadrés
 
 ### 5.1 Exemple
 
@@ -178,42 +190,57 @@ un paragraphe n'a pas d'identifiant.
 <!-- p. 12 -->
 <!-- entete-page: PLR 2018 Programme 144 -->
 
-##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+<!-- tableau id=p012-t243 pages=12-13 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Unité** : (en euros)
 
-<!-- tableau id=p012-t243 pages=12-13 unite="(en euros)" -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › 2017 | Autorisations d'engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
 | --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
 | 144 – Environnement et prospective de la politique de défense | 1 531 865 350 | 1 443 246 886 | 1 336 042 806 | 1 395 781 759 |
 | + | 1 429 203 446 | 1 435 018 485 | 1 370 203 609 | 1 394 974 330 |
 | › 03 – Recherche et exploitation du renseignement intéressant la sécurité de la France | 324 157 024 | 320 457 661 | 257 457 024 | 309 698 117 |
 | + | 329 538 819 | 375 403 432 | 322 697 040 | 364 985 663 |
 | Total | 11 352 120 900 | … | … | … |
 
-(*) Hors fonds de concours.
+- **Note** : (*) Hors fonds de concours.
+- **Source** : Direction du budget.
 <!-- /tableau -->
 ```
 
-### 5.2 La région
+### 5.2 La région et ses champs fermés
 
 - Elle s'ouvre par `<!-- tableau attributs -->` et se ferme par `<!-- /tableau -->`. Tout ce qui est entre les
   deux appartient au tableau.
-- **Avant la grille** : la légende, un ou plusieurs paragraphes imprimés au-dessus du tableau (le dernier est la
-  légende proprement dite). Sans légende dans la région, le titre juste au-dessus en tient lieu, s'il est sur la
-  même page.
-- **La grille** : une seule, sans ligne vide.
-- **Après la grille** : les notes du tableau, un paragraphe chacune.
+- **Jeu fermé de champs** : tout le texte imprimé rattaché au tableau (hors la grille) s'écrit en champs
+  `- **Clé** : valeur`, avec le texte imprimé **verbatim** après `:` :
+  - **Avant la grille** :
+    - `- **Titre** : …` (0 ou 1 fois) — le titre ou la légende imprimé du tableau (jamais dupliqué en `#` juste au-dessus).
+    - `- **Unité** : …` (0 ou 1 fois) — la mention d'unité imprimée à part (ex. `(en millions d'euros)`), telle qu'imprimée, sans la réécrire ni l'extraire du titre si elle y figure déjà.
+  - **La grille** : une seule, sans ligne vide.
+  - **Après la grille** :
+    - `- **Champ** : …` (0 ou 1 fois) — périmètre géographique, temporel ou populationnel.
+    - `- **Lecture** : …` (0 ou 1 fois) — exemple de lecture imprimé.
+    - `- **Note** : …` (0 à N fois) — notes et renvois de bas de tableau (`(*) …`, `(1) …`, `p : provisoire`, note méthodologique).
+    - `- **Source** : …` (0 ou 1 fois) — source(s) imprimée(s).
+- Toute autre clé de champ, tout champ hors de sa position (avant/après la grille) ou dupliqué (sauf `Note`)
+  est refusé par `outils/format.py`. En mode strict (`--strict`), tout texte libre non rattaché à un champ
+  connu dans `<!-- tableau -->` est également refusé (en mode par défaut, les paragraphes libres v1 hérités
+  restent lus sans dégradation le temps de leur migration).
 
 ### 5.3 Les attributs
+
+Les attributs de `<!-- tableau … -->` sont **strictement techniques** :
 
 | Attribut | Valeur |
 | --- | --- |
 | `id` | Obligatoire, unique dans le document, stable (section 7). |
 | `pages` | `12` ou `12-13` : les pages du PDF où le tableau est imprimé. |
 | `feuille`, `plage` | Pour un tableur, à la place de `pages` : le nom de l'onglet et la plage (`A3:H469`). |
-| `unite` | L'unité telle qu'imprimée (« (en millions d'euros) »). Le code d'unité (« M€ ») vient de `referentiels/`. |
-| `titre` | Un titre que le tableau imprime dans son propre cadre, quand ce n'est ni une légende ni un en-tête. |
 | `lignes` | Quand une rangée imprime plusieurs lignes de montants : les termes de la légende qui dit le sens de chaque ligne, tels qu'imprimés et dans l'ordre, séparés par `\|` (`lignes="Prévision LFI 2025\|Consommation 2025"`, `lignes="2026\|2027\|2028"`). Voir section 5.5. |
+
+Les anciens attributs v1 `unite` et `titre` sont **obsolètes** (remplacés par les champs `- **Unité** : …` et
+`- **Titre** : …` dans le corps de la région) : ils restent lus en compatibilité sur le corpus v1, refusés en
+mode `--strict`, et ne peuvent pas être combinés avec le champ correspondant.
 
 Tout autre attribut est refusé. Une valeur s'écrit entre guillemets dès qu'elle a une espace (`&quot;` pour un
 guillemet).
@@ -312,6 +339,49 @@ guillemet).
   commencerait par ces signes, `<br>` pour un retour à la ligne dans la cellule.
 - Toutes les rangées ont le nombre de cellules de l'en-tête.
 
+### 5.7 Les figures et graphiques (`figure`)
+
+Un graphique, schéma ou carte imprimé dans le PDF vit dans une région `<!-- figure id=… pages=… -->` …
+`<!-- /figure -->` (jamais dans un `<!-- tableau -->` rempli de graduations d'axes).
+
+- **Attributs** : `id` (obligatoire, unique dans le document) et `pages` (ou `feuille`/`plage`), plus `lignes`
+  si la figure comporte une grille à lignes multiples.
+- **Champs** : exactement le même jeu fermé que `tableau` (`- **Titre** : …`, `- **Unité** : …` avant ;
+  `- **Champ** : …`, `- **Lecture** : …`, `- **Note** : …`, `- **Source** : …` après).
+- **Contenu** : facultatif — une grille Markdown si les valeurs des séries sont explicitement étiquetées sur le
+  graphique, ou rien si le graphique ne porte pas de valeurs lisibles (seuls ses champs `Titre`, `Unité`,
+  `Champ`, `Lecture`, `Note`, `Source` sont alors consignés). Tout texte libre non rattaché à un champ connu
+  est refusé.
+
+```markdown
+<!-- figure id=p003-f01 pages=3 -->
+- **Titre** : Graphique 1 – Évolution de la prime mensuelle pour un assuré de référence, entre 2019 et 2021
+- **Unité** : En euros
+
+- **Champ** : Ensemble des assurés de contrats de complémentaire santé hors CMU-C, ACS et C2S, France entière.
+- **Lecture** : En 2019, la prime moyenne d'un assuré de référence ayant souscrit un contrat individuel est de 36 euros à 20 ans.
+- **Source** : DREES, enquête OC 2019 et 2021.
+<!-- /figure -->
+```
+
+### 5.8 Les encadrés (`encadre`)
+
+Un encadré (focus, zoom, point méthodologique, définition) vit dans une région `<!-- encadre id=… pages=… -->`
+… `<!-- /encadre -->`, qui marque explicitement son début et sa fin et l'isole du plan principal (`#`).
+
+- **Attributs** : `id` (obligatoire, unique dans le document) et `pages` (facultatif).
+- **En-tête** : un champ facultatif `- **Titre** : …` en première ligne de la région.
+- **Contenu** : tout bloc normal du flux (paragraphes, listes, sous-titres internes, tableaux, figures, champs,
+  notes propres à l'encadré), sauf un autre encadré ou un sommaire.
+
+```markdown
+<!-- encadre id=p003-e01 pages=3 -->
+- **Titre** : Encadré 1 – L'enquête auprès des organismes offrant une couverture complémentaire santé
+
+L'enquête réalisée par la DREES permet de connaître les principales caractéristiques des organismes…
+<!-- /encadre -->
+```
+
 ## 6. Les tableurs
 
 Un classeur est un document, donc un fichier.
@@ -324,8 +394,9 @@ Un classeur est un document, donc un fichier.
 
 ## 7. Les identifiants de bloc
 
-L'`id` d'un tableau (`p004-t251`) ou d'une région `champs` (`p096-c01`) est un nom, pas une position. Une fois
-écrit, il est figé. Les deux partagent le même espace d'identifiants au sein du document.
+L'`id` d'un tableau (`p004-t251`), d'une figure (`p003-f01`), d'un encadré (`p003-e01`) ou d'une région `champs`
+(`p096-c01`) est un nom, pas une position. Une fois écrit, il est figé. Tous partagent le même espace
+d'identifiants au sein du document.
 
 | Modification | `id` |
 | --- | --- |
@@ -343,15 +414,19 @@ change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
 
 - **Dans un document**, `lire` lève `ErreurFormat` avec le numéro de la ligne, entre autres pour : un en-tête
   YAML mal formé, une clé inconnue ou une clé obligatoire absente, un `id` ou une `serie` mal formés, un `id` dont
-  l'année n'est pas le millésime, une
-  relation ou un identifiant inconnus, un erratum incomplet ; une grille hors d'une région, une région non
-  fermée, un attribut inconnu, un `id` de tableau absent ou employé deux fois, `pages` mal formé ou avec
-  `feuille` ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal formée,
-  un niveau qui saute, un `+` sans rangée au-dessus ; avec `lignes`, moins de deux termes ou un terme répété,
-  aucune colonne des termes, une ligne à montants sans terme dans une rangée de plusieurs lignes, des termes
-  hors d'ordre ou répétés dans une
-  rangée ; un commentaire inconnu ; un caractère de contrôle (sauf la
+  l'année n'est pas le millésime, une relation ou un identifiant inconnus, un erratum incomplet ; une grille hors
+  d'une région, une région non fermée, un attribut inconnu, un `id` de bloc absent ou employé deux fois, `pages`
+  mal formé ou avec `feuille` ; dans `tableau` ou `figure`, un champ inconnu, mal placé (avant/après la grille) ou
+  répété (hors `Note`), ou un attribut obsolète `unite`/`titre` combiné avec son champ ; dans `figure`, du texte
+  libre hors champ connu ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal
+  formée, un niveau qui saute, un `+` sans rangée au-dessus ; avec `lignes`, moins de deux termes ou un terme
+  répété, aucune colonne des termes, une ligne à montants sans terme dans une rangée de plusieurs lignes, des
+  termes hors d'ordre ou répétés dans une rangée ; un commentaire inconnu ; un caractère de contrôle (sauf la
   tabulation), qui n'est que du bruit d'extraction.
+- **En mode strict** (`python3 -m outils.verifier --strict …`, soit `lire(texte, strict=True)`), `lire` refuse en
+  outre les formes v1 obsolètes : texte libre non rattaché à un champ connu dans `<!-- tableau -->`, attributs
+  `unite`/`titre` sur `<!-- tableau -->`, `<!-- pied-page: … -->`, définitions `[^n]:` en doublon sur une même
+  page, et sauts de niveau dans les titres `#`.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
   un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
   éditions d'une série au même millésime ; une relation vers un `id` qui n'existe pas.
