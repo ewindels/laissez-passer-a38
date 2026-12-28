@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-# Pespectives éco_vue d'ensemble
-
 <!-- tableau id=p001-t002 feuille="Pespectives éco_vue d'ensemble" plage=B2:J70 -->
+- **Titre** : Pespectives éco_vue d'ensemble
+
 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2022 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2023 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2024 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › Cumul 2019/2024 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PIB France* | 2,5 | 1,0 | 1,4 | 3,2 |  |  |  |  |

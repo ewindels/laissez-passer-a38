@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-# Sheet1
-
 <!-- tableau id=p001-t001 feuille=Sheet1 plage=A1:S5 -->
+- **Titre** : Sheet1
+
 | annee | montant_prime_pepa | montant_prime_covid | total_montant_primes | nombre_etablissement_prime_pepa | nombre_etablissement_prime_covid | total_etablissement_primes | total_etablissements_actifs | part_etablissements_avec_primes | nombre_individus_prime_pepa | nombre_individus_prime_covid | total_individus_primes | montant_di_pepa | montant_di_prime_covid | montant_di_total_primes | montant_pepa_moyen_par_indiv | mtt_prime_covid_moyen_par_indiv | montant_primes_moyen_par_indiv | taux_de_couverture_des_di |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 5399625504,3 |  | 5399625504,3 | 553698 |  | 553698 | 2149505 | 25,759325984 | 6769325 |  | 6769325 | 5274194762,1 |  | 5274194762,1 | 779,13156217 |  | 779,13156217 | 97,677047379 |

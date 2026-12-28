@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-# Annexe1-Etat_AE-2024
-
 <!-- tableau id=p001-t001 feuille=Annexe1-Etat_AE-2024 plage=A1:N181 -->
+- **Titre** : Annexe1-Etat_AE-2024
+
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_AE_Ouvertes | AE_Consommees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | Action de la France en Europe et dans le monde - 105 | Titre 2 - Dépenses de personnel | 789227766 | -14436636 | 0 | -1690863 | 0 | 0 | 773100267 | 768754525,17 | 0 | 4345741,83 | 0 |
@@ -208,9 +208,9 @@ errata: []
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Autres titres - Autres dépenses | 102679251 | -6911927 | 5790499 | 584429 | 12459085,73 | 0 | 114601337,73 | 107187479,75 | 0 | 1735619,31 | 5678238,67 |
 <!-- /tableau -->
 
-# Annexe1-Etat_AE_CP-2024
-
 <!-- tableau id=p002-t001 feuille=Annexe1-Etat_AE_CP-2024 plage=A1:E34 -->
+- **Titre** : Annexe1-Etat_AE_CP-2024
+
 | Mission | AE_Ouvertes | AE_Consommees | CP_Ouverts | CP_Consommes |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 3397166072,6 | 3302062230,16 | 3374817392,09 | 3288548749,47 |
@@ -248,9 +248,9 @@ errata: []
 | Travail et emploi | 22251368220,03 | 20758821648,98 | 22941726682,19 | 21432093171,83 |
 <!-- /tableau -->
 
-# Annexe1-Etat_CP-2024
-
 <!-- tableau id=p003-t001 feuille=Annexe1-Etat_CP-2024 plage=A1:N185 -->
+- **Titre** : Annexe1-Etat_CP-2024
+
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_CP_Ouverts | Depenses_constatees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | Action de la France en Europe et dans le monde - 105 | Titre 2 - Dépenses de personnel | 789227766 | -14436636 | 0 | -1690863 | 0 | 0 | 773100267 | 768754525,17 | 0 | 4345741,83 | 0 |
@@ -439,9 +439,9 @@ errata: []
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Autres titres - Autres dépenses | 101406586 | -6820932 | 11177840 | 1694351 | 12459085,73 | 0 | 119916930,73 | 107522176,3 | 0 | 0,43 | 12394754 |
 <!-- /tableau -->
 
-# Annexe1-Etat_FDC_ADP-2024
-
 <!-- tableau id=p004-t001 feuille=Annexe1-Etat_FDC_ADP-2024 plage=A1:G96 -->
+- **Titre** : Annexe1-Etat_FDC_ADP-2024
+
 | Mission | Programme | Titre | AE_Previson | AE_Credits_rattaches | CP_Previson | CP_Credits_rattaches |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | Action de la France en Europe et dans le monde - 105 | Autres titres | 5304795 | 27481802,02 | 5304795 | 27481802,02 |
@@ -541,9 +541,9 @@ errata: []
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Autres titres | 8500000 | 12459085,73 | 8500000 | 12459085,73 |
 <!-- /tableau -->
 
-# Annexe1-Etat_Recettes
-
 <!-- tableau id=p005-t001 feuille=Annexe1-Etat_Recettes plage=A1:J792 -->
+- **Titre** : Annexe1-Etat_Recettes
+
 | Niveau hiérarchique de la ligne | Catégorie | Section | Ligne de prévision | Ligne d'exécution | LFI | LFR/LFG | Total des prévisions | Total des recouvrements | Total des recettes** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | Recettes fiscales | 11 - Impôt sur le revenu | 1101 - Impôt sur le revenu |  | 93364477675 | -5196509310 | 88167968365 | 0 | 0 |
@@ -1339,9 +1339,9 @@ errata: []
 | 4 | Fonds de concours et attributions de produits (total) | Fonds de concours et attributions de produits (total) | Fonds de concours et attributions de produits (total) | Fonds de concours et attributions de produits (total) | 7398632983 | 0 | 7398632983 | 8309192572,61 | 8309192572,61 |
 <!-- /tableau -->
 
-# Annexe1-Etat_Titre_Cat-2024
-
 <!-- tableau id=p006-t001 feuille=Annexe1-Etat_Titre_Cat-2024 plage=A1:E870 -->
+- **Titre** : Annexe1-Etat_Titre_Cat-2024
+
 | Mission | Programme | Titre | Categorie | Depenses |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | Action de la France en Europe et dans le monde - 105 | Titre 2 | 21 | 587579920,7 |
@@ -2215,9 +2215,9 @@ errata: []
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Titre 6 | 64 | 1441351,63 |
 <!-- /tableau -->
 
-# Annexe2-Dec_Auto-2024
-
 <!-- tableau id=p007-t001 feuille=Annexe2-Dec_Auto-2024 plage=A1:H13 -->
+- **Titre** : Annexe2-Dec_Auto-2024
+
 | Categorie | Compte | Auto._Initiales | Auto._Complementaires | Total_autorisations | Depenses_constatees | Ouvertures_en_LR | Annulations_en_LR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comptes de commerce | Approvisionnement de l'État et des forces armées en produits pétroliers et énergies alternatives, biens et services complémentaires | 125000000 | 0 | 125000000 | 940222924,25 | 0 | 0 |
@@ -2234,9 +2234,9 @@ errata: []
 | Comptes d’opérations monétaires | Pertes et bénéfices de change | 175000000 | 0 | 175000000 | 25798003,25 | 0 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_AE-2024
-
 <!-- tableau id=p008-t001 feuille=Annexe2-Etat_AE-2024 plage=A1:O39 -->
+- **Titre** : Annexe2-Etat_AE-2024
+
 | Categorie | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_AE_Ouvertes | AE_Consommees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comptes d’affectation spéciale | Contrôle de la circulation et du stationnement routiers | Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières - 754 | Autres titres - Autres dépenses | 666844266 | 0 | 521065968 | 0 | 0 | 0 | 1187910234 | 737115829,8 | 0 | 450794404,2 | 0 |
@@ -2279,9 +2279,9 @@ errata: []
 | Comptes de concours financiers | Prêts et avances à divers services de l'État ou organismes gérant des services publics | Prêts et avances à des services de l'État - 824 | Autres titres - Autres dépenses | 238217124 | -155197191 | 0 | 0 | 0 | 0 | 83019933 | 0 | 0 | 83019933 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_Comptable-2024
-
 <!-- tableau id=p009-t001 feuille=Annexe2-Etat_Comptable-2024 plage=A1:J26 -->
+- **Titre** : Annexe2-Etat_Comptable-2024
+
 | Categorie | Mission | BE_Debit | BE_Credit | OP_Depenses | OP_Recettes | APU_Pertes | APU_Profits | BS_Debit | BS_Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compte d'affectation spéciale | Contrôle de la circulation et du stationnement routiers | 0 | 1130750738,75 | 1818206902,33 | 1876991936,39 | 0 | 0 | 0 | 1189535772,81 |
@@ -2311,9 +2311,9 @@ errata: []
 | Compte d'opérations monétaires | Pertes et bénéfices de change | 133083810,37 | 0 | 25798003,25 | 17770092,91 | 0 | 0 | 141111720,71 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_CP-2024
-
 <!-- tableau id=p010-t001 feuille=Annexe2-Etat_CP-2024 plage=A1:O41 -->
+- **Titre** : Annexe2-Etat_CP-2024
+
 | Categorie | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_CP_Ouverts | Depenses_constatees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comptes d’affectation spéciale | Contrôle de la circulation et du stationnement routiers | Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières - 754 | Autres titres - Autres dépenses | 666844266 | 0 | 521463348 | 0 | 0 | 0 | 1188307614 | 735665421,66 | 0 | 452642192,34 | 0 |
@@ -2358,9 +2358,9 @@ errata: []
 | Comptes de concours financiers | Prêts et avances à divers services de l'État ou organismes gérant des services publics | Prêts et avances à des services de l'État - 824 | Autres titres - Autres dépenses | 238217124 | -155197191 | 0 | 0 | 0 | 0 | 83019933 | 0 | 0 | 83019933 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_Recouvt-2024
-
 <!-- tableau id=p011-t001 feuille=Annexe2-Etat_Recouvt-2024 plage=A1:G472 -->
+- **Titre** : Annexe2-Etat_Recouvt-2024
+
 | Categorie | Compte | Section | Ligne_de_prevision | Ligne_d'execution | Total_des_evaluations | Recouvrements_effectues |
 | --- | --- | --- | --- | --- | --- | --- |
 | Compte d'affectation spéciale | Contrôle de la circulation et du stationnement routiers | Contrôle automatisé - 746 | Amendes perçues par la voie du système de contrôle-sanction automatisé - 74601 | 0 | 339950000 | 0 |
@@ -2836,9 +2836,9 @@ errata: []
 | Compte d'opérations monétaires | Pertes et bénéfices de change | Pertes et bénéfices de change - 953 | Recettes - 95310 | Gains de change sur opérations financières et de trésorerie - 953101 | 0 | 12344007,47 |
 <!-- /tableau -->
 
-# AnnexeSec-Fonc-2024
-
 <!-- tableau id=p012-t001 feuille=AnnexeSec-Fonc-2024 plage=A1:D19 -->
+- **Titre** : AnnexeSec-Fonc-2024
+
 | Rubrique | Categorie_de_depense_ou_de_recette | Libelle_depense_ou_recette | Montant |
 | --- | --- | --- | --- |
 | Dépenses 2024 | 1. Dépenses de fonctionnement | Dépenses de fonctionnement autres que celles de personnel | 42458685037,66 |
@@ -2861,9 +2861,9 @@ errata: []
 | Recettes 2024 | Déficit de la section de fonctionnement | Déficit de la section de fonctionnement | 126251668789,96 |
 <!-- /tableau -->
 
-# AnnexeSec-Invest-2024
-
 <!-- tableau id=p013-t001 feuille=AnnexeSec-Invest-2024 plage=A1:D10 -->
+- **Titre** : AnnexeSec-Invest-2024
+
 | Rubrique | Categorie_de_depense_ou_de_recette | Libelle_depense_ou_recette | Montant_de_l'exercice |
 | --- | --- | --- | --- |
 | Dépenses 2024 | Insuffisance d’autofinancement | Insuffisance d’autofinancement | 126251668789,96 |
@@ -2877,9 +2877,9 @@ errata: []
 | Recettes 2024 | 2. Ressources d'emprunts | Autres ressources de financement | 20686418146,13 |
 <!-- /tableau -->
 
-# BACEA-Bilan-2024
-
 <!-- tableau id=p014-t001 feuille=BACEA-Bilan-2024 plage=A1:I39 -->
+- **Titre** : BACEA-Bilan-2024
+
 | Categorie_du_bilan | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_brut_N | Amortissement_et_depreciations_N | Montant_net_N | Montant_net_N-1 | Montant_net_N-2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actif | ACTIF IMMOBILISE | IMMOBILISATIONS INCORPORELLES | 203 - FRAIS DE RECHERCHE ET DEVELOPPEMENT | 5149650,16 | -5148418,3 | 1231,86 | 1407,84 | 46527,84 |
@@ -2922,9 +2922,9 @@ errata: []
 | Passif | DETTES | COMPTES DE REGULARISATION | PRODUITS CONSTATEES D'AVANCE | 85261506,93 | 0 | 85261506,93 | 82736358,91 | 87919423,04 |
 <!-- /tableau -->
 
-# BACEA-Dev_AEN-2024
-
 <!-- tableau id=p015-t001 feuille=BACEA-Dev_AEN-2024 plage=A1:P14 -->
+- **Titre** : BACEA-Dev_AEN-2024
+
 | Programme | Libelle | AE_Initiales | Ouverture_d'AE_liee_aux_mesures_legislatives_(LFR/LFG) | Annulation_d'AE_liee_aux_mesures_legislatives_(LFR/LFG) | Ouverture_d'AE_liee_aux_mesures_reglementaires | Annulation_d'AE_liee_aux_mesures_reglementaires | Recyclage_d'AE | Fongibilite_asymetrique | Total_des_autorisations_d'engagement_ | Autorisations_consommees_brutes | Retablissement_de_credits | Autorisations_consommees_nettes | Modif_Ouvertures | Modif_Annulations | Autorisations_reportees_a_N+1_ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 613- Soutien aux prestations de l'aviation civile | Titre 2 - Dépenses de personnel | 1341130265 | 0 | -16000000 | 0 | 0 | 0 | -955700 | 1324174565 | 1317887820,82 | -955722,62 | 1316932098,2 | 0 | 7242466,8 | 0 |
@@ -2942,9 +2942,9 @@ errata: []
 | Sans objet | (V) A déduire : Fonds de concours et ADP (****) | 0 | 0 | 0 | 25092568,93 | 0 | 0 | 0 | 25092568,93 | 23812190,54 | 0 | 23812190,54 | 0 | 333954,39 | 946424 |
 <!-- /tableau -->
 
-# BACEA-Dev_CPN-2024
-
 <!-- tableau id=p016-t001 feuille=BACEA-Dev_CPN-2024 plage=A1:O17 -->
+- **Titre** : BACEA-Dev_CPN-2024
+
 | Programme | Libelle | CP_Initiaux | Ouverture_de_CP_liee_aux_mesures_legislatives_(LFR/LFG) | Annulation_de_CP_liee_aux_mesures_legislatives_(LFR/LFG) | Ouverture_de_CP_liee_aux_mesures_reglementaires | Annulation_de_CP_liee_aux_mesures_reglementaires | Fongibilite_asymetrique | Total_des_credits_de_paiements | Depenses_constatees | Retablissement_de_credits | Depenses_nettes | Modif_Ouvertures | Modif_Annulations | Credits_reportes_a_N+1_ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 613- Soutien aux prestations de l'aviation civile | Titre 2 - Dépenses de personnel | 1341130265 | 0 | -16000000 | 0 | 0 | -955700 | 1324174565 | 1317887820,82 | -955722,62 | 1316932098,2 | 0 | 7242466,8 | 0 |
@@ -2965,9 +2965,9 @@ errata: []
 | Sans objet | (IX) A déduire : Fonds de concours et ADP (**) | 0 | 0 | 0 | 44766493,93 | 0 | 0 | 44766493,93 | 29801483,21 | 0 | 29801483,21 | 0 | 645782,72 | 14319228 |
 <!-- /tableau -->
 
-# BACEA-Pres_Bud-2024
-
 <!-- tableau id=p017-t001 feuille=BACEA-Pres_Bud-2024 plage=A1:D22 -->
+- **Titre** : BACEA-Pres_Bud-2024
+
 | Rubrique | Section | Libelle | Montant_de_l'exercice |
 | --- | --- | --- | --- |
 | Dépenses par titre | Activité courante | (a)+(b) Dépenses de personnel (T2) | 1316932098,2 |
@@ -2993,9 +2993,9 @@ errata: []
 | Dette | Trésorerie et dette | Encours de dette au 31/12/2023 (E) | 2392654615,27 |
 <!-- /tableau -->
 
-# BACEA-Recettes-2024
-
 <!-- tableau id=p018-t001 feuille=BACEA-Recettes-2024 plage=A1:I12 -->
+- **Titre** : BACEA-Recettes-2024
+
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedent_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | recettes d’activité | 70.60 | Redevance océanique et redevances pour services terminaux de la circulation aérienne en outre-mer | 45000000 | 2200000 | 47200000 | 51663733,62 | 4463733,62 | 0 |
@@ -3011,9 +3011,9 @@ errata: []
 | Fonds de concours et ADP | Sans objet | (II) A déduire : Fonds de concours et ADP | 0 | 0 | 0 | 23596674,95 | 0 | 0 |
 <!-- /tableau -->
 
-# BACEA-Resultat-2024
-
 <!-- tableau id=p019-t001 feuille=BACEA-Resultat-2024 plage=A1:F64 -->
+- **Titre** : BACEA-Resultat-2024
+
 | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_N | Montant_N-1 | Montant_N-2 |
 | --- | --- | --- | --- | --- | --- |
 | Charges | 60 - ACHATS | 607 - ACHATS DE MARCHANDISES | 96538,1 | 89153,98 | 84287,88 |
@@ -3081,9 +3081,9 @@ errata: []
 | Produits | 78 - REPRISES SUR PROVISIONS ET AMORTISSEMENT | (W) Total de 78 - REPRISES SUR PROVISIONS ET AMORTISSEMENT | 8031539,59 | 8018927,07 | 3519077,98 |
 <!-- /tableau -->
 
-# BAPOIA-Bilan-2024
-
 <!-- tableau id=p020-t001 feuille=BAPOIA-Bilan-2024 plage=A1:H27 -->
+- **Titre** : BAPOIA-Bilan-2024
+
 | Categorie_du_bilan | Poste_comptable | Agregat_comptable | Montant_brut_N | Amortissement_et_depreciations_N | Montant_net_N | Montant_net_N-1 | Montant_net_N-2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actif | ACTIF IMMOBILISE | Immobilisations incorporelles | 118266391,15 | 66127789,84 | 52138601,31 | 51149798,52 | 45011068,8 |
@@ -3114,9 +3114,9 @@ errata: []
 | Situation nette | SITUATION NETTE | Soldes des opérations de l'exercice | Sans objet | Sans objet | 54909032,1 | 53251142,25 | 59900607,47 |
 <!-- /tableau -->
 
-# BAPOIA-CDR-2024
-
 <!-- tableau id=p021-t001 feuille=BAPOIA-CDR-2024 plage=A1:F33 -->
+- **Titre** : BAPOIA-CDR-2024
+
 | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_N | Montant_N-1 | Montant_N-2 |
 | --- | --- | --- | --- | --- | --- |
 | Charges | CHARGES DE FONCTIONNEMENT NETTES | Charges de personnel + 63 (lié dép perso) | 63364013,15 | 63507851,07 | 61843979,47 |
@@ -3153,9 +3153,9 @@ errata: []
 | Produits | PRODUITS REGALIENS NETS | Amendes et autres pénalités | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Pres_Bud-2024
-
 <!-- tableau id=p022-t001 feuille=BAPOIA-Pres_Bud-2024 plage=A1:D20 -->
+- **Titre** : BAPOIA-Pres_Bud-2024
+
 | Rubrique | Section_de_depense_ou_de_recette | Libelle | Montant_de_l'exercice |
 | --- | --- | --- | --- |
 | Dépenses par titre | Activité courante | (a)+(b) Dépenses de personnel (T2) | 63364013,15 |
@@ -3179,9 +3179,9 @@ errata: []
 | Dette | Trésorerie et dette | Encours de dette au 31/12/2022 (E) | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Recettes-2024
-
 <!-- tableau id=p023-t001 feuille=BAPOIA-Recettes-2024 plage=A1:I10 -->
+- **Titre** : BAPOIA-Recettes-2024
+
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedent_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | recettes d'activité | A70103 | Bulletin officiel des annonces des marchés publics | 66300000 | 0 | 66300000 | 69646820,84 | 3346820,84 | 0 |
@@ -3195,9 +3195,9 @@ errata: []
 | Fonds de concours | Sans objet | (IV) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Synt_AE-2024
-
 <!-- tableau id=p024-t001 feuille=BAPOIA-Synt_AE-2024 plage=A1:K13 -->
+- **Titre** : BAPOIA-Synt_AE-2024
+
 | Programme | Libelle | AE_Initiales | Modifications_d'autorisations_d'engagement_liees_aux_mesures_legislatives | Modifications_d'autorisations_d'engagement_liees_aux_mesures_reglementaires | Fongibilite_intertitres | Total_des_autorisations_d'engagement | Autorisations_consommees | Modif_Ouvertures | Modif_Annulations | Autorisations_reportees_a_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 623 - Edition et diffusion | Titre 2 - Dépenses de personnel | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -3214,9 +3214,9 @@ errata: []
 | 624 - Pilotage et ressources humaines | (V) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Synt_CP-2024
-
 <!-- tableau id=p025-t001 feuille=BAPOIA-Synt_CP-2024 plage=A1:M14 -->
+- **Titre** : BAPOIA-Synt_CP-2024
+
 | Programme | Libelle | CP_Initiales | Modifications_de_credits_de_paiement_liees_aux_mesures_legislatives | Modifications_de_credits_de_paiement_liees_aux_mesures_reglementaires | Fongibilite_intertitres | Total_des_credits_de_paiement | Depenses_constatees | Retablissements_de_credits | Depenses_nettes | Modif_Ouvertures | Modif_Annulations | Credits_reportes_a_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 623 - Edition et diffusion | Titre 2 - Dépenses de personnel | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -3234,9 +3234,9 @@ errata: []
 | 624 - Pilotage et ressources humaines | (V) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# ListDepFisc-PLRN-2024
-
 <!-- tableau id=p026-t001 feuille=ListDepFisc-PLRN-2024 plage=A1:O475 -->
+- **Titre** : ListDepFisc-PLRN-2024
+
 | Numero_de_depense_fiscale | Libelle_de_la_depense_fiscale | Impot | Mission_principale | Numero_de_programme_principal | Libelle_de_programme_principal | Mission_subsidiaire_n°1 | Numero_de_programme_subsidiaire_n°1 | Libelle_de_programme_subsidiaire_n°1 | Mission_subsidiaire_n°2 | Numero_de_programme_subsidiaire_n°2 | Libelle_de_programme_subsidiaire_n°2 | Montant_N-1_definitif_(millions) | Montant_N_initial_(millions) | Montant_N_actualise_(millions) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Cotisation sur la valeur ajoutée des entreprises | Cohésion des territoires | 112 | Impulsion et coordination de la politique d'aménagement du territoire | Sans objet | Sans objet | Sans objet | Sans objet | Sans objet | Sans objet | 2 | 1 | 1 |

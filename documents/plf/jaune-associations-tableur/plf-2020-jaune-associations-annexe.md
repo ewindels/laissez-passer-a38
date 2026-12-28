@@ -23,9 +23,9 @@ errata: []
 
 # credits attribués 2018
 
-Crédits attribués au monde associatif en 2018
-
 <!-- tableau id=p001-t003 feuille="credits attribués 2018" plage=A3:P92609 -->
+- **Titre** : Crédits attribués au monde associatif en 2018
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet | Convention | Immatriculation SIREN au 1er janvier 2018 | Etablissement existe au 1er janvier 2018 | Immatriculation SIREN au 31 décembre 2018 | Etablissement existe au 31 décembre 2018 | COG : code département ou pays | COG : code commune ou pays | COG : ville ou pays | Code NAF | Nomenclature juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | 301294831 | 00088 | APSIS EMERGENCE | 3 300,00 | Aide aux victimes d’infractions pénales (augmentation d'activité de +5,3% en 2018 par rapport à 2017), et intervention au bureau d’aide aux victimes de Metz, accompagnant des victimes devant la cour d'appel et d'assises, et devant le tribunal de police (contraventions de 5ème classe). Elle a pérennisé les permanences à l’UMJ de Metz, et au Service Psychiatrique d’Urgence et de Liaison de Mercy | . |  |  |  |  | 57 | 672 | Thionville | 8899A | 9220 |

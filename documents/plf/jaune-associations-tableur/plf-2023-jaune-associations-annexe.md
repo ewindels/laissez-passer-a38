@@ -23,9 +23,9 @@ errata: []
 
 # versements 2021
 
-Crédits attribués au monde associatif en 2021
-
 <!-- tableau id=p001-t003 feuille="versements 2021" plage=A3:Q102622 -->
+- **Titre** : Crédits attribués au monde associatif en 2021
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet 2021 | Convention 2021 | Date de création de l'établissement | Etat administratif | Siège | Répertoire national des associations | Catégorie juridique | COG : code | COG : libellé | Activité | Nomenclature de l'activité | Economie sociale et solidaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | 301294831 | 00088 | APSIS EMERGENCE | 3 850,00 | Transfert direct aux ménages qui transitent par une association |  | 2010-06-22 | Non déterminé | Non |  | 9220 | 57672 | Thionville | 88.99A | NAFRev2 | O |

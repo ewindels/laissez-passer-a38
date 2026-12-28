@@ -23,9 +23,9 @@ errata: []
 
 # versements2019
 
-Crédits attribués au monde associatif en 2019
-
 <!-- tableau id=p001-t003 feuille=versements2019 plage=A3:Q96749 -->
+- **Titre** : Crédits attribués au monde associatif en 2019
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet 2019 | Convention 2019 | Date de création de l'établissement | Etat administratif | Siège | Répertoire national des associations | Catégorie juridique | COG : code | COG : libellé | Activité | Nomenclature de l'activité | Economie sociale et solidaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | 301294831 | 00088 | APSIS EMERGENCE | 3 300,00 | gestion d'un espace de rencontre |  | 2010-06-22 | Actif | Non |  | 9220 | 57672 | Thionville | 88.99A | NAFRev2 | O |

@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-# N°2021-1485
-
 <!-- tableau id=p001-t001 feuille=N°2021-1485 plage=A1:U3 -->
+- **Titre** : N°2021-1485
+
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | 2021 | 2022 | 2023 | 2024 | 2021 | 2022 | 2023 | 2024 | 2021 | 2022 | 2023 | 2024 | Tiers concernés |
@@ -32,9 +32,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1520
-
 <!-- tableau id=p002-t001 feuille=N°2021-1520 plage=A1:U3 -->
+- **Titre** : N°2021-1520
+
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | 2021 | 2022 | 2023 | 2024 | 2021 | 2022 | 2023 | 2024 | 2021 | 2022 | 2023 | 2024 | Tiers concernés |
@@ -43,9 +43,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1549 (LFR (2) 2021)
-
 <!-- tableau id=p003-t001 feuille="N°2021-1549 (LFR (2) 2021)" plage=A1:U3 -->
+- **Titre** : N°2021-1549 (LFR (2) 2021)
+
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | 2021 | 2022 | 2023 | 2024 | 2021 | 2022 | 2023 | 2024 | 2021 | 2022 | 2023 | 2024 | Tiers concernés |
@@ -54,9 +54,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1754 (LFSS 2022)
-
 <!-- tableau id=p004-t001 feuille="N°2021-1754 (LFSS 2022)" plage=A1:U3 -->
+- **Titre** : N°2021-1754 (LFSS 2022)
+
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | 2022 | 2023 | 2024 | 2025 | 2022 | 2023 | 2024 | 2025 | 2022 | 2023 | 2024 | 2025 | Tiers concernés |
@@ -65,9 +65,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1900 (LFI 2022)
-
 <!-- tableau id=p005-t001 feuille="N°2021-1900 (LFI 2022)" plage=A1:U86 -->
+- **Titre** : N°2021-1900 (LFI 2022)
+
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 | LFI 2022 | Sécurisation du champ des prestations de services éligibles au crédit d'impôt en faveur des services à la personne | IR | Article 199 sexdecies du CGI | 110246 | P | - | NC | NC | NC | NC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
@@ -158,9 +158,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2022-217
-
 <!-- tableau id=p006-t001 feuille=N°2022-217 plage=A1:U9 -->
+- **Titre** : N°2022-217
+
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 34 | Loi relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l'action publique locale | Possibillité pour les EPT de certains bassins hydrographiques (à préciser par décret), à titre expérimental et pour une durée de 5 ans, de remplacer, en tout ou partie, la contribution budgétaire des communes ou des EPCI à fiscalité propre membres dudit établissement par un produit de contributions fiscalisées assises sur le produit de la TH, des TF et de la CFE, en vue de financer la gestion des milieux aquatiques et la prévention des inondations (similaire à la taxe GEMAPI) | DIV |  |  | T | 2028 | 0 | 0 | 0 | 0 | 0 | \+NC | \+NC | \+NC | 0 | 0 | 0 | 0 |  |
@@ -174,9 +174,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2022-229
-
 <!-- tableau id=p007-t001 feuille=N°2022-229 plage=A1:U3 -->
+- **Titre** : N°2022-229
+
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | 2022 | 2023 | 2024 | 2025 | 2022 | 2023 | 2024 | 2025 | 2022 | 2023 | 2024 | 2025 | Tiers concernés |
@@ -185,9 +185,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2022-269
-
 <!-- tableau id=p008-t001 feuille=N°2022-269 plage=A1:W4 -->
+- **Titre** : N°2022-269
+
 | Article | Texte | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Loi ratifiant les ordonnances prises sur le fondement de l'article 13 de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d'Alsace (CEA) | 1 | LOI n° 2022-269 du 28 février 2022 ratifiant les ordonnances prises sur le fondement de l'article 13 de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d'Alsace | Ratification de l'ordonnance n°2021-659 du 26 mai 2021 relative aux modalités d'instauration d'une taxe sur le transport routier de marchandises recourant à certaines voies du domaine public routier de la CEA | DIV |  |  |  |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | \+NC | 0 | 0 | 0 | 0 |  |
@@ -196,9 +196,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2022-1157 (LFR 2022)
-
 <!-- tableau id=p009-t001 feuille="N°2022-1157 (LFR 2022)" plage=A1:U18 -->
+- **Titre** : N°2022-1157 (LFR 2022)
+
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | LFR 2022 | Majoration de la limite d'exonération des titres-restaurants émis du 1er septembre au 31 décembre 2022, et du plafond des indemnités de frais professionnels de repas. | IR | Article 81-19° du CGI | 120111 | T | 2022 | -6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
@@ -221,9 +221,9 @@ errata: []
 
 * P : Permanente / T : Temporaire
 
-# N°2022-1158 (MUPPA)
-
 <!-- tableau id=p010-t001 feuille="N°2022-1158 (MUPPA)" plage=A1:U3 -->
+- **Titre** : N°2022-1158 (MUPPA)
+
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | 2022 | 2023 | 2024 | 2025 | 2022 | 2023 | 2024 | 2025 | 2022 | 2023 | 2024 | 2025 | Tiers concernés |

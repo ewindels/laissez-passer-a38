@@ -1449,9 +1449,9 @@ Une création ou supression postérieure au V&M précédent est indiquée par la
 | Autres droits | Composantes de la taxe générale sur les activités polluantes | Exonérations | 990301 | Exonération des réceptions de déchets non dangereux par les installations de co-incinération | 2018 |  | Non borné | Non borné |  |  |  |
 <!-- /tableau -->
 
-# Bénéficiaires
-
 <!-- tableau id=p004-t001 feuille=Bénéficiaires plage=A1:G467 -->
+- **Titre** : Bénéficiaires
+
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Bénéficaire › Nature | Bénéficaire › Nombre |
 | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Entreprises | 2 350 |
@@ -1921,9 +1921,9 @@ Une création ou supression postérieure au V&M précédent est indiquée par la
 | Autres droits | Composantes de la taxe générale sur les activités polluantes | Exonérations | 990301 | Exonération des réceptions de déchets non dangereux par les installations de co-incinération | Entreprises | 5 |
 <!-- /tableau -->
 
-# Méthodologie
-
 <!-- tableau id=p005-t001 feuille=Méthodologie plage=A1:H467 -->
+- **Titre** : Méthodologie
+
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Fiabilité du réalisé | Méthode de chiffrage | Changement de méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales |  |
@@ -2393,9 +2393,9 @@ Une création ou supression postérieure au V&M précédent est indiquée par la
 | Autres droits | Composantes de la taxe générale sur les activités polluantes | Exonérations | 990301 | Exonération des réceptions de déchets non dangereux par les installations de co-incinération | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales | x |
 <!-- /tableau -->
 
-# Références juridiques
-
 <!-- tableau id=p006-t001 feuille="Références juridiques" plage=A1:H467 -->
+- **Titre** : Références juridiques
+
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Norme fiscale de référence | Référence juridique › Code | Référence juridique › Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Absence d'exonération | code général des impôts | # 1465 A, 1586 nonies-III |

@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-# Crédits attribués
-
 <!-- tableau id=p001-t001 feuille="Crédits attribués" plage=A1:L113491 -->
+- **Titre** : Crédits attribués
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet 2023 | Convention 2022 | Date de création de l'établissement | Etat administratif | Catégorie juridique | COG : code | COG : libellé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | 382778009 | 00037 | INSTITUT RELATIONS INT  STRATEGIQUES | 50 000,00 | Recherches et études sur les relations internationales | Oui | 1998-07-15 | Actif | 9220 | 75111 | Paris 11e Arrondissement |

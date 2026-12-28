@@ -43,9 +43,9 @@ Base imposable : quantité de produits relevant du régime fiscal considéré, e
 
 (3) Le tableur ne présente pas les données suivantes : - celles relatives à l'énergie consommée pour les besoins de la production d'énergie (par exemple, le gaz naturel brûlé pour produire de l'électricité). Ces données correspondent à un régime fiscal d'exonération qui ne fait pas l'objet de déclarations systématiques et sont dénuées de pertinence (les données déclarées sont inférieures d'un facteur 2 à 3 aux données réelles) ; - celles relatives aux produits énergétiques pour des usages non énergétiques (chimie...), qui ne sont pas brûlés et ne font pas non plus l'objet de déclarations systématiques ; - celles relatives à des remboursements de taxes dont le motif a été renseigné de manière trop imprécise pour pouvoir déterminer le régime fiscal auxquels ils se rapportent (montant annuel inférieur à 5 M€) ; - celles relatives aux remboursements de TICFE et de TICGN, qui n'ont pu être consolidées pour le présent exercice.
 
-# open data PLF 2025
-
 <!-- tableau id=p002-t001 feuille="open data PLF 2025" plage=A1:R79 -->
+- **Titre** : open data PLF 2025
+
 | Dénomination | Références CIBS | Dépense fiscale | Catégorie fiscale | Modalité d'application | Unité de perception (UdP) | Niveau de taxation 2019 (UdP) | Niveau de taxation 2020 (UdP) | Niveau de taxation 2021 (UdP) | Niveau de taxation 2022 (UdP) | Niveau de taxation 2023 (UdP) | Base imposable 2019 (UdP) | Base imposable 2020 (UdP) | Base imposable 2021 (UdP) | Base imposable 2022 (UdP) | Base imposable 2023 (UdP) | PCI forfaitaire (MWh/UdP) | Niveau de taxation en 2023 (€/MWh- €/MWh PCs pour les gaz naturels) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aviation commerciale | L. 312-48, L.312-58 | NON | Carburéacteurs (carburant) | Directe | hL | 0 | 0 | 0 | 0 | 0 | 90 933 975 | 45 282 384 | 48 961 670 | 73 102 141 | 86 007 974 | 0,944 | 0,00 |

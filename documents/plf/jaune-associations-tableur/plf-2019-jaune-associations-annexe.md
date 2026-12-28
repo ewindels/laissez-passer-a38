@@ -25,11 +25,11 @@ errata: []
 
 Projet de loi de finances 2019 - Rapport sur l'effort financier de l'Etat en faveur des associations
 
-Liste des associations subventionées en 2017
-
 Les explications permettant une lecture correcte sont disponibles en partie 4 du rapport
 
 <!-- tableau id=p001-t005 feuille=subvention2017_final plage=A5:R70073 -->
+- **Titre** : Liste des associations subventionées en 2017
+
 | Programme (2017) | SIREN | NIC | Dénomination | Montant | Objet 2017 | Parlementaire 2017 | Réserve 2017 | Convention 2017 | Immatriculation SIREN au 1er janvier 2017 | Etablissement existe au 1er janvier 2017 | Immatriculation SIREN au 31 décembre 2017 | Etablissement existe au 31 décembre 2017 | COG : code département | COG : code commune | COG : ville ou pays | Code NAF | Nomenclature juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | 419367909 | 00035 | COMITE CONTRE L' ESCLAVAGE MODERNE | 35 000,00 | Prise en charge pluridisciplinaire des victimes de la traite des êtres humains à des fins d'exploitation par le travail en milieu domestique et en très petites entreprises (bâtiment, restauration, exploitations agricoles…), et actions de sensibilisation et de plaidoyer. En 2017, le CCEM a reçu 344 signalements, et a accompagné 170 personnes dont 35 nouvelles prises en charge, et leur a apporté un soutien socio-éducatif, juridique, administratif et psychologique. 73% des personnes accueillies ont été des femmes ou des jeunes filles en situation de servitude domestique. En 2017, elle a assuré 31 formations auprès de 1 425 personnes, et une campagne nationale d'affichage (4 000 espaces) |  |  |  |  |  |  |  | 75 | 111 | Paris 11 | 9499Z | 9220 |

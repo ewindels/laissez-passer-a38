@@ -379,8 +379,10 @@ L'enquête réalisée par la DREES permet de connaître les principales caracté
 
 Un classeur est un document, donc un fichier.
 
-- Chaque onglet commence par un titre à son nom, au plus haut niveau du document, suivi de ses régions de
-  tableau.
+- Un onglet réduit à un seul tableau, que rien d'autre n'intitule, donne son nom au tableau : `- **Titre** : …`,
+  sans titre `#`.
+- Tout autre onglet (plusieurs tableaux, du texte avant le tableau, ou un tableau qui a son propre titre) commence
+  par un titre `#` à son nom, au plus haut niveau du document. Le nom n'est alors pas répété en `Titre`.
 - Une région porte `feuille` et `plage` au lieu de `pages`. Il n'y a pas de marqueur de page.
 - Une cellule porte la valeur enregistrée dans le classeur, pas son affichage arrondi.
 - Les rangées et colonnes masquées ne sont pas écrites.
