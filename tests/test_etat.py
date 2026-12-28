@@ -106,5 +106,42 @@ class TestEtat(unittest.TestCase):
         self.assertEqual(etat.detecteurs_document({"doc-ok": md_ok}), [])
 
 
+    def test_detecteurs_gabarit_budgetaire(self):
+        def trouves(md):
+            return {(a["controle"], a.get("page") or a.get("tableau")) for a in etat.detecteurs_document({"plf-x": md})}
+
+        tete = '---\nid: plf-x\ntitre: "Projet annuel de performances : mission Pensions"\n---\n\n'
+        grille = "<!-- tableau id=p002-t01 pages=2 -->\n{}\n| --- | --- |\n| x | 1 |\n<!-- /tableau -->\n\n"
+        faux = (
+            tete + "<!-- p. 1 -->\n\n# 2019\n\n## PROJET ANNUEL DE PERFORMANCES\n\n## PENSIONS\n\n"
+            "<!-- p. 2 -->\n<!-- entete-page: 2 Pensions PLF 2019 -->\n\n"
+            + grille.format("| Programme | Crédits › Autorisations d’engagement Crédits de paiement |")
+            + "(+ : excédent ;   - : charge)\n\n"
+            "<!-- p. 3 -->\n<!-- entete-page: PLF 2019 Pensions 3 -->\n\nTotaux 483 000 000 206 000 000 0\n\n"
+            "<!-- p. 4 -->\n<!-- entete-page: 4 Pensions PLF 2019 -->\n\nACTION N° 11 58,6 %\n"
+        )
+        self.assertEqual(
+            trouves(faux),
+            {
+                ("couverture-en-titres", 1),
+                ("folio-en-entete", 2),
+                ("legende-dans-en-tete", "p002-t01"),
+                ("pied-de-tableau-hors-bloc", "p002-t01"),
+                ("total-hors-tableau", 3),
+                ("action-en-texte", 4),
+            },
+        )
+        # Un numéro de programme ne suit pas les pages ; une phrase n'est ni un total ni une action.
+        juste = (
+            tete + "<!-- p. 1 -->\n\nPENSIONS\n\n"
+            "<!-- p. 2 -->\n<!-- entete-page: Programme 178 -->\n\n"
+            + grille.format("| Autorisations d’engagement | Crédits de paiement |")
+            + "<!-- p. 3 -->\n<!-- entete-page: Programme 178 -->\n\nTotal des crédits : 483 000 000 euros.\n\n"
+            "<!-- p. 4 -->\n<!-- entete-page: Programme 178 -->\n\n# ACTION N° 11 58,6 %\n\n"
+            "L'action n° 11 porte 58,6 % des crédits.\n"
+        )
+        self.assertEqual(trouves(juste), set())
+
+
 if __name__ == "__main__":
     unittest.main()

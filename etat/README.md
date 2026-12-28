@@ -43,11 +43,16 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | `rangee-coupee` | un libellé ou une cellule de texte qui continue sur la rangée suivante |
 | `sous-code-sans-niveau` | une sous-action (« 04-60 ») au niveau de son action (« 04 ») |
 | `sommaire-en-tableau` | un sommaire (« intitulé \| page ») écrit en tableau |
+| `total-hors-tableau` | la rangée « Total » ou « Totaux » d'un tableau lue en paragraphe, avec ses montants |
+| `legende-dans-en-tete` | « Autorisations d'engagement » et « Crédits de paiement » fondus dans un seul en-tête de colonne : une légende de lignes (`docs/format.md`, § 5.5) ou deux colonnes |
+| `action-en-texte` | l'intitulé « ACTION N° 11 58,6 % » des PAP lu en paragraphe au lieu d'un titre |
+| `folio-en-entete` | le numéro de page imprimé gardé dans `entete-page`, sur au moins trois pages (une anomalie par document) |
+| `couverture-en-titres` | une page 1 faite seulement de titres `#`, trois au moins, qui redisent l'en-tête YAML (`docs/format.md`, § 4) |
 | `titre-courant-en-texte` | le titre courant et le numéro de page lus en paragraphes, en tête d'au moins trois pages (une anomalie par document) |
 | `suivi-cp-en-grille` | le formulaire « Suivi des crédits de paiement » des PAP et RAP lu en grille |
 | `suivi-cp-bandeau-fondu` | le bandeau « AUTORISATIONS D'ENGAGEMENT » de ce formulaire fondu dans un libellé |
 | `masse-salariale-en-texte` | le haut du tableau de la masse salariale des PAP lu en paragraphe |
 | `tableau-texte-non-type` | du texte libre hors champ connu (`Titre`, `Unité`, `Champ`, `Lecture`, `Note`, `Source`) dans une région `tableau` |
-| `pied-de-tableau-hors-bloc` | un paragraphe `Source :`, `Champ :`, `Lecture :` ou `Note :` flottant juste après `<!-- /tableau -->` |
+| `pied-de-tableau-hors-bloc` | un paragraphe `Source :`, `Champ :`, `Lecture :`, `Note :` ou « (+ : excédent ; - : charge) » flottant juste après `<!-- /tableau -->` |
 | `note-en-double-page` | deux définitions `[^n]:` de même numéro sur une même page |
 | `saut-niveau-titre` | un titre `#` qui saute un niveau par rapport au précédent (`#` → `###`) |
