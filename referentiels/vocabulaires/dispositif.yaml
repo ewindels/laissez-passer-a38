@@ -591,6 +591,11 @@ valeurs:
     nom: "Indemnités de rupture conventionnelle (exemption d'assiette)"
     motifs:
     - ^indemnites de rupture conventionnelle\b
+  prime-exceptionnelle-de-pouvoir-d-achat:
+    nom: "Prime exceptionnelle de pouvoir d'achat (PEPA, décembre 2018 à mars 2022)"
+    # la PPV la remplace en juillet 2022
+    motifs:
+    - ^prime exceptionnelle de pouvoir d achat\b
   prime-de-partage-de-la-valeur:
     nom: "Prime de partage de la valeur (PPV)"
     motifs:

@@ -14,7 +14,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 27
+    tableau: p027-t206
+    cellule: ["2020", "Montant moyen de PEPA par bénéficiaire"]
+    imprime: "66 €"
+    correct: "616 €"
+    motif: "un chiffre oublié : 3,21 Md€ pour 5 214 619 bénéficiaires font 616 €"
 ---
 
 <!-- p. 1 -->
