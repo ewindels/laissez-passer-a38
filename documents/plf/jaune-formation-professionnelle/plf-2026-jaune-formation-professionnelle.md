@@ -2012,11 +2012,9 @@ Au 4 mars 2025, sur la base des dépenses observées à fin février 2025 et ave
 <!-- tableau id=p097-t511 pages=97 -->
 Dépenses annuelles CPF en Md€
 
-| 2020 | 2021 | Réalisé › 2022 | 2023 | 2024 | Prévision › 2025 | Prévision › 2025 | Prévision › 2025 | Prévision › 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1,130 | 2,580 | 2,400 | 1,930 | 2,040 | 1,850 |  | 1,900 |  |
-|  |  |  |  |  |  | Hypothèse |  | Hypothèse |
-|  |  |  |  |  |  | basse |  | haute |
+| Réalisé › 2020 | Réalisé › 2021 | Réalisé › 2022 | Réalisé › 2023 | Réalisé › 2024 | Prévision › 2025 › Hypothèse basse | Prévision › 2025 › Hypothèse haute |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1,130 | 2,580 | 2,400 | 1,930 | 2,040 | 1,850 | 1,900 |
 <!-- /tableau -->
 
 [^27]: 27 La loi de finances 2025 a fait évoluer, à compter du 16 février 2025, l’éligibilité des actions de formation à la création et reprise d'entreprise (ACRE) au Compte personnel de formation. Désormais, dans ce domaine, seules les formations menant à une certification enregistrée au Répertoire National des Certifications Professionnelles (RNCP) ou au Répertoire Spécifique (RS), sont éligibles au Compte personnel de formation (CPF), et donc financées par ce biais.
@@ -3389,11 +3387,43 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 
 Pour accompagner la montée en charge du dispositif, plusieurs mesures visant la régulation des usages de la plateforme et l’amélioration de la qualité de l’offre de formation sur Mon Compte Formation ont été mises en place en 2024, en continuité avec celles initiées en 2022 et 2023. Par ailleurs, au cours de l’année 2024, la Caisse des Dépôts a poursuivi ses efforts pour doter Mon Compte Formation de nouveaux services et fonctionnalités qui sont notamment venus faciliter la co-construction des parcours de formation entre les employeurs et leurs salariés et enrichir les Passeports de compétences et de prévention. Le niveau global de dossiers CPF en 2024 apparait relativement stable par rapport à l’année 2023. Jusqu’alors, le nombre de dossiers avait tendance à diminuer au fil des ans notamment sous l’effet de différentes mesures de régulation : 2 millions de dossiers en 2021, 1,8 million en 2022 et 1,3 million en 2023. Deux formations sur trois ont été réalisées par des actifs occupés (salariés, travailleurs indépendants, etc.) et une formation sur trois par un demandeur d’emploi. L’augmentation globale du nombre de dossiers est soutenue par les demandeurs d’emploi dont le volume de dossiers a progressé de 15 % en 2024 quand celui des actifs occupés a diminué de 1 %, sous l’effet combiné de la mise en place de la participation forfaitaire obligatoire et de la part structurante des permis également pour les demandeurs d’emploi.
 
+<!-- tableau id=p153-t428 pages=153 -->
+Volume de dossiers CPF souscrits en 2024 selon le type de bénéficiaires
+
+|  | 2024 |
+| --- | --- |
+| Demandeurs d'emploi | 472 000 |
+| Actifs occupés | 914 900 |
+| Total | 1 386 900 |
+<!-- /tableau -->
+
 En réalité, le niveau global de la consommation 2024 cache des évolutions très contrastées, voire opposées, entre le premier et le second semestre de l’année. En effet, alors que l’année 2023 n’avait pas connu de mesures règlementaires significatives concernant le CPF, l’année 2024 a été marquée au cours du premier semestre par deux évolutions majeures qui ont impacté la consommation : d’une part, l’ouverture au financement CPF des formations au permis moto (A2) et, d’autre part, la mise en place en mai 2024 de la participation financière obligatoire
 
 <!-- p. 154 -->
 
 (PFO)45.
+
+<!-- tableau id=p154-t112 pages=154 -->
+Principales caractéristiques des bénéficiaires du CPF en 2024
+
+| 2024 | Ensemble | Demandeurs d’emploi | Actifs occupés |
+| --- | --- | --- | --- |
+| Nombre de formations souscrites | 1 386 900 | 472 000 | 914 900 |
+| Sexe |  |  |  |
+| › Femme | 45,9 % | 46,4 % | 45,6 % |
+| › Homme | 54,1 % | 53,6 % | 54,4 % |
+| Tranche d’âge |  |  |  |
+| › Moins de 25 ans | 12,4 % | 12,6 % | 12,2 % |
+| › 25 à 39 ans | 47,5 % | 49,2 % | 46,6 % |
+| › 40 à 49 ans | 22,1 % | 21,1 % | 22,5 % |
+| › 50 ans et plus | 18,1 % | 17,1 % | 18,7 % |
+| Diplôme |  |  |  |
+| › Préqualification / BEPC / sans diplôme | 14,2 % | 17,0 % | 12,8 % |
+| › CAP, BEP | 21,2 % | 24,8 % | 19,4 % |
+| › Bac ou brevet pro. | 22,7 % | 23,5 % | 22,2 % |
+| › Bac + 2 ou supérieur | 40,4 % | 33,0 % | 44,2 % |
+| › Non renseigné | 1,4 % | 1,7 % | 1,3 % |
+<!-- /tableau -->
 
 Source :  Caisse des dépôts et consignations rapport MCF 2024 Parmi les personnes ayant suivi une formation, les demandeurs d’emploi représentent un utilisateur sur trois et sont en moyenne plus jeunes et moins diplômés que les actifs occupés. En 2024, 54 % des bénéficiaires du CPF sont des hommes, chiffre en progression de 3 points par rapport à 2023, du fait notamment de la proportion significative de 80 % d’hommes parmi les acheteurs du permis moto (A2) (81 %). L’âge moyen des bénéficiaires du CPF est de 38,8 ans, soit une donnée relativement stable par rapport à 2023. Parmi les utilisateurs, 60 % sont âgés de moins de 40 ans dont près de la moitié entre 25 et 39 ans. Le nombre d’entrants en formation de plus de 50 ans représente quant à lui 18 %. Les demandeurs d’emploi, qui représentent un utilisateur sur trois, sont en moyenne plus jeunes et moins diplômés que les actifs occupés. En 2024, le coût moyen des formations souscrites était de 1 590 € pour 66 heures de formation en moyenne, ce qui représente une augmentation de 2 % du coût et de 5 heures de la durée par rapport à 2023. Ces évolutions découlent principalement de l’effet de l’exonération de la participation forfaitaire obligatoire des demandeurs d’emploi, dont la part relative augmente. En effet, les formations suivies par les demandeurs d’emploi sont en moyenne plus longues que celles suivies par les actifs occupés (92 heures contre 53 heures).  En outre, le coût moyen des formations suivies par les demandeurs d’emploi a augmenté de 100 € entre 2023 et 2024. Bien que le coût des formations suivies par les demandeurs d’emploi soit moins élevé que celui des formations suivies par les actifs occupés (1 530 € contre 1 620 €), cela contribue à faire progresser le coût moyen de l’ensemble des formations.
 

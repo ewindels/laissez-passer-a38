@@ -20332,15 +20332,42 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 <!-- tableau id=p435-t210 pages=435 -->
 Figure 8.1-1 : Durées travaillées en 2018 (hors enseignants)
 
-|  | Durée annuelle effective (en heures) | Durée habituelle hebdomadaire (en heures) | Part des agents/salariés à temps partiel (en %) |
-| --- | --- | --- | --- |
-|  | Temps Temps plein partiel | Temps Temps partiel plein |  |
-| › onction publique (hors enseignants (1)) FPE FPT FPH | 1 640 1 025 1 728 1 027 1 596 995 1 598 1 092 | 39,3 25,7 41,2 26,7 38,4 24,2 38,4 28,0 | 20,8 13,9 25,1 21,2 |
-| ›› exe Femme Homme | 1 591 1 037 1 702 948 | 38,7 26,3 40,1 21,9 | 28,7 7,5 |
-| ››› atégorie socioprofessionnelle Cadres et professions intellectuelles supérieures Professions intermédiaires Employés et ouvriers | 1 839 976 1 578 1 058 1 610 1 016 | 43,4 25,1 38,2 26,1 38,6 25,5 | 13,6 23,5 21,3 |
-| ›››› atut Fonctionnaires Contractuels Autres statuts (2) | 1 608 1 130 1 626 897 2 378 1 034 | 38,9 28,4 38,3 22,2 52,7 26,7 | 15,8 34,4 17,1 |
-| ›››› mille de métiers (3) Action sociale Administration Bâtiment, travaux publics Entretien et maintenance Espaces verts, paysages Finances publiques Éducation, formation et recherche (hors enseignants) Justice Sécurité et défense Services à la personne Soins Sport et loisirs, animation, culture Technique, informatique, transports | 1 489 1 166 1 641 1 083 1 596 1 061 1 496 973 1 586 1 330 1 652 1 256 1 678 818 1 990 658 1 808 992 1 825 1 121 1 615 1 074 1 492 867 1 663 1 117 | 38,0 28,3 38,8 26,8 37,2 23,9 37,0 24,8 36,5 25,8 38,8 31,3 41,1 22,9 47,6 26,6 43,1 24,1 42,8 26,8 39,0 27,3 36,0 20,0 38,7 26,9 | 23,1 17,8 12,1 27,2 7,2 14,6 26,4 11,9 2,6 22,6 27,0 40,8 9,6 |
-| ››› ecteur privé (4) De 1 à 9 salariés De 10 à 49 salariés De 50 à 500 salariés 500 salariés ou plus | 1 708 981 1 690 998 1 696 1 035 1 701 1 066 1 719 1 171 | 39,2 22,7 38,3 22,4 38,9 24,0 39,3 25,3 40,0 28,0 | 18,1 22,9 16,5 12,9 9,1 |
+|  | Durée annuelle effective (en heures) › Temps plein | Durée annuelle effective (en heures) › Temps partiel | Durée habituelle hebdomadaire (en heures) › Temps plein | Durée habituelle hebdomadaire (en heures) › Temps partiel | Part des agents/salariés à temps partiel (en %) |
+| --- | --- | --- | --- | --- | --- |
+| Fonction publique (hors enseignants (1)) | 1 640 | 1 025 | 39,3 | 25,7 | 20,8 |
+| › FPE | 1 728 | 1 027 | 41,2 | 26,7 | 13,9 |
+| › FPT | 1 596 | 995 | 38,4 | 24,2 | 25,1 |
+| › FPH | 1 598 | 1 092 | 38,4 | 28,0 | 21,2 |
+| Sexe |  |  |  |  |  |
+| › Femme | 1 591 | 1 037 | 38,7 | 26,3 | 28,7 |
+| › Homme | 1 702 | 948 | 40,1 | 21,9 | 7,5 |
+| Catégorie socioprofessionnelle |  |  |  |  |  |
+| › Cadres et professions intellectuelles supérieures | 1 839 | 976 | 43,4 | 25,1 | 13,6 |
+| › Professions intermédiaires | 1 578 | 1 058 | 38,2 | 26,1 | 23,5 |
+| › Employés et ouvriers | 1 610 | 1 016 | 38,6 | 25,5 | 21,3 |
+| Statut |  |  |  |  |  |
+| › Fonctionnaires | 1 608 | 1 130 | 38,9 | 28,4 | 15,8 |
+| › Contractuels | 1 626 | 897 | 38,3 | 22,2 | 34,4 |
+| › Autres statuts (2) | 2 378 | 1 034 | 52,7 | 26,7 | 17,1 |
+| Famille de métiers (3) |  |  |  |  |  |
+| › Action sociale | 1 489 | 1 166 | 38,0 | 28,3 | 23,1 |
+| › Administration | 1 641 | 1 083 | 38,8 | 26,8 | 17,8 |
+| › Bâtiment, travaux publics | 1 596 | 1 061 | 37,2 | 23,9 | 12,1 |
+| › Entretien et maintenance | 1 496 | 973 | 37,0 | 24,8 | 27,2 |
+| › Espaces verts, paysages | 1 586 | 1 330 | 36,5 | 25,8 | 7,2 |
+| › Finances publiques | 1 652 | 1 256 | 38,8 | 31,3 | 14,6 |
+| › Éducation, formation et recherche (hors enseignants) | 1 678 | 818 | 41,1 | 22,9 | 26,4 |
+| › Justice | 1 990 | 658 | 47,6 | 26,6 | 11,9 |
+| › Sécurité et défense | 1 808 | 992 | 43,1 | 24,1 | 2,6 |
+| › Services à la personne | 1 825 | 1 121 | 42,8 | 26,8 | 22,6 |
+| › Soins | 1 615 | 1 074 | 39,0 | 27,3 | 27,0 |
+| › Sport et loisirs, animation, culture | 1 492 | 867 | 36,0 | 20,0 | 40,8 |
+| › Technique, informatique, transports | 1 663 | 1 117 | 38,7 | 26,9 | 9,6 |
+| Secteur privé (4) | 1 708 | 981 | 39,2 | 22,7 | 18,1 |
+| › De 1 à 9 salariés | 1 690 | 998 | 38,3 | 22,4 | 22,9 |
+| › De 10 à 49 salariés | 1 696 | 1 035 | 38,9 | 24,0 | 16,5 |
+| › De 50 à 500 salariés | 1 701 | 1 066 | 39,3 | 25,3 | 12,9 |
+| › 500 salariés ou plus | 1 719 | 1 171 | 40,0 | 28,0 | 9,1 |
 <!-- /tableau -->
 
 Source : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi. Champ : France entière (hors Mayotte), salariés. Hors bénéficiaires de contrats aidés. Note : La durée annuelle effective inclut toutes les heures travaillées dans l’emploi principal lors d’une semaine de référence, y compris les heures supplémentaires rémunérées ou non, et exclut les heures non travaillées pour cause de congés annuels, jours fériés, maladie, accident, maternité, paternité, chômage partiel, formation, grève. La durée habituelle hebdomadaire ne préjuge pas de la durée réellement travaillée sur l’année. Elle s’applique à une semaine normale sans événement exceptionnel (jour férié, congé, etc.) et inclut toutes les heures habituellement effectuées. Lecture : Dans la fonction publique (hors enseignants), la durée annuelle effective du travail des agents occupant un emploi à temps plein est de 1 640 heures et celle des agents à temps partiel est de 1 025 heures en 2018. (1) Le temps de travail des enseignants est sous-évalué dans l’enquête Emploi, la durée déclarée par cette population ne tenant pas toujours compte de l’ensemble des heures effectuées en dehors de la salle de classe. D’après l’enquête Emploi du temps 2009-2010 de l’Insee – qui contient un questionnaire spécifiquement adapté à cette population – la durée de travail hebdomadaire des enseignants du premier degré à temps complet s’élève à 44 heures (dont 9h30 à domicile). Les enseignants du second degré déclarent quant à eux exercer 41  heures de travail par semaine d’école (dont 12h36 à domicile) [Notes d’information 13.12 et 13.13 publiées en juillet 2013 par la Depp]. (2) La catégorie « Autres statuts » comprend les assistants maternels et familiaux, les médecins et les apprentis. (3) Voir « La nomenclature FaPFP de familles de métiers de la fonction publique» , Documents et méthodes no 16, DGAFP, 2015. (4) Y compris les salariés dont on ne connaît pas la taille de l’entreprise.

@@ -4024,6 +4024,28 @@ En 2019, la mise en œuvre de l’application « MonCompteFormation » par la Ca
 
 En 2021, un utilisateur du CPF sur trois est un demandeur d’emploi et un utilisateur sur deux est une femme. Le nombre de bénéficiaires de formations financées par le CPF de moins de 25 ans atteint près de 10 %, quand celui des plus de 50 ans tangente vers 22 %. De plus, la formation bénéficie davantage aux profils non-cadres et aux personnes moins diplômées. Comme en 2020, parmi les personnes ayant suivi une formation, les demandeurs d’emploi sont en moyenne plus jeunes et moins diplômés que les salariés.
 
+<!-- tableau id=p130-t448 pages=130 -->
+| 2021 | Ensemble | Salariés & autres | Demandeurs d’emploi |
+| --- | --- | --- | --- |
+| Nombre de dossiers validés | 2 097 271 | 1 436 046 | 661 225 |
+| Sexe |  |  |  |
+| › Femme | 50 % | 50 % | 50 % |
+| › Homme | 50 % | 50 % | 50 % |
+| Tranche d’âge |  |  |  |
+| › Moins de 25 ans | 10 % | 9 % | 12 % |
+| › 25 à 39 ans | 45 % | 44 % | 48 % |
+| › 40 à 49 ans | 23 % | 24 % | 22 % |
+| › 50 ans et plus | 22 % | 24 % | 18 % |
+| Diplôme |  |  |  |
+| › Préqualification | 17 % | 16 % | 19 % |
+| › CAP, BEP | 24 % | 22 % | 28 % |
+| › Bac ou brevet pro. | 22 % | 22 % | 24 % |
+| › Bac + 2 ou supérieur | 37 % | 40 % | 30 % |
+| Profession |  |  |  |
+| › Non Cadres | – | 82 % | – |
+| › Cadres | – | 18 % | – |
+<!-- /tableau -->
+
 Sources :  Caisse des dépôts et consignations
 
 <!-- p. 131 -->

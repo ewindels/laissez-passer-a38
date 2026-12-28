@@ -4453,9 +4453,31 @@ Rendements des franchises et des participations forfaitaires : les données pré
 
 ###### Graphique 1 ● Répartition des montants dû au titre des franchises et des participations forfaitaires en 2025 en millions d’euros
 
+<!-- tableau id=p220-t203 pages=220 unite="en millions d’euros" -->
+|  | Franchises | Participations forfaitaires |
+| --- | --- | --- |
+| Médicaments | 986 |  |
+| Kinésithérapeutes | 133 |  |
+| Infirmier | 109 |  |
+| Transports | 37 |  |
+| Autres paramédicaux | 12 |  |
+| Consultation externe ou aux urgences à l’hôpital | 3 | 81 |
+| Médecin généraliste |  | 338 |
+| Médecin spécialiste |  | 321 |
+| Laboratoire de biologie |  | 475 |
+<!-- /tableau -->
+
 Source: DSS – extraction SNDS. Champ : Tous régimes, France entière.
 
 ###### Graphique 2 ● Evolution des montants dû au titre des participations forfaitaires et franchises en millions d’euros et de leur poids rapporté à l’ONDAM
+
+<!-- tableau id=p220-t428 pages=220 -->
+|  | 2009 | 2025 |
+| --- | --- | --- |
+| Participation forfaitaire | 602 | 1215 |
+| Franchises | 877 | 1281 |
+| Poids dans l’ONDAM | 1,0% | 1,0% |
+<!-- /tableau -->
 
 Source: CNAM, extrapolation DSS. Champ : Tous régimes, France entière. Recouvrement des participations forfaitaires et franchises médicales : Les participations forfaitaires et franchises sont déduites automatiquement des remboursements effectués pour les patients ne bénéficiant pas du tiers-payant. Elles peuvent être récupérées sur l’ensemble des prestations d’assurance maladie (remboursement de soins ou prestations en espèces telles que les indemnités journalières, les pensions d’incapacité, etc.). Si tous les frais de santé du patient sont pris en charge en tiers payant et qu’il ne perçoit pas de remboursement, il doit s’acquitter des montants dus directement à l’assurance maladie. Dans le cadre des contrats responsables, les organismes complémentaires ont interdiction de prendre en charge ces participations forfaitaires et franchises.
 
@@ -4468,19 +4490,25 @@ Le tableau n°1 présente pour le régime général les taux de recouvrement des
 ###### Tableau 1 ● Taux de recouvrement des participations forfaitaires et franchises
 
 <!-- tableau id=p221-t199 pages=221 -->
-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 (*) 2022 (*) 2023(*) 2024(*) 2025(*)
-
-|  |
-| --- |
-| Participations 93,9% 93,6% 92,7% 92,9% 92,6% 90,8% 90,7% 90,0% 89,2% 88,6% 89,0% 87,5% 85,5% 82,8% 77,8% 59,1% Forfaitaires Franchises 96,0% 95,5% 94,7% 94,2% 93,6% 92,6% 92,3% 91,3% 90,4% 89,4% 89,2% 86,7% 84,5% 82,0% 79,2% 62,8% |
-| PF et fanchises 95,4% 95,0% 94,1% 93,8% 93,2% 92,0% 91,8% 90,9% 90,0% 89,1% 89,1% 87,1% 84,9% 82,3% 78,7% 61,2% |
-| › 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 (*) 2022 (*) 2023(*) 2024(*) 2025(*) |
-| Participations Forfaitaires |
-| › Constats 244,2 257,5 266,0 276,1 312,1 308,5 289,3 314,5 341,1 369,1 460,8 506,7 500,8 471,8 691,3 848,3 Recouvrements 229,2 240,9 246,7 256,6 288,9 280,1 262,4 283,1 304,2 327,0 410,3 443,6 428,3 390,7 538,0 501,6 |
-| Franchises |
-| Constats 637,5 628,8 629,2 638,1 664,5 637,6 633,5 643,1 666,0 697,0 788,9 749,0 774,1 775,6 1030,8 1107,2 Recouvrements 612,3 600,7 596,1 600,8 621,8 590,2 584,6 587,4 602,3 623,3 703,6 649,7 654,1 636,1 816,9 695,9 |
-| (*) Les créances des PF et franchises se prescrivent au bout de 5 ans. Les taux de recouvrement ci-dessous sont donc provisoires et arrêtés au 31/12/2025. Source : CNAM, calculs DSS. Champ : régime général. |
+|  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (*) | 2022 (*) | 2023(*) | 2024(*) | 2025(*) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Participations Forfaitaires | 93,9% | 93,6% | 92,7% | 92,9% | 92,6% | 90,8% | 90,7% | 90,0% | 89,2% | 88,6% | 89,0% | 87,5% | 85,5% | 82,8% | 77,8% | 59,1% |
+| Franchises | 96,0% | 95,5% | 94,7% | 94,2% | 93,6% | 92,6% | 92,3% | 91,3% | 90,4% | 89,4% | 89,2% | 86,7% | 84,5% | 82,0% | 79,2% | 62,8% |
+| PF et fanchises | 95,4% | 95,0% | 94,1% | 93,8% | 93,2% | 92,0% | 91,8% | 90,9% | 90,0% | 89,1% | 89,1% | 87,1% | 84,9% | 82,3% | 78,7% | 61,2% |
 <!-- /tableau -->
+
+<!-- tableau id=p221-t285 pages=221 -->
+|  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (*) | 2022 (*) | 2023(*) | 2024(*) | 2025(*) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Participations Forfaitaires |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Constats | 244,2 | 257,5 | 266,0 | 276,1 | 312,1 | 308,5 | 289,3 | 314,5 | 341,1 | 369,1 | 460,8 | 506,7 | 500,8 | 471,8 | 691,3 | 848,3 |
+| › Recouvrements | 229,2 | 240,9 | 246,7 | 256,6 | 288,9 | 280,1 | 262,4 | 283,1 | 304,2 | 327,0 | 410,3 | 443,6 | 428,3 | 390,7 | 538,0 | 501,6 |
+| Franchises |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Constats | 637,5 | 628,8 | 629,2 | 638,1 | 664,5 | 637,6 | 633,5 | 643,1 | 666,0 | 697,0 | 788,9 | 749,0 | 774,1 | 775,6 | 1030,8 | 1107,2 |
+| › Recouvrements | 612,3 | 600,7 | 596,1 | 600,8 | 621,8 | 590,2 | 584,6 | 587,4 | 602,3 | 623,3 | 703,6 | 649,7 | 654,1 | 636,1 | 816,9 | 695,9 |
+<!-- /tableau -->
+
+(*) Les créances des PF et franchises se prescrivent au bout de 5 ans. Les taux de recouvrement ci-dessous sont donc provisoires et arrêtés au 31/12/2025. Source : CNAM, calculs DSS. Champ : régime général.
 
 Construction de l’indicateur Les données utilisées pour cette fiche sont issues du SNDS et de la caisse nationale d’assurance maladie pour le régime général, et sont de deux types : Données issues du Système National des Données de Santé pour les PF et franchises dus. Ces données permettent de distinguer le fait générateur de chacune de ces participations et donc de les répartir en fonction des professions ayant généré ce montant dû. Par rapport au REPSS de l’année précédente, une évolution méthodologique a été mise en œuvre. Le champ des montants relatifs aux franchises et participations forfaitaires a été élargi afin d’intégrer les franchises et participations forfaitaires applicables en établissements de santé, (pour les actes et consultations externes (ACE) ainsi que les passages aux urgences). Par ailleurs, les montants présentés couvrent désormais l’ensemble des régimes. À cette fin, une extrapolation au champ tous régimes a été réalisée à partir des données du SNDS pour l’année 2025. Le poids relatif des autres régimes par rapport au régime général, estimé sur cette base, a ensuite été appliqué rétrospectivement aux années antérieures. Les données concernant les PF et franchises recouvrés sont issues de données comptables de la caisse nationale d’assurance maladie, et ne permettent pas de rattacher les montants récoltés au fait générateur.
 

@@ -2447,8 +2447,7 @@ Tableau 1 ● Population résidant dans un territoire de vie-santé dont l’APL
 |  | 2015 | 2016 | 2017* | 2018 | 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part de la population résidant dans un territoire de vie-santé où l’APL est inférieur à 2,5 consultations par an et par habitant | 6,6% | 8,2% | 11,3% | 13,4% | 15,1% | Contenir la hausse |
-| › APL moyen des territoires de vie-santé dont l’APL est |  |  |  |  |  | pour arriver à une |
-| › inférieur à 2,5 consultations par an et par habitant | 2,2 | 2,2 | 2,2 | 2,1 | 2,1 | stabilisation |
+| › APL moyen des territoires de vie-santé dont l’APL est inférieur à 2,5 consultations par an et par habitant | 2,2 | 2,2 | 2,2 | 2,1 | 2,1 | pour arriver à une stabilisation |
 | › APL moyen | 3,8 | 3,7 | 3,6 | 3,5 | 3,5 |  |
 
 *Rupture de série liée à des changements méthodologiques – cf.  « Précisions méthodologiques » ci-dessous. Champ : Médecins généralistes libéraux (y compris certains médecins à exercice particulier) de moins de 65 ans et médecins exerçant en centres de santé, France entière, hors Mayotte. Sources : SNIIRAM 2015-2019, CNAM ; populations municipales 2013-2017, Insee ; distancier Metric, Insee ; calculs Drees.

@@ -5453,19 +5453,18 @@ Les résultats agrégés portant sur les maladies professionnelles reconnues en 
 La description des expositions aux risques professionnels a fait l’objet de nombreux travaux dans le secteur privé, et plus récemment dans la fonction publique. La couverture du champ de la fonction publique sur ces sujets répond aux engagements pris par les pouvoirs publics dans le cadre de l’accord de novembre 2009 sur la santé et la sécurité au travail dans la fonction publique, et du protocole d'accord-cadre relatif à la prévention des risques psychosociaux dans la fonction publique signé en octobre 2013, ainsi qu’aux conclusions du rapport du collège d’expertise pour le suivi des risques psychosociaux au travail de mai 2011 auquel la DGAFP a participé. Les résultats présentés ici sont issus de l’exploitation des enquêtes Sumer 2009-2010 (Dares-DGT-DGAFP) et Conditions de travail – Risques psychosociaux 2016 (Dares-DGAFP-Drees-Insee) pour laquelle la DGAFP a financé une extension d’échantillon permettant d’obtenir des résultats détaillés sur les trois versants de la fonction publique (Figures 8.7). Figure 8.1-1 : Durées et nombre de jours travaillés en 2017 (hors enseignants)
 
 <!-- tableau id=p165-t378 pages=165 -->
-|  | Durée annuelle effective (en heures) › Temps plein Temps partiel |  | Durée habituelle hebdomadaire (en heures) › Temps plein Temps partiel |  | Part des agents/salariés à temps partiel (en %) |
+|  | Durée annuelle effective (en heures) › Temps plein | Durée annuelle effective (en heures) › Temps partiel | Durée habituelle hebdomadaire (en heures) › Temps plein | Durée habituelle hebdomadaire (en heures) › Temps partiel | Part des agents/salariés à temps partiel (en %) |
 | --- | --- | --- | --- | --- | --- |
 | Fonction publique (hors enseignants(1)) | 1 650 | 1 054 | 39,3 | 26,1 | 20,5 |
-| FPE | 1 749 | 1 004 | 41,4 | 26,5 | 15,1 |
-| FPT | 1 600 | 1 012 | 38,5 | 24,8 | 24,2 |
-| FPH | 1 606 | 1 183 | 38,2 | 28,3 | 20,5 |
+| › FPE | 1 749 | 1 004 | 41,4 | 26,5 | 15,1 |
+| › FPT | 1 600 | 1 012 | 38,5 | 24,8 | 24,2 |
+| › FPH | 1 606 | 1 183 | 38,2 | 28,3 | 20,5 |
 | [Enseignants (1) ] |  |  |  |  |  |
 | Sexe |  |  |  |  |  |
 | › Femme | 1 604 | 1 063 | 38,8 | 26,5 | 28,6 |
 | › Homme | 1 708 | 990 | 40,1 | 23,3 | 7,2 |
 | Catégorie socioprofessionnelle |  |  |  |  |  |
-| › Cadres et professions |  |  |  |  |  |
-| › intellectuelles supérieures | 1 856 | 1 111 | 43,3 | 26,6 | 13,2 |
+| › Cadres et professions intellectuelles supérieures | 1 856 | 1 111 | 43,3 | 26,6 | 13,2 |
 | › Professions intermédiaires | 1 598 | 1 052 | 38,3 | 26,2 | 22,7 |
 | › Employés et ouvriers | 1 613 | 1 043 | 38,7 | 25,9 | 21,3 |
 | Statut |  |  |  |  |  |
@@ -5479,17 +5478,14 @@ La description des expositions aux risques professionnels a fait l’objet de no
 | › Entretien et maintenance | 1 514 | 995 | 36,9 | 24,7 | 29,1 |
 | › Espaces verts, paysages | 1 603 | 821 | 37,0 | 26,0 | 7,5 |
 | › Finances publiques | 1 633 | 1 260 | 38,7 | 33,0 | 13,9 |
-| › Éducation, formation et recherche (hors |  |  |  |  |  |
-| › enseignants) | 1 681 | 790 | 41,2 | 22,1 | 28,8 |
+| › Éducation, formation et recherche (hors enseignants) | 1 681 | 790 | 41,2 | 22,1 | 28,8 |
 | › Justice | 2 119 | 726 | 49,0 | 25,6 | 4,9 |
 | › Sécurité et défense | 1 883 | 824 | 43,9 | 21,5 | 3,2 |
 | › Services à la personne | 1 843 | 1 069 | 43,4 | 26,4 | 23,3 |
 | › Soins | 1 629 | 1 170 | 38,7 | 28,3 | 23,9 |
-| › Sport et loisirs, animation, |  |  |  |  |  |
-| › culture | 1 455 | 915 | 35,8 | 21,0 | 39,6 |
-| › Technique, informatique, |  |  |  |  |  |
-| › transports | 1 624 | 1 080 | 38,6 | 27,7 | 10,4 |
-| › Secteur privé(4) | 1 721 | 980 | 39,2 | 22,4 | 18,4 |
+| › Sport et loisirs, animation, culture | 1 455 | 915 | 35,8 | 21,0 | 39,6 |
+| › Technique, informatique, transports | 1 624 | 1 080 | 38,6 | 27,7 | 10,4 |
+| Secteur privé(4) | 1 721 | 980 | 39,2 | 22,4 | 18,4 |
 | › De 1 à 9 salariés | 1 718 | 984 | 38,4 | 22,1 | 22,8 |
 | › De 10 à 49 salariés | 1 715 | 1 051 | 38,9 | 23,9 | 17,0 |
 | › De 50 à 500 salariés | 1 700 | 1 082 | 39,1 | 25,1 | 13,0 |

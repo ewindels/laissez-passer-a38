@@ -4496,6 +4496,12 @@ En 2025, 1,2 million de demandes de formation parmi les offres des 14 100 organi
 
 #### Chiffres clés du catalogue Mon Compte Formation à fin 2025
 
+<!-- tableau id=p155-t223 pages=155 -->
+| Organismes de formation | Formations | Certifications | Prix moyen | Durée moyenne |
+| --- | --- | --- | --- | --- |
+| 14 100 | 185 500 | 3 670 | 2 440 € | 92 heures |
+<!-- /tableau -->
+
 ### Source : rapport d’activité 2025 caisse des dépôts et consignations
 
 #### 1.1.2. Bilan d’activité 2025
@@ -4510,12 +4516,40 @@ Concernant l’atteinte de l’objectif d’accès à la formation pour les dema
 
 #### Volume de dossiers de formation financés par le CPF en 2025 selon le type de bénéficiaires
 
+<!-- tableau id=p155-t477 pages=155 -->
+|  | 2025 |
+| --- | --- |
+| Inscrits à France Travail | 515 900 |
+| Non-inscrits à France Travail | 720 300 |
+| Total | 1 236 200 |
+<!-- /tableau -->
+
 Source : rapport d’activité 2025 caisse des dépôts et consignations
 
 #### Principales caractéristiques des bénéficiaires du CPF en 2025
 
 <!-- p. 156 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 156 -->
+
+<!-- tableau id=p156-t089 pages=156 -->
+| 2025 | Ensemble | Inscrits à France Travail | Non-inscrits à France Travail |
+| --- | --- | --- | --- |
+| Nombre de bénéficiaires | 1 126 501 | 461 938 | 664 563 |
+| Sexe |  |  |  |
+| › Femme | 48,5 % | 47,8 % | 49,0 % |
+| › Homme | 51,5 % | 52,2 % | 51,0 % |
+| Tranche d’âge |  |  |  |
+| › Moins de 25 ans | 12,3 % | 13,2 % | 11,7 % |
+| › 25 à 39 ans | 47,3 % | 48,9 % | 46,2 % |
+| › 40 à 49 ans | 22,2 % | 20,9 % | 23,1 % |
+| › 50 ans et plus | 18,3 % | 17,2 % | 19,1 % |
+| Diplôme |  |  |  |
+| › Préqualification / BEPC / sans diplôme | 12,3 % | 14,6 % | 10,7 % |
+| › CAP, BEP | 20,0 % | 23,5 % | 17,6 % |
+| › Bac ou brevet pro. | 22,6 % | 23,8 % | 21,8 % |
+| › Bac + 2 ou supérieur | 41,3 % | 33,7 % | 46,5 % |
+| › Non renseigné | 3,8 % | 4,4 % | 3,4 % |
+<!-- /tableau -->
 
 Source : rapport d’activité 2025 caisse des dépôts et consignations Le CPF 2025 s’inscrit pleinement dans une logique d’accès et de maintien dans l’emploi, avec une année 2025 marquée par une forte augmentation de la part de formations certifiantes (60% contre 51% en 2024) et une augmentation de la part de la VAE (de 1 à 3%).
 

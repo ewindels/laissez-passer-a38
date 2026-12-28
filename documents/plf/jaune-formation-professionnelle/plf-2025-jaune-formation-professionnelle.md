@@ -17,7 +17,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 132
+    tableau: p132-t293
+    cellule: [Bac + 2 ou supérieur, Ensemble]
+    imprime: "31,8%"
+    correct: "38,1%"
+    motif: "valeur de la colonne voisine ; le rapport 2023 de la Caisse des dépôts, sa source, imprime 38,1 %"
+  - page: 132
+    imprime: "Caractéristiques des bénéficiaires de MCF en 2022"
+    correct: "Caractéristiques des bénéficiaires de MCF en 2023"
+    motif: "titre de l'édition précédente ; le tableau porte 2023 et les valeurs de 2023"
 ---
 
 <!-- p. 1 -->
@@ -3596,23 +3606,14 @@ Source :  Caisse des dépôts et consignations rapport MCF 2023 Comme en 2021, p
 
 En 2023, le coût moyen des formations validées est de 1 560 € pour 61 heures de formation. Cela représente une augmentation de 9 % du coût et de 8 heures de la durée par rapport à 2022. Des disparités sont observées entre la population des demandeurs d’emploi et celle des salariés et autres. Si le coût moyen des formations dispensées aux demandeurs d’emploi est moins élevé que celui des formations suivies par les salariés et autres (1 430 € contre 1 620 €), la durée moyenne des formations est, quant à elle, plus élevée pour les demandeurs d’emploi (89 heures contre 49 heures). Des formations moins chères pour les demandeurs d’emploi
 
-2021 2022 2023
+<!-- tableau id=p133-t577 pages=133 -->
+|  | 2021 › Coût moyen | 2021 › Durée moyenne | 2022 › Coût moyen | 2022 › Durée moyenne | 2023 › Coût moyen | 2023 › Durée moyenne |
+| --- | --- | --- | --- | --- | --- | --- |
+| Demandeurs d'emploi | 1 235 € | 85 h | 1 313 € | 75 h | 1430 € | 89 h |
+| Salariés et autres38 | 1 408 € | 61 h | 1 491 € | 53 h | 1620€ | 49 h |
+<!-- /tableau -->
 
-Durée moyenne Demandeurs
-
-Coût moyen
-
-Durée moyenne
-
-Coût moyen
-
-Durée moyenne
-
-Coût moyen
-
-d'emploi 1 235 € 85 h 1 313 € 75 h 1430 € 89 h
-
-Salariés et autres38 1 408 € 61 h 1 491 € 53 h 1620€ 49 h Source :  Caisse des dépôts et consignations rapport MCF 2023 Par ailleurs, les salariés et les demandeurs d’emplois recourent à des modalités de formation différentes. Les demandeurs d’emploi s’orientent, pour 47 % d’entre eux, vers des formations intégralement dispensées en présentiel. Ils sont 30 % à choisir la modalité distancielle et 22 % à investir des formations mixtes. De leur côté, les salariés privilégient pour 42 % d’entre eux les formations entièrement à distance. Ils sont 33 % à choisir des formations en présentiel et 25 % à opter pour des formations mixtes.
+Source :  Caisse des dépôts et consignations rapport MCF 2023 Par ailleurs, les salariés et les demandeurs d’emplois recourent à des modalités de formation différentes. Les demandeurs d’emploi s’orientent, pour 47 % d’entre eux, vers des formations intégralement dispensées en présentiel. Ils sont 30 % à choisir la modalité distancielle et 22 % à investir des formations mixtes. De leur côté, les salariés privilégient pour 42 % d’entre eux les formations entièrement à distance. Ils sont 33 % à choisir des formations en présentiel et 25 % à opter pour des formations mixtes.
 
 ##### Une majorité de formations à distance
 
