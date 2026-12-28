@@ -3,6 +3,7 @@
 {"controle": "chevron-seul", "tableau": "p042-t754"}
 {"controle": "chevron-seul", "tableau": "p043-t741"}
 {"controle": "contradiction", "tableaux": ["plr-2023-rap-ecologie#p414-t339", "plr-2023-rap-plan-de-relance#p024-t553"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p093-t219"}
 {"controle": "en-tete-repete", "tableau": "p093-t504"}
 {"controle": "en-tete-repete", "tableau": "p099-t219"}
@@ -47,6 +48,7 @@
 {"controle": "en-tete-repete", "tableau": "p565-t514"}
 {"controle": "en-tete-repete", "tableau": "p571-t229"}
 {"controle": "en-tete-repete", "tableau": "p571-t514"}
+{"controle": "folio-en-entete", "page": 12}
 {"controle": "plusieurs-montants", "tableau": "p045-t244"}
 {"controle": "plusieurs-montants", "tableau": "p127-t244"}
 {"controle": "plusieurs-montants", "tableau": "p127-t568"}

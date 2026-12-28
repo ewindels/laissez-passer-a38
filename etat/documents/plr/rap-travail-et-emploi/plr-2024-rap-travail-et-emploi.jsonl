@@ -5,6 +5,7 @@
 {"controle": "contradiction", "tableaux": ["plf-2024-pap-travail-et-emploi#p104-t271", "plr-2024-rap-travail-et-emploi#p125-t266"]}
 {"controle": "contradiction", "tableaux": ["plr-2024-rap-travail-et-emploi#p014-t239", "plr-2024-rap-travail-et-emploi#p039-t175"]}
 {"controle": "contradiction", "tableaux": ["plr-2024-rap-travail-et-emploi#p014-t239", "plr-2024-rap-travail-et-emploi#p040-t136"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p088-t229"}
 {"controle": "en-tete-repete", "tableau": "p088-t514"}
 {"controle": "en-tete-repete", "tableau": "p094-t229"}
@@ -25,6 +26,7 @@
 {"controle": "en-tete-repete", "tableau": "p245-t141"}
 {"controle": "en-tete-repete", "tableau": "p307-t219"}
 {"controle": "en-tete-repete", "tableau": "p307-t504"}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "plusieurs-montants", "tableau": "p121-t244"}
 {"controle": "plusieurs-montants", "tableau": "p125-t266"}
 {"controle": "plusieurs-montants", "tableau": "p157-t466"}

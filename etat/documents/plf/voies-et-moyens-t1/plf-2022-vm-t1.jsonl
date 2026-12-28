@@ -1,5 +1,6 @@
 {"controle": "cellules-indiscernables", "tableau": "p014-t198"}
 {"controle": "contradiction", "tableaux": ["plf-2022-vm-t1#p008-t464", "plf-2022-vm-t1#p014-t198"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p076-t156"}
 {"controle": "en-tete-repete", "tableau": "p077-t227"}
 {"controle": "en-tete-repete", "tableau": "p079-t298"}
@@ -13,6 +14,7 @@
 {"controle": "en-tete-repete", "tableau": "p175-t118"}
 {"controle": "en-tete-repete", "tableau": "p176-t118"}
 {"controle": "en-tete-repete", "tableau": "p178-t118"}
+{"controle": "folio-en-entete", "page": 6}
 {"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:autres"}
 {"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
 {"controle": "hors-vocabulaire", "tableau": "p044-t654", "tag": "composante:autres"}

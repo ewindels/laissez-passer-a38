@@ -5,8 +5,10 @@
 {"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t495", "plr-2020-rap-culture#p283-t598"]}
 {"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t263", "plr-2020-rap-culture#p283-t347"]}
 {"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t495", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p007-t327"}
 {"controle": "en-tete-repete", "tableau": "p158-t485"}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "masse-salariale-en-texte", "page": 204}
 {"controle": "plusieurs-montants", "tableau": "p041-t673"}
 {"controle": "plusieurs-montants", "tableau": "p203-t345"}

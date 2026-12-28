@@ -21,7 +21,7 @@ _OUVRE = re.compile(
 _ATTR = re.compile(r" ([a-z_]+)=(?:\"([^\"]*)\"|(\S+))")
 _TITRE = re.compile(r"^(#{1,6}) (.+)$")
 _NOTE = re.compile(r"^\[\^([^\]]+)\]: (.*)$")
-_LISTE = re.compile(r"^- (.*)$")
+_LISTE = re.compile(r"^( *)- (.*)$")
 _CHAMP = re.compile(r"^- \*\*(.+?)\*\* :(?: (.*))?$")
 _ENTREE = re.compile(r"^( *)- (.*?)(?: — p\. (\d+))?$")
 ATTRIBUTS = {
@@ -35,7 +35,7 @@ CHAMPS_AVANT = {"Titre": "titre", "Unité": "unite"}
 CHAMPS_APRES = {"Champ": "champ", "Lecture": "lecture", "Note": "notes", "Source": "source"}
 CHAMPS_REGION = {**CHAMPS_AVANT, **CHAMPS_APRES}
 # ce qui, en tête de ligne d'un paragraphe, serait lu comme autre chose : on l'échappe d'une barre oblique
-_DEBUT_SPECIAL = re.compile(r"^(#{1,6} |- |\[\^|<!--|\||\\|\d+\. |> )")
+_DEBUT_SPECIAL = re.compile(r"^(#{1,6} | *- |\[\^|<!--|\||\\|\d+\. |> )")
 
 
 class ErreurFormat(ValueError):
@@ -190,7 +190,7 @@ def _ecrire_blocs(blocs):
                 continue
             out.append(txt)
         elif ty == "liste":
-            out.append("- " + " ".join((b["texte"] or "").split()))
+            out.append("  " * ((b.get("niveau") or 1) - 1) + "- " + " ".join((b["texte"] or "").split()))
         elif ty == "note":
             out.append(f"[^{b['numero']}]: " + " ".join((b["texte"] or "").split()))
         elif ty == "champs":
@@ -829,7 +829,13 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, dans_encadre=False):
                 }
             )
         elif m := _LISTE.match(l):
-            blocs.append({"type": "liste", "page": page, "texte": m.group(1)})
+            niveau = len(m.group(1)) // 2 + 1
+            precedent = next((b for b in reversed(blocs) if b["type"] != "entete-page"), {})  # la liste passe la page
+            if len(m.group(1)) % 2 or niveau > 1 + (precedent["niveau"] if precedent.get("type") == "liste" else 0):
+                raise ErreurFormat(
+                    n, "un élément de liste : deux espaces de retrait par niveau, au plus un niveau sous celui du dessus"
+                )
+            blocs.append({"type": "liste", "page": page, "niveau": niveau, "texte": m.group(2)})
         else:
             para.append(l)
         i += 1

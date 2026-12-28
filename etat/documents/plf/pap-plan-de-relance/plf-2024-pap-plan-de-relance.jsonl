@@ -1,4 +1,6 @@
 {"controle": "contradiction", "tableaux": ["plf-2024-pap-plan-de-relance#p082-t197", "plf-2024-pap-travail-et-emploi#p094-t224"]}
+{"controle": "couverture-en-titres", "page": 1}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "saut-niveau-titre", "page": 13}
 {"controle": "saut-niveau-titre", "page": 17}
 {"controle": "saut-niveau-titre", "page": 18}
@@ -21,3 +23,6 @@
 {"controle": "saut-niveau-titre", "page": 87}
 {"controle": "saut-niveau-titre", "page": 88}
 {"controle": "saut-niveau-titre", "page": 8}
+{"controle": "total-hors-tableau", "page": 32}
+{"controle": "total-hors-tableau", "page": 70}
+{"controle": "total-hors-tableau", "page": 87}

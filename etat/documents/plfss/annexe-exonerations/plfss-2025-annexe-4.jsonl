@@ -1,5 +1,6 @@
 {"controle": "contradiction", "tableaux": ["plfss-2025-annexe-4#p049-t121", "plfss-2025-annexe-4#p057-t124"]}
 {"controle": "contradiction", "tableaux": ["plfss-2025-annexe-4#p050-t108", "plfss-2025-annexe-4#p057-t124"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p015-t184"}
 {"controle": "en-tete-repete", "tableau": "p018-t054"}
 {"controle": "en-tete-repete", "tableau": "p020-t054"}
@@ -19,3 +20,4 @@
 {"controle": "saut-niveau-titre", "page": 59}
 {"controle": "saut-niveau-titre", "page": 5}
 {"controle": "saut-niveau-titre", "page": 61}
+{"controle": "total-hors-tableau", "page": 26}

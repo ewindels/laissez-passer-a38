@@ -1,4 +1,6 @@
 {"controle": "contradiction", "tableaux": ["plf-2026-pap-sante#p021-t659", "plf-2027-pap-sante#p025-t230"]}
+{"controle": "couverture-en-titres", "page": 1}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "montant-en-double", "tableau": "p017-t239"}
 {"controle": "plusieurs-montants", "tableau": "p017-t239"}
 {"controle": "saut-niveau-titre", "page": 100}
@@ -18,3 +20,8 @@
 {"controle": "saut-niveau-titre", "page": 8}
 {"controle": "saut-niveau-titre", "page": 94}
 {"controle": "saut-niveau-titre", "page": 96}
+{"controle": "total-hors-tableau", "page": 103}
+{"controle": "total-hors-tableau", "page": 44}
+{"controle": "total-hors-tableau", "page": 59}
+{"controle": "total-hors-tableau", "page": 83}
+{"controle": "total-hors-tableau", "page": 90}

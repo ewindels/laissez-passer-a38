@@ -1,4 +1,5 @@
 {"controle": "contradiction", "tableaux": ["plr-2021-rap-plan-de-relance#p127-t232", "plr-2021-rap-travail-et-emploi#p103-t640"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p078-t204"}
 {"controle": "en-tete-repete", "tableau": "p078-t489"}
 {"controle": "en-tete-repete", "tableau": "p085-t204"}
@@ -13,6 +14,7 @@
 {"controle": "en-tete-repete", "tableau": "p209-t489"}
 {"controle": "en-tete-repete", "tableau": "p267-t204"}
 {"controle": "en-tete-repete", "tableau": "p267-t489"}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "plusieurs-montants", "tableau": "p036-t624"}
 {"controle": "plusieurs-montants", "tableau": "p111-t259"}
 {"controle": "plusieurs-montants", "tableau": "p111-t684"}

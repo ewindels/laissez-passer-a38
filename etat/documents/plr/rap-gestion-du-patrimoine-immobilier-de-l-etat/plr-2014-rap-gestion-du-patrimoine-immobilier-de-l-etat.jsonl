@@ -1,4 +1,7 @@
 {"controle": "caractere-prive", "page": 8}
+{"controle": "couverture-en-titres", "page": 1}
+{"controle": "folio-en-entete", "page": 8}
+{"controle": "pied-de-tableau-hors-bloc", "tableau": "p011-t243"}
 {"controle": "saut-niveau-titre", "page": 17}
 {"controle": "saut-niveau-titre", "page": 1}
 {"controle": "saut-niveau-titre", "page": 29}

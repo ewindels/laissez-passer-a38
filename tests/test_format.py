@@ -154,6 +154,16 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual((lu["termes"], lu["colonne_termes"]), (t["termes"], 1))
         self.assertEqual([r["terme"] for r in lu["rangees"]], ["LFI 2025", "PLF 2026", None, "PLF 2026"])
 
+    def test_listes_imbriquees(self):
+        corps = "- a\n\n  - b\n\n<!-- p. 2 -->\n<!-- entete-page: Mission -->\n\n  - c\n\n- d\n"
+        _, blocs = fmt.lire(ENTETE + "---\n\n<!-- p. 1 -->\n\n" + corps)
+        listes = [b for b in blocs if b["type"] == "liste"]
+        self.assertEqual([(b["niveau"], b["texte"]) for b in listes], [(1, "a"), (2, "b"), (2, "c"), (1, "d")])
+        self.assertIn("- a\n\n  - b\n\n  - c\n\n- d\n", fmt.ecrire_document(META, listes))
+        for faux in ("  - b\n", "- a\n\n    - c\n", "- a\n\n - b\n"):
+            with self.assertRaises(fmt.ErreurFormat):
+                fmt.lire(ENTETE + "---\n\n" + faux)
+
     def test_en_tete_suite(self):
         t = {"id": "t1", "chemins": [["Action"], ["Action"], ["AE"]], "suites": [1],
              "lignes": [["01", "Prime pour l’emploi", "3 284"], ["Total", "", "3 284"]]}

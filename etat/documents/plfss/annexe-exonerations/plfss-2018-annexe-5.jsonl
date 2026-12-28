@@ -57,6 +57,7 @@
 {"controle": "chevron-seul", "tableau": "p323-t260"}
 {"controle": "contradiction", "tableaux": ["plfss-2018-annexe-5#p011-t109", "plfss-2018-annexe-5#p058-t054"]}
 {"controle": "contradiction", "tableaux": ["plfss-2018-annexe-5#p011-t109", "plfss-2018-annexe-5#p060-t198"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p015-t308"}
 {"controle": "en-tete-repete", "tableau": "p016-t086"}
 {"controle": "en-tete-repete", "tableau": "p035-t087"}

@@ -260,8 +260,15 @@ PAGE = re.compile(r"<!-- p\. (\d+) -->")
 TABLEAU = re.compile(r'<!-- tableau id=(?:"([^"]+)"|(\S+))')
 CHAMP_TABLEAU = re.compile(r"^- \*\*(?:Titre|Unité|Champ|Lecture|Note|Source)\*\* :(?: .*)?$")
 PIED_TABLEAU_DEHORS = re.compile(
-    r"^(?:Sources?|Champs?|Lecture|Notes?|Note de lecture)\s*[:>]", re.I
+    r"^(?:Sources?|Champs?|Lecture|Notes?|Note de lecture)\s*[:>]|^\(\+\s*:\s*excédent\s*;\s*-\s*:\s*charge\)$", re.I
 )
+UN_NOMBRE = r"[-−+]?\d{1,3}(?:[\u202f\xa0 ]\d{3})*(?:,\d+)?(?: ?%)?"
+TOTAL_EN_TEXTE = re.compile(rf"^Tota(?:l|ux)(?: général)?(?: {UN_NOMBRE}){{2,}}$")
+ACTION_EN_TEXTE = re.compile(r"^ACTION N° ?\d+ \d{1,3}(?:,\d+)? ?%$")
+_AE, _CP = r"autorisations? d.engagements?", r"crédits? de paiements?"
+LEGENDE_EN_TETE = re.compile(rf"{_AE}(?: | › ){_CP}|{_CP}(?: | › ){_AE}", re.I)
+TITRE_COURANT = re.compile(r"^<!-- entete-page: (.*) -->$")
+FOLIO = re.compile(r"^(\d{1,4}) (?=\D)|(?<=\D) (\d{1,4})$")
 NOTE_DEF = re.compile(r"^\[\^([^\]]+)\]: ")
 TITRE_MD = re.compile(r"^(#{1,6}) ")
 
@@ -457,6 +464,41 @@ def titre_courant_en_texte(lignes):
     return min(pages) if pages else None
 
 
+def folio_en_entete(lignes):
+    """La première page dont le titre courant (`entete-page`) porte le numéro imprimé : un nombre à un bout,
+    au même écart du numéro de page sur trois pages au moins (« Programme 178 » ne suit pas les pages)."""
+    ecarts, page = collections.defaultdict(set), None
+    for ligne_txt in lignes:
+        if not ligne_txt.startswith("<!--"):
+            continue
+        if m := PAGE.match(ligne_txt):
+            page = int(m.group(1))
+        elif page is not None and (m := TITRE_COURANT.match(ligne_txt)):
+            for x in FOLIO.finditer(m.group(1)):
+                ecarts[page - int(x.group(1) or x.group(2))].add(page)
+    return min((min(ps) for ps in ecarts.values() if len(ps) >= 3), default=None)
+
+
+def couverture_en_titres(lignes):
+    """La page 1 n'a que des titres `#`, trois au moins, dont un redit le titre de l'en-tête YAML."""
+    if "---" not in lignes[1:]:
+        return False
+    fin = lignes.index("---", 1)
+    yaml_titres = [x.split(":", 1)[1] for x in lignes[:fin] if x.startswith(("titre:", "sous_titre:"))]
+    mots = lambda x: {y for y in re.findall(r"\w+", x.lower()) if len(y) > 3}
+    connus, page, titres = mots(" ".join(yaml_titres)), None, []
+    for ligne_txt in lignes[fin + 1:]:
+        if m := PAGE.match(ligne_txt):
+            if page is not None:
+                break
+            page = int(m.group(1))
+        elif ligne_txt.strip() and not TITRE_COURANT.match(ligne_txt):
+            if not TITRE_MD.match(ligne_txt):
+                return False
+            titres.append(mots(ligne_txt))
+    return page == 1 and len(titres) >= 3 and any(len(x) >= 2 and x <= connus for x in titres)
+
+
 def _detecter(a):
     doc, chemin = a
     with open(chemin, encoding="utf-8") as f:
@@ -517,6 +559,8 @@ def detecteurs_document(textes):
             corps = grille[2:] if tete else grille
             if sommaire_en_tableau(grille, page):
                 cas["sommaire-en-tableau"].append(None)
+            if any(LEGENDE_EN_TETE.search(c) for c in tete):
+                cas["legende-dans-en-tete"].append(None)
             if tete and corps and donnee_en_tete(tete, corps):
                 cas["donnee-en-tete"].append(None)
             for nom, regle in (
@@ -559,11 +603,16 @@ def detecteurs_document(textes):
                 apres_tableau = False
             if (
                 not region
-                and NOMBRE_SEUL.match(nu)
+                and nu
                 and not (n > 1 and lignes[n - 2].strip())
                 and not (n < len(lignes) and lignes[n].strip())
             ):
-                isoles[page].append(n)
+                if NOMBRE_SEUL.match(nu):
+                    isoles[page].append(n)
+                elif TOTAL_EN_TEXTE.match(nu):
+                    ajouter("total-hors-tableau", page=page or 0)
+                elif ACTION_EN_TEXTE.match(nu):
+                    ajouter("action-en-texte", page=page or 0)
             if not region and nu.startswith("Socle") and re.match(r"^Socle [Ee]xécution", nu):
                 ajouter("masse-salariale-en-texte", page=page)
             if not region and (m := NOTE_DEF.match(ligne_txt)):
@@ -589,6 +638,10 @@ def detecteurs_document(textes):
         fin_de_grille()
         if (p := titre_courant_en_texte(lignes)) is not None:
             ajouter("titre-courant-en-texte", page=p)
+        if (p := folio_en_entete(lignes)) is not None:
+            ajouter("folio-en-entete", page=p)
+        if couverture_en_titres(lignes):
+            ajouter("couverture-en-titres", page=1)
         for p, ns in isoles.items():
             if len(ns) >= 3:
                 ajouter("nombres-isoles", page=p)
