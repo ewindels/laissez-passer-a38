@@ -16,7 +16,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 16
+    tableau: p016-t306
+    imprime: 'ensemble des résidences principales'
+    correct: 'ensemble des logements'
+    motif: 'Le total (36,7 millions) et chaque classe sont ceux de tout le parc, résidences secondaires et logements vacants compris (SDES, parc au 1er janvier 2022).'
 ---
 
 <!-- p. 1 -->
