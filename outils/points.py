@@ -120,10 +120,21 @@ def _rangee_erratum(t, k, libelle):
     return libelle in textes or libelle == " ".join(x for x in textes if x)
 
 
+def _tables_et_champs(blocs):
+    tables, champs_blocs = {}, {}
+    for b in fmt.iterer_blocs(blocs):
+        if b["type"] == "tableau":
+            tables[b["tableau"]["id"]] = b["tableau"]
+        elif b["type"] == "figure" and b["figure"].get("lignes"):
+            tables[b["figure"]["id"]] = b["figure"]
+        elif b["type"] == "champs":
+            champs_blocs[b["id"]] = b["champs"]
+    return tables, champs_blocs
+
+
 def appliquer_errata(meta, blocs):
     """Applique les `errata` de l'en-tête aux blocs lus par `format.lire`."""
-    tables = {b["tableau"]["id"]: b["tableau"] for b in blocs if b["type"] == "tableau"}
-    champs_blocs = {b["id"]: b["champs"] for b in blocs if b["type"] == "champs"}
+    tables, champs_blocs = _tables_et_champs(blocs)
     for er in meta.get("errata") or ():
         imp, cor = str(er["imprime"]), str(er["correct"])
         t = tables.get(er.get("tableau"))
@@ -152,7 +163,7 @@ def appliquer_errata(meta, blocs):
                 if imp in item["valeur"]:
                     item["valeur"] = item["valeur"].replace(imp, cor)
         else:
-            for b in blocs:
+            for b in fmt.iterer_blocs(blocs):
                 if b.get("page") != er.get("page"):
                     continue
                 if imp in (b.get("texte") or ""):
@@ -497,8 +508,7 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
     except fmt.ErreurFormat as e:
         return [], [f"Markdown illisible : {e}"]
     appliquer_errata(meta, blocs)
-    tables = {b["tableau"]["id"]: b["tableau"] for b in blocs if b["type"] == "tableau"}
-    champs_blocs = {b["id"]: b["champs"] for b in blocs if b["type"] == "champs"}
+    tables, champs_blocs = _tables_et_champs(blocs)
 
     out = []
     for p in bruts:

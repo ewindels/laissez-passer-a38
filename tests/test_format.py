@@ -20,7 +20,10 @@ TABLEAU = {
         ["03 – Renseignement", "(324)", "–"],
         ["+ signe", "n.d.", "12\n%"],
     ],
+    "champ": "Budget général.",
+    "lecture": "En 2017, 1 531 euros.",
     "notes": ["(*) Hors fonds de concours."],
+    "source": "Direction du budget.",
 }
 
 
@@ -33,7 +36,7 @@ def document(md_tableau):
                 "page": 12,
                 "hors_flux": [("entete-page", "Programme 144")],
             },
-            {"type": "titre", "niveau": 2, "texte": "Crédits"},
+            {"type": "titre", "niveau": 1, "texte": "Crédits"},
             {"type": "tableau", "md": md_tableau},
         ],
     )
@@ -46,15 +49,24 @@ class TestFormatMarkdown(unittest.TestCase):
             legende="Récapitulation",
             niveaux=[(1, False), (1, True), (2, False), (2, False)],
         )
-        meta, blocs = fmt.lire(document(md))
+        self.assertNotIn('unite="', md)
+        self.assertIn("- **Titre** : Récapitulation", md)
+        self.assertIn("- **Unité** : (en euros)", md)
+        self.assertIn("- **Source** : Direction du budget.", md)
+        meta, blocs = fmt.lire(document(md), strict=True)
         self.assertEqual(meta, META)
         self.assertEqual(
             [b["type"] for b in blocs],
-            ["entete-page", "titre", "paragraphe", "tableau", "paragraphe"],
+            ["entete-page", "titre", "tableau"],
         )
-        t = blocs[3]["tableau"]
+        t = blocs[2]["tableau"]
         self.assertEqual(t["pages"], [12, 13])
+        self.assertEqual(t["titre"], "Récapitulation")
         self.assertEqual(t["unite"], "(en euros)")
+        self.assertEqual(t["champ"], "Budget général.")
+        self.assertEqual(t["lecture"], "En 2017, 1 531 euros.")
+        self.assertEqual(t["notes"], ["(*) Hors fonds de concours."])
+        self.assertEqual(t["source"], "Direction du budget.")
         self.assertEqual(t["chemins"], TABLEAU["chemins"])
         self.assertEqual(t["lignes"], TABLEAU["lignes"])
         self.assertEqual(
@@ -67,8 +79,71 @@ class TestFormatMarkdown(unittest.TestCase):
             ],
         )
         self.assertEqual([r.get("ligne") for r in t["rangees"]], [1, 2, None, None])
-        self.assertEqual(blocs[2]["legende_de"], "p012-t243")
-        self.assertEqual(blocs[4]["note_de"], "p012-t243")
+
+    def test_compatibilite_v1(self):
+        v1 = (
+            ENTETE
+            + "---\n\n<!-- p. 12 -->\n<!-- pied-page: Page 12 -->\n\n"
+            + '<!-- tableau id=p012-t1 pages=12 unite="(en euros)" -->\n'
+            + "Récapitulation\n\n| A | B |\n| --- | --- |\n| x | 1 |\n\n(*) Note libre.\n<!-- /tableau -->\n"
+        )
+        _, blocs = fmt.lire(v1)
+        self.assertEqual([b["type"] for b in blocs], ["pied-page", "paragraphe", "tableau", "paragraphe"])
+        self.assertEqual(blocs[1]["legende_de"], "p012-t1")
+        self.assertEqual(blocs[2]["tableau"]["unite"], "(en euros)")
+        self.assertEqual(blocs[3]["note_de"], "p012-t1")
+
+    def test_figure_et_encadre_et_champs(self):
+        doc = fmt.ecrire_document(
+            META,
+            [
+                {"type": "page", "page": 3},
+                {
+                    "type": "figure",
+                    "figure": {
+                        "id": "p003-f01",
+                        "pages": [3],
+                        "titre": "Graphique 1 – Évolution",
+                        "unite": "En %",
+                        "champ": "France entière.",
+                        "source": "DREES.",
+                    },
+                },
+                {
+                    "type": "encadre",
+                    "id": "p003-e01",
+                    "pages": [3],
+                    "titre": "Encadré 1 – Méthode",
+                    "blocs": [
+                        {"type": "paragraphe", "texte": "Texte de l'encadré."},
+                        {
+                            "type": "tableau",
+                            "tableau": {
+                                "id": "p003-t01",
+                                "pages": [3],
+                                "chemins": [["A"], ["B"]],
+                                "lignes": [["x", "1"]],
+                            },
+                        },
+                    ],
+                },
+                {
+                    "type": "champs",
+                    "id": "p003-c01",
+                    "pages": [3],
+                    "champs": [{"libelle": "Objectif", "valeur": "Aider"}],
+                },
+            ],
+        )
+        _, blocs = fmt.lire(doc, strict=True)
+        self.assertEqual([b["type"] for b in blocs], ["figure", "encadre", "champs"])
+        self.assertEqual(blocs[0]["figure"]["titre"], "Graphique 1 – Évolution")
+        self.assertEqual(blocs[0]["figure"]["lignes"], [])
+        self.assertEqual(blocs[1]["titre"], "Encadré 1 – Méthode")
+        self.assertEqual([b["type"] for b in blocs[1]["blocs"]], ["paragraphe", "tableau"])
+        self.assertEqual([b["type"] for b in fmt.iterer_blocs(blocs)], ["figure", "encadre", "paragraphe", "tableau", "champs"])
+        self.assertEqual(blocs[2]["champs"], [{"libelle": "Objectif", "valeur": "Aider"}])
+        self.assertEqual(blocs[2]["pages"], [3])
 
     def test_termes_des_lignes(self):
         t = {"id": "t1", "termes": ["LFI 2025", "PLF 2026"], "chemins": [["Programme"], [], ["AE"]],
@@ -96,9 +171,9 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual(blocs[0]["texte"], "xy\nz")
         self.assertEqual(blocs[1]["tableau"]["lignes"], [["a\nb"], ["+ c"]])
 
-    def refus(self, md, morceau, entete=ENTETE + "---\n"):
+    def refus(self, md, morceau, entete=ENTETE + "---\n", strict=False):
         with self.assertRaises(fmt.ErreurFormat) as e:
-            fmt.lire(entete + md)
+            fmt.lire(entete + md, strict=strict)
         self.assertIn(morceau, str(e.exception))
 
     def test_refus(self):
@@ -161,6 +236,28 @@ class TestFormatMarkdown(unittest.TestCase):
             "", "erratum 1 : motif manquant",
             entete=ENTETE + "errata:\n  - {page: 3, imprime: a, correct: b}\n---\n",
         )
+
+    def test_refus_v2(self):
+        grille = "| A | B |\n| --- | --- |\n| 1 | 2 |\n"
+        # Champs fermés (toujours vérifiés)
+        self.refus("<!-- tableau id=t1 -->\n- **Inconnu** : x\n\n" + grille + "<!-- /tableau -->", "champ inconnu")
+        self.refus("<!-- tableau id=t1 -->\n- **Source** : x\n\n" + grille + "<!-- /tableau -->", "mal placé")
+        self.refus("<!-- tableau id=t1 -->\n" + grille + "\n- **Titre** : x\n<!-- /tableau -->", "mal placé")
+        self.refus("<!-- tableau id=t1 -->\n" + grille + "\n- **Source** : a\n- **Source** : b\n<!-- /tableau -->", "répété")
+        self.refus('<!-- tableau id=t1 unite="M€" -->\n- **Unité** : M€\n\n' + grille + "<!-- /tableau -->", "déjà donné en attribut")
+        self.refus("<!-- figure id=f1 -->\nTexte libre\n<!-- /figure -->", "texte libre dans figure")
+        self.refus("<!-- figure id=f1 -->\n- **Source** : A\n- **Titre** : B\n<!-- /figure -->", "mal placé")
+        self.refus("<!-- encadre id=e1 -->\n<!-- encadre id=e2 -->\nx\n<!-- /encadre -->\n<!-- /encadre -->", "dans un encadré")
+        self.refus("<!-- encadre id=e1 -->\n<!-- tableau id=e1 -->\n" + grille + "<!-- /tableau -->\n<!-- /encadre -->", "id déjà employé")
+        # Mode strict v2
+        self.refus("<!-- tableau id=t1 -->\nLégende libre\n\n" + grille + "<!-- /tableau -->", "texte libre dans tableau", strict=True)
+        self.refus('<!-- tableau id=t1 unite="M€" -->\n' + grille + "<!-- /tableau -->", "obsolète en v2", strict=True)
+        self.refus("<!-- p. 1 -->\n<!-- pied-page: 1 -->\n", "pied-page est obsolète", strict=True)
+        self.refus("<!-- p. 1 -->\n\n[^1]: a\n\n[^1]: b\n", "déjà définie sur la page 1", strict=True)
+        # Même numéro de note sur deux pages distinctes : autorisé en strict
+        fmt.lire(ENTETE + "---\n\n<!-- p. 1 -->\n\n[^1]: a\n\n<!-- p. 2 -->\n\n[^1]: b\n", strict=True)
+        self.refus("# Titre\n\n### Saut\n", "saut de niveau", strict=True)
+        self.refus("<!-- champs id=c1 -->\n- **Clé** sans deux points\n<!-- /champs -->", "« - **Libellé** : valeur »", strict=True)
 
 
 if __name__ == "__main__":

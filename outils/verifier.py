@@ -131,7 +131,7 @@ def a_verifier(depuis):
     return docs, sorted(pts)
 
 
-def verifier(fichiers=None):
+def verifier(fichiers=None, strict=False):
     """{chemin relatif à documents/: [erreurs]} pour `fichiers` (tous si None) et pour le corpus entier."""
     documents = DOCUMENTS.resolve()
     erreurs = collections.defaultdict(list)
@@ -164,7 +164,7 @@ def verifier(fichiers=None):
             continue
         if rel in metas:
             try:
-                fmt.lire(open(chemin, encoding="utf-8", newline="").read())
+                fmt.lire(open(chemin, encoding="utf-8", newline="").read(), strict=strict)
             except fmt.ErreurFormat as e:
                 erreurs[rel].append(str(e))
     return {rel: e for rel, e in erreurs.items() if e}, len(metas)
@@ -177,6 +177,9 @@ def main(argv=None):
     p.add_argument(
         "--depuis", help="lire en entier les documents changés depuis ce commit"
     )
+    p.add_argument(
+        "--strict", action="store_true", help="imposer toutes les règles v2 (format.lire(strict=True))"
+    )
     args = p.parse_args(argv)
     if args.tout:
         fichiers, fichiers_points = None, None
@@ -185,7 +188,7 @@ def main(argv=None):
     else:
         fichiers = [f for f in args.fichiers if not str(f).endswith(".tsv")]
         fichiers_points = [f for f in args.fichiers if str(f).endswith(".tsv")]
-    erreurs, n = verifier(fichiers)
+    erreurs, n = verifier(fichiers, strict=args.strict)
     for rel, es in sorted(erreurs.items()):
         for e in es:
             print(f"documents/{rel}: {e}")
