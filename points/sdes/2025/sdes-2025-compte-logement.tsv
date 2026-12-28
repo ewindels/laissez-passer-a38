@@ -1,0 +1,41 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p062-t480	*	*			edition:2025 exercice:2025 publication:rapport situation:hors-locaux-d-hebergement-collectif statut:realisation
+p062-t480	*	1			grandeur:beneficiaires unite:allocataire
+p062-t480	*	2			calcul:evolution-annuelle grandeur:beneficiaires unite:pourcentage
+p062-t480	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p062-t480	0	*			prestation:aide-personnalisee-au-logement
+p062-t480	1	*			prestation:aide-personnalisee-au-logement statut-d-occupation:proprietaire-occupant
+p062-t480	2	*			prestation:aide-personnalisee-au-logement statut-d-occupation:locataire
+p062-t480	3	*			prestation:allocation-de-logement-sociale
+p062-t480	4	*			prestation:allocation-de-logement-sociale statut-d-occupation:proprietaire-occupant
+p062-t480	5	*			prestation:allocation-de-logement-sociale statut-d-occupation:locataire
+p062-t480	6	*			prestation:allocation-de-logement-familiale
+p062-t480	7	*			prestation:allocation-de-logement-familiale statut-d-occupation:proprietaire-occupant
+p062-t480	8	*			prestation:allocation-de-logement-familiale statut-d-occupation:locataire
+p062-t480	0	1	2428000	1000	
+p062-t480	0	2	-0.2		
+p062-t480	0	3	244		
+p062-t480	1	1	27000	1000	
+p062-t480	1	2	-5.8		
+p062-t480	1	3	188		
+p062-t480	2	1	2401000	1000	
+p062-t480	2	2	-0.1		
+p062-t480	2	3	245		
+p062-t480	3	1	2059000	1000	
+p062-t480	3	2	-0.1		
+p062-t480	3	3	212		
+p062-t480	4	1	23000	1000	
+p062-t480	4	2	-3		
+p062-t480	4	3	148		
+p062-t480	5	1	2036000	1000	
+p062-t480	5	2	-0.1		
+p062-t480	5	3	213		
+p062-t480	6	1	833000	1000	
+p062-t480	6	2	-0.8		
+p062-t480	6	3	330		
+p062-t480	7	1	54000	1000	
+p062-t480	7	2	-4.8		
+p062-t480	7	3	162		
+p062-t480	8	1	778000	1000	
+p062-t480	8	2	-0.5		
+p062-t480	8	3	342		

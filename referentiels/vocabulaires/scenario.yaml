@@ -17,3 +17,13 @@ valeurs:
     nom: Borne basse d'une estimation
   estimation-haute:
     nom: Borne haute d'une estimation
+  trajectoire-de-la-loi-de-transition-energetique:
+    nom: "Trajectoire de la loi de transition énergétique (2015)"
+    # la composante carbone telle que la loi de 2015 la prévoyait, avant la loi de finances pour 2018
+  trajectoire-de-la-loi-de-finances-pour-2018:
+    nom: "Trajectoire de la loi de finances pour 2018"
+    # gelée fin 2018 : les tarifs de 2019 et après n'ont pas été appliqués
+  dpe-apres-la-reforme-des-petites-surfaces:
+    nom: "DPE après la réforme des petites surfaces (juillet 2024)"
+  dpe-avec-le-coefficient-de-l-electricite-a-1-9:
+    nom: "DPE avec le coefficient de conversion de l'électricité à 1,9 (janvier 2026)"

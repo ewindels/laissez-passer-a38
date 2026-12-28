@@ -489,22 +489,19 @@ Or le rythme de rénovation des logements apparaît à ce stade insuffisant au r
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 1 : état du niveau de performance énergétique
-
 <!-- tableau id=p032-t208 pages=32 -->
-- **Titre** : du parc de logements en France
+- **Titre** : Tableau n° 1 : état du niveau de performance énergétique du parc de logements en France
 
-| Étiquette | Échéance de la loi › Climat | Nombre de logements › en 2022 › Parc total | Nombre de logements › en 2022 › Dont locatif privé | Nombre de logements › en 2024 › Parc total | Nombre de logements › en 2024 › Dont locatif privé | Évolution 2022-2024 › Parc total | Évolution 2022-2024 › Dont locatif privé |
+| Étiquette | Échéance de la loi Climat et résilience | Nombre de logements en 2022 › Parc total | Nombre de logements en 2022 › Dont locatif privé | Nombre de logements en 2024 › Parc total | Nombre de logements en 2024 › Dont locatif privé | Évolution 2022-2024 › Parc total | Évolution 2022-2024 › Dont locatif privé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | et résilience |  |  |  |  |  |  |
 | G | 1er janvier 2025 | 2 989 000 | 673 000 | 2 547 000 | 567 000 | - 442 000 | - 107 000 |
-|  |  |  |  |  |  | (- 14,8 %) | (- 15,9 %) |
+| + |  |  |  |  |  | (- 14,8 %) | (- 15,9 %) |
 | F | 1er janvier 2028 | 4 169 000 | 906 000 | 3 272 000 | 737 000 | - 897 000 | - 169 000 |
-|  |  |  |  |  |  | (- 21,5 %) | (-18,7 %) |
+| + |  |  |  |  |  | (- 21,5 %) | (-18,7 %) |
 | E | 1er janvier 2034 | 8 283 000 | 1 851 000 | 8 168 000 | 1 803 000 | - 114 000 | - 48 000 |
-|  |  |  |  |  |  | (- 1,4 %) | (- 2,6 %) |
+| + |  |  |  |  |  | (- 1,4 %) | (- 2,6 %) |
 | A-B-C-D |  | 21 226 000 | 4 529 000 | 23 203 000 | 5 079 000 | \+ 1 977 000 | \+ 549 000 |
-|  |  |  |  |  |  | (+ 9,3 %) | (+12,1 %) |
+| + |  |  |  |  |  | (+ 9,3 %) | (+12,1 %) |
 | Total |  | 36 666 000 | 7 960 000 | 37 189 000 | 8 185 000 | 523 000 | 225 000 |
 
 - **Source** : Cour des comptes d’après le service des données et des études statistiques du Commissariat général au développement durable. France métropolitaine uniquement.
@@ -1431,10 +1428,8 @@ ANNEXES
 
 La part de passoires thermiques dans le parc total de logements recule entre 2022 et 2024, passant de 19,5 % à 15,6 %.
 
-###### Tableau n° 3 : répartition des étiquettes DPE
-
 <!-- tableau id=p087-t254 pages=87 -->
-- **Titre** : de l’ensemble du parc de logements
+- **Titre** : Tableau n° 3 : répartition des étiquettes DPE de l’ensemble du parc de logements
 
 |  | 2022 › En milliers de logements | 2022 › En % | 2023 › En milliers de logements | 2023 › En % | 2024 › En milliers de logements | 2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- |

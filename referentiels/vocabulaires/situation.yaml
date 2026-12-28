@@ -69,3 +69,20 @@ valeurs:
     nom: Déjà formés en 2023
   deja-formes-en-2024:
     nom: Déjà formés en 2024
+  bonus-avec-majoration:
+    nom: "Bonus écologique avec majoration (cinq premiers déciles de revenu)"
+  bonus-sans-majoration:
+    nom: "Bonus écologique sans majoration"
+  bonus-de-7000-euros:
+    nom: "Bonus écologique de 7 000 euros"
+  vehicule-neuf:
+    nom: "Véhicule neuf"
+  vehicule-d-occasion:
+    nom: "Véhicule d'occasion"
+  loyer-superieur-au-loyer-de-reference-majore:
+    nom: "Loyer supérieur au loyer de référence majoré"
+  loyer-inferieur-au-loyer-de-reference-minore:
+    nom: "Loyer inférieur au loyer de référence minoré"
+  hors-locaux-d-hebergement-collectif:
+    nom: "Hors locaux d'hébergement collectif"
+    # les allocataires en logement ordinaire, sans ceux des foyers et des résidences

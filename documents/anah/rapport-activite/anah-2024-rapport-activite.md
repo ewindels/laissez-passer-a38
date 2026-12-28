@@ -15,7 +15,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 81
+    tableau: p081-t251
+    cellule: ['Propriétaires occupants – catégorie « modeste »', 'Nombre de logements aidés']
+    imprime: '11 2672'
+    correct: '112 672'
+    motif: 'Espace mal placée : le rapport 2023 imprime 112 672 (tableau 2, p. 64), et 392,7 M€ / 112 672 logements donnent bien 3 485 €.'
 ---
 
 <!-- p. 1 -->
@@ -1438,28 +1444,30 @@ La rénovation énergétique
 
 Si le nombre total de rénovations énergétiques est quasiment divisé par deux, cela est exclusivement le fait des rénovations par geste. La dynamique marque une nette inflexion en faveur des rénovations d’ampleur, en hausse de 28% en nombre de logements et de quasiment 200% en montants d’aides engagés, et qui représentent maintenant 73% du
 
-MaPrimeRénov’ montant des aides engagées pour la rénovation énergétique. Le doublement de la subvention moyenne par logement dans le cadre des rénovations d’ampleurs traduit aussi l’augmentation de la part des projets très ambitieux, avec des gains énergétiques importants.
+montant des aides engagées pour la rénovation énergétique. Le doublement de la subvention moyenne par logement dans le cadre des rénovations d’ampleurs traduit aussi l’augmentation de la part des projets très ambitieux, avec des gains énergétiques importants.
 
 <!-- tableau id=p081-t251 pages=81 -->
+- **Titre** : MaPrimeRénov’
+
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
-| Propriétaires bailleurs | 2024 | 130 | 0,2 | 1 706 |
-| – catégorie supérieure | 2023 | 1 410 | 2,6 | 1 821 |
-| Propriétaires bailleurs | 2024 | 3 259 | 7,2 | 2 220 |
-| – catégorie intermédiaire | 2023 | 6 274 | 14,4 | 2 294 |
-| Propriétaires bailleurs | 2024 | 2 061 | 6,7 | 3 328 |
-| – catégorie « modestes » | 2023 | 3 886 | 11,9 | 3 079 |
-| Propriétaires bailleurs | 2024 | 3 565 | 16,5 | 4 627 |
-| – catégorie « très modestes » | 2023 | 7 316 | 32,8 | 4 489 |
-| Propriétaires occupants | 2024 | 635 | 1,5 | 2 280 |
-| – catégorie supérieure | 2023 | 11 017 | 25,7 | 2329 |
-| Propriétaires occupants | 2024 | 79 493 | 158,9 | 1 999 |
-| – catégorie intermédiaire | 2023 | 150 445 | 342,3 | 2 275 |
-| Propriétaires occupants | 2024 | 59 549 | 198,8 | 3 339 |
-| – catégorie « modeste » | 2023 | 11 2672 | 392,7 | 3 485 |
-| Propriétaires occupants | 2024 | 100 735 | 513,8 | 5 101 |
-| – catégorie « très modestes » | 2023 | 212 106 | 1129,6 | 5 325,5 |
-|  | 2024 | 249 427 | 903,6 | 3 622 |
+| Propriétaires bailleurs – catégorie supérieure | 2024 | 130 | 0,2 | 1 706 |
+| Propriétaires bailleurs – catégorie supérieure | 2023 | 1 410 | 2,6 | 1 821 |
+| Propriétaires bailleurs – catégorie intermédiaire | 2024 | 3 259 | 7,2 | 2 220 |
+| Propriétaires bailleurs – catégorie intermédiaire | 2023 | 6 274 | 14,4 | 2 294 |
+| Propriétaires bailleurs – catégorie « modestes » | 2024 | 2 061 | 6,7 | 3 328 |
+| Propriétaires bailleurs – catégorie « modestes » | 2023 | 3 886 | 11,9 | 3 079 |
+| Propriétaires bailleurs – catégorie « très modestes » | 2024 | 3 565 | 16,5 | 4 627 |
+| Propriétaires bailleurs – catégorie « très modestes » | 2023 | 7 316 | 32,8 | 4 489 |
+| Propriétaires occupants – catégorie supérieure | 2024 | 635 | 1,5 | 2 280 |
+| Propriétaires occupants – catégorie supérieure | 2023 | 11 017 | 25,7 | 2329 |
+| Propriétaires occupants – catégorie intermédiaire | 2024 | 79 493 | 158,9 | 1 999 |
+| Propriétaires occupants – catégorie intermédiaire | 2023 | 150 445 | 342,3 | 2 275 |
+| Propriétaires occupants – catégorie « modeste » | 2024 | 59 549 | 198,8 | 3 339 |
+| Propriétaires occupants – catégorie « modeste » | 2023 | 11 2672 | 392,7 | 3 485 |
+| Propriétaires occupants – catégorie « très modestes » | 2024 | 100 735 | 513,8 | 5 101 |
+| Propriétaires occupants – catégorie « très modestes » | 2023 | 212 106 | 1129,6 | 5 325,5 |
+| TOTAL | 2024 | 249 427 | 903,6 | 3 622 |
 | TOTAL | 2023 | 505 126 | 1 952,1 | 3 864,5 |
 <!-- /tableau -->
 
@@ -1471,15 +1479,15 @@ MaPrimeRénov’ montant des aides engagées pour la rénovation énergétique. 
 
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
-|  | 2024 | 38 790 | 1 593 | 41 066 |
+| Propriétaires occupants | 2024 | 38 790 | 1 593 | 41 066 |
 | Propriétaires occupants | 2023 | 30 166 | 470,3 | 15 589 |
-| + | 2024 | 3 756 | 95,3 | 25 368 |
+| Propriétaires bailleurs | 2024 | 3 756 | 95,3 | 25 368 |
 | Propriétaires bailleurs | 2023 | 3 784 | 82,4 | 21 787 |
 | Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toute copropriété confondue) | 2024 | 37 971 | 448,7 | 11 818 |
-| + | 2023 | 30 167 | 236,5 | 7 841 |
+| Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toute copropriété confondue) | 2023 | 30 167 | 236,5 | 7 841 |
 | Propriétaires occupants et bailleurs aux niveaux de ressources intermédiaires et supérieurs (forfait MPR Rénovation globale) | 2024 | 10 857 | 248,9 | 22 923 |
-| + | 2023 | 7 496 | 57,8 | 7 712 |
-| + | 2024 | 91 374 | 2 386 | 26 109 |
+| Propriétaires occupants et bailleurs aux niveaux de ressources intermédiaires et supérieurs (forfait MPR Rénovation globale) | 2023 | 7 496 | 57,8 | 7 712 |
+| TOTAL | 2024 | 91 374 | 2 386 | 26 109 |
 | TOTAL | 2023 | 71 613 | 847 | 11 827 |
 <!-- /tableau -->
 

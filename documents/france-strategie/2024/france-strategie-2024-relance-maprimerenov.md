@@ -156,7 +156,7 @@ En 2022, seuls 67 000 rénovations globales ont été subventionnées par l’en
 <!-- tableau id=p008-t171 pages=8 -->
 - **Titre** : Rénovations globales engagées au premier semestre 2023
 
-| Dispositifs | Nombre de dossiers 1er semestre 2022 2023 | Nombre de dossiers 1er semestre 2022 2023 | Montant de subventions (en millions) 1er semestre 2022 2023 | Montant de subventions (en millions) 1er semestre 2022 2023 | Montant de travaux (en millions) 1er semestre 2022 2023 | Montant de travaux (en millions) 1er semestre 2022 2023 |
+| Dispositifs | Nombre de dossiers › 1er semestre › 2022 | Nombre de dossiers › 1er semestre › 2023 | Montant de subventions (en millions) › 1er semestre › 2022 | Montant de subventions (en millions) › 1er semestre › 2023 | Montant de travaux (en millions) › 1er semestre › 2022 | Montant de travaux (en millions) › 1er semestre › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MPR | 2 443 | 4 484 | 18 | 36 | 84 | 188 |
 | MPR Sérénité | 38 264 | 13 978 | 590 | 206 | 1 244 | 466 |
@@ -1797,20 +1797,17 @@ En 2022, 66 604 rénovations globales ont été subventionnées par l’ensemble
 <!-- tableau id=p066-t363 pages=66 -->
 - **Titre** : Tableau 12 – Rénovations globales engagées 2022-2023*
 
-|  | Nombre de dossiers › 2022 | Nombre de dossiers › 2023 | Montant de › subventions › (en millions) › 2022 | Montant de › subventions › (en millions) › 2023 | Montant de › travaux (en millions) › 2022 | Montant de › travaux (en millions) › 2023 | Reste à charge › 2022 | Reste à charge › 2023 |
+|  | Nombre de dossiers › 2022 | Nombre de dossiers › 2023 | Montant de subventions (en millions) › 2022 | Montant de subventions (en millions) › 2023 | Montant de travaux (en millions) › 2022 | Montant de travaux (en millions) › 2023 | Reste à charge › 2022 | Reste à charge › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | 71 % pour les ménages | 70 % pour les ménages |
-| MPR | 2 443 | 4 484 | 18 | 36 | 84 | 188 | intermédiaires 88 % pour les ménages supérieurs | intermédiaires 86 % pour les ménages supérieurs |
+| MPR | 2 443 | 4 484 | 18 | 36 | 84 | 188 | 71 % pour les ménages intermédiaires 88 % pour les ménages supérieurs | 70 % pour les ménages intermédiaires 86 % pour les ménages supérieurs |
 | MPR Sérénité | 38 264 | 13 978 | 590 | 206 | 1 244 | 466 | 48 % | 52 % |
 | MPR Copropriétés | 25 897 logements (soit 523 dossiers) | 8 073 logements (soit 153 dossiers) | 189 | 47 | 459 | 135 | 62 % | 65 % |
 | Total | 66 604 | 26 535 | 797 | 289 | 1 787 | 789 |  |  |
+
+- **Note** : * Seules les données du premier semestre 2023 sont considérées.
+- **Lecture** : au premier semestre 2023, selon les estimations du secrétariat, seuls 4 484 dossiers MaPrimeRénov’ de rénovation globale ont été engagés, soit 1,6 % des dossiers engagés (pour un montant de 188 millions d’euros de travaux et 36 millions d’euros de subventions). Ces travaux représentent 9 % des dossiers financés par MPR Sérénité et sont présentés dans le Tableau 13.
+- **Source** : Anah ; calculs France Stratégie
 <!-- /tableau -->
-
-* Seules les données du premier semestre 2023 sont considérées.
-
-Lecture : au premier semestre 2023, selon les estimations du secrétariat, seuls 4 484 dossiers MaPrimeRénov’ de rénovation globale ont été engagés, soit 1,6 % des dossiers engagés (pour un montant de 188 millions d’euros de travaux et 36 millions d’euros de subventions). Ces travaux représentent 9 % des dossiers financés par MPR Sérénité et sont présentés dans le Tableau 13.
-
-Source : Anah ; calculs France Stratégie
 
 [^1]: 1 Bien que la définition de rénovation globale de MPR ne correspond pas à la définition d’une rénovation performante au sens de la loi, cet indicateur sert de référence en vue des nouveaux objectifs et des modifications dès 2024. Par ailleurs, les données de MPR Sérénité nous permettent d’estimer les sorties de passoires thermiques correspondant à l’atteinte de bâtiments basse consommation.
 

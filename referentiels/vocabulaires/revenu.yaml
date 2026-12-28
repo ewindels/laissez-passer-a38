@@ -12,3 +12,25 @@ valeurs:
     nom: Revenu mensuel par UC de 1 486 à 1 996 euros
   mensuel-par-uc-de-1997-euros-ou-plus:
     nom: Revenu mensuel par UC de 1 997 euros ou plus
+  menages-tres-modestes:
+    nom: Ménages très modestes (plafonds de l'Anah)
+  menages-modestes:
+    nom: Ménages modestes (plafonds de l'Anah)
+  menages-intermediaires:
+    nom: Ménages intermédiaires (plafonds de l'Anah)
+  menages-superieurs:
+    nom: Ménages supérieurs (plafonds de l'Anah)
+  menages-modestes-et-tres-modestes:
+    nom: Ménages modestes et très modestes (plafonds de l'Anah)
+  menages-intermediaires-et-superieurs:
+    nom: Ménages intermédiaires et supérieurs (plafonds de l'Anah)
+  quintile-1-de-revenu-disponible-par-uc:
+    nom: Quintile 1 de revenu disponible par unité de consommation
+  quintile-2-de-revenu-disponible-par-uc:
+    nom: Quintile 2 de revenu disponible par unité de consommation
+  quintile-3-de-revenu-disponible-par-uc:
+    nom: Quintile 3 de revenu disponible par unité de consommation
+  quintile-4-de-revenu-disponible-par-uc:
+    nom: Quintile 4 de revenu disponible par unité de consommation
+  quintile-5-de-revenu-disponible-par-uc:
+    nom: Quintile 5 de revenu disponible par unité de consommation

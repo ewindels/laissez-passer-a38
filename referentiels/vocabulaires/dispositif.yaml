@@ -750,3 +750,42 @@ valeurs:
     # une action de l'initiative 2 du grand plan d'investissement
     motifs:
     - ^amelioration de la performance energetique du parc immobilier de l etat\b
+  maprimerenov:
+    nom: "MaPrimeRénov'"
+    # tous les volets : par geste et rénovations d'ampleur
+  maprimerenov-par-geste:
+    nom: "MaPrimeRénov' par geste"
+    # le volet que l'Anah appelle « MaPrimeRénov' » tout court jusqu'en 2023, forfait rénovation globale compris
+  maprimerenov-renovations-d-ampleur:
+    nom: "MaPrimeRénov', rénovations d'ampleur"
+    # ou « rénovations globales » : Sérénité, Copropriété, Parcours accompagné et forfait rénovation globale
+  maprimerenov-serenite:
+    nom: "MaPrimeRénov' Sérénité"
+    # Habiter mieux Sérénité jusqu'en 2021, remplacé par le Parcours accompagné en 2024
+  maprimerenov-parcours-accompagne:
+    nom: "MaPrimeRénov' Parcours accompagné"
+  maprimerenov-copropriete:
+    nom: "MaPrimeRénov' Copropriété"
+  maprimerenov-renovation-globale:
+    nom: "MaPrimeRénov', forfait rénovation globale"
+    # ménages intermédiaires et supérieurs
+  loc-avantages-avec-travaux:
+    nom: "Loc'Avantages avec travaux"
+  certificats-d-economies-d-energie:
+    nom: "Certificats d'économies d'énergie (CEE)"
+  pret-a-taux-zero-ancien-avec-travaux:
+    nom: "Prêt à taux zéro dans l'ancien avec travaux"
+  bonus-ecologique:
+    nom: "Bonus écologique"
+  prime-a-la-conversion:
+    nom: "Prime à la conversion"
+  leasing-social:
+    nom: "Leasing social de véhicules électriques"
+  aides-a-l-acquisition-de-vehicules-propres:
+    nom: "Aides à l'acquisition de véhicules propres"
+    # bonus écologique, prime à la conversion et leasing social ensemble
+  composante-carbone:
+    nom: "Composante carbone des accises sur les énergies"
+    # ou contribution climat-énergie ; en parler comme d'une « taxe carbone » désigne la même chose
+  encadrement-des-loyers:
+    nom: "Encadrement des loyers"

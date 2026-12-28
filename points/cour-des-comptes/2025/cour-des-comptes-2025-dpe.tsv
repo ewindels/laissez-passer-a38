@@ -1,0 +1,101 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p032-t208	*	*			edition:2025 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine unite:logement
+p032-t208	*	2			exercice:2022
+p032-t208	*	3			exercice:2022 statut-d-occupation:locataire-du-parc-prive
+p032-t208	*	4			exercice:2024
+p032-t208	*	5			exercice:2024 statut-d-occupation:locataire-du-parc-prive
+p032-t208	*	6			calcul:variation periode:2022-2024
+p032-t208	*	7			calcul:variation periode:2022-2024 statut-d-occupation:locataire-du-parc-prive
+p032-t208	0	*			performance-energetique:g
+p032-t208	2	*			performance-energetique:f
+p032-t208	4	*			performance-energetique:e
+p032-t208	6	*			performance-energetique:a-a-d
+p032-t208	0	2	2989000		
+p032-t208	0	3	673000		
+p032-t208	0	4	2547000		
+p032-t208	0	5	567000		
+p032-t208	0	6	-442000		
+p032-t208	0	7	-107000		
+p032-t208	2	2	4169000		
+p032-t208	2	3	906000		
+p032-t208	2	4	3272000		
+p032-t208	2	5	737000		
+p032-t208	2	6	-897000		
+p032-t208	2	7	-169000		
+p032-t208	4	2	8283000		
+p032-t208	4	3	1851000		
+p032-t208	4	4	8168000		
+p032-t208	4	5	1803000		
+p032-t208	4	6	-114000		
+p032-t208	4	7	-48000		
+p032-t208	6	2	21226000		
+p032-t208	6	3	4529000		
+p032-t208	6	4	23203000		
+p032-t208	6	5	5079000		
+p032-t208	6	6	1977000		
+p032-t208	6	7	549000		
+p032-t208	8	2	36666000		
+p032-t208	8	3	7960000		
+p032-t208	8	4	37189000		
+p032-t208	8	5	8185000		
+p032-t208	8	6	523000		
+p032-t208	8	7	225000		
+p087-t254	*	*			edition:2025 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p087-t254	*	1			exercice:2022 unite:logement
+p087-t254	*	2			calcul:part exercice:2022 unite:pourcentage
+p087-t254	*	3			exercice:2023 unite:logement
+p087-t254	*	4			calcul:part exercice:2023 unite:pourcentage
+p087-t254	*	5			exercice:2024 unite:logement
+p087-t254	*	6			calcul:part exercice:2024 unite:pourcentage
+p087-t254	0	*			performance-energetique:a
+p087-t254	1	*			performance-energetique:b
+p087-t254	2	*			performance-energetique:c
+p087-t254	3	*			performance-energetique:d
+p087-t254	4	*			performance-energetique:e
+p087-t254	5	*			performance-energetique:f
+p087-t254	6	*			performance-energetique:g
+p087-t254	0	1	534000	1000	
+p087-t254	0	2	1.5		
+p087-t254	0	3	620000	1000	
+p087-t254	0	4	1.7		
+p087-t254	0	5	861000	1000	
+p087-t254	0	6	2.3		
+p087-t254	1	1	1075000	1000	
+p087-t254	1	2	2.9		
+p087-t254	1	3	1316000	1000	
+p087-t254	1	4	3.6		
+p087-t254	1	5	1563000	1000	
+p087-t254	1	6	4.2		
+p087-t254	2	1	8052000	1000	
+p087-t254	2	2	22		
+p087-t254	2	3	8375000	1000	
+p087-t254	2	4	22.7		
+p087-t254	2	5	9079000	1000	
+p087-t254	2	6	24.4		
+p087-t254	3	1	11564000	1000	
+p087-t254	3	2	31.5		
+p087-t254	3	3	11854000	1000	
+p087-t254	3	4	32.1		
+p087-t254	3	5	11700000	1000	
+p087-t254	3	6	31.5		
+p087-t254	4	1	8283000	1000	
+p087-t254	4	2	22.6		
+p087-t254	4	3	8218000	1000	
+p087-t254	4	4	22.2		
+p087-t254	4	5	8168000	1000	
+p087-t254	4	6	22		
+p087-t254	5	1	4169000	1000	
+p087-t254	5	2	11.4		
+p087-t254	5	3	3803000	1000	
+p087-t254	5	4	10.3		
+p087-t254	5	5	3272000	1000	
+p087-t254	5	6	8.8		
+p087-t254	6	1	2989000	1000	
+p087-t254	6	2	8.2		
+p087-t254	6	3	2767000	1000	
+p087-t254	6	4	7.5		
+p087-t254	6	5	2547000	1000	
+p087-t254	6	6	6.8		
+p087-t254	7	1	36666000	1000	
+p087-t254	7	3	36953000	1000	
+p087-t254	7	5	37189000	1000	

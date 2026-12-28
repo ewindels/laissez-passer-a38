@@ -102,21 +102,21 @@ d’aides distribuées dont 86 % allouées à des ménages aux revenus modestes 
 <!-- tableau id=p003-t141 pages=3 -->
 - **Titre** : Depuis 2020, 2 793 245 logements rénovés, dont 459 223 rénovations d’ampleur.
 
-|  |  |  |  | Propriétaires occupants | Propriétaires bailleurs | TOTAL |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | Nombre de logements |  | 180 612 | 6 813 | 187 425 |
-| › | LA RÉNOVATION PAR GESTE | Montants des aides (en M €) |  | 576,4 | 23,9 | 600,3 |
-|  |  | Aide moyenne par logement | (en €) | 3 192 | 3 516 | 3 203 |
-|  |  | Nombre de logements |  | 55 027 | 7 178 | 62 205 |
-| › | LE PARCOURS ACCOMPAGNÉ * | Montants des aides (en M €) |  | 2 316,6 | 198,2 | 2 514,8 |
-|  |  | Aide moyenne par logement | (en €) | 42 101 | 27 612 | 40 429 |
-|  |  | Nombre de logements |  | - | - | 58 101 |
-| › | MAPRIMERÉNOV’ COPROPRIÉTÉ | Montants des aides (en M €) |  | - | - | 697,3 |
-|  |  | Aide moyenne par logement | (en €) | - | - | 12 001 |
-| TOTAL RÉNOVATIONS |  | Nombre de logements |  |  |  | 120 306 |
-| › D’AMPLEUR |  | Montants des aides (en M €) |  |  |  | 3 212 |
-| TOTAL TOUTES RÉNOVATIONS |  | Nombre de logements |  |  |  | 307 731 |
-| › ÉNERGÉTIQUES |  | Montants des aides (en M €) |  |  |  | 3 812,5 |
+|  |  | Propriétaires occupants | Propriétaires bailleurs | TOTAL |
+| --- | --- | --- | --- | --- |
+| LA RÉNOVATION PAR GESTE | Nombre de logements | 180 612 | 6 813 | 187 425 |
+| LA RÉNOVATION PAR GESTE | Montants des aides (en M €) | 576,4 | 23,9 | 600,3 |
+| LA RÉNOVATION PAR GESTE | Aide moyenne par logement (en €) | 3 192 | 3 516 | 3 203 |
+| LE PARCOURS ACCOMPAGNÉ * | Nombre de logements | 55 027 | 7 178 | 62 205 |
+| LE PARCOURS ACCOMPAGNÉ * | Montants des aides (en M €) | 2 316,6 | 198,2 | 2 514,8 |
+| LE PARCOURS ACCOMPAGNÉ * | Aide moyenne par logement (en €) | 42 101 | 27 612 | 40 429 |
+| MAPRIMERÉNOV’ COPROPRIÉTÉ | Nombre de logements | - | - | 58 101 |
+| MAPRIMERÉNOV’ COPROPRIÉTÉ | Montants des aides (en M €) | - | - | 697,3 |
+| MAPRIMERÉNOV’ COPROPRIÉTÉ | Aide moyenne par logement (en €) | - | - | 12 001 |
+| TOTAL RÉNOVATIONS D’AMPLEUR | Nombre de logements |  |  | 120 306 |
+| TOTAL RÉNOVATIONS D’AMPLEUR | Montants des aides (en M €) |  |  | 3 212 |
+| TOTAL TOUTES RÉNOVATIONS ÉNERGÉTIQUES | Nombre de logements |  |  | 307 731 |
+| TOTAL TOUTES RÉNOVATIONS ÉNERGÉTIQUES | Montants des aides (en M €) |  |  | 3 812,5 |
 
 - **Note** : * Y compris les rénovations énergétiques financées par Ma Prime Logement Décent et Loc’Avantages
 <!-- /tableau -->
@@ -134,7 +134,9 @@ NIVEAU DE REVENUS DES MÉNAGES AIDÉS
 
 |  | EN 2024 | EN 2025 |
 | --- | --- | --- |
-| Coût moyen des travaux par dossier Montant moyen de l’aide Gain énergétique moyen | 55 065 € 36 271 € + 65 % | 59 474 € 40 429 € + 69 % |
+| Coût moyen des travaux par dossier | 55 065 € | 59 474 € |
+| Montant moyen de l’aide | 36 271 € | 40 429 € |
+| Gain énergétique moyen | \+ 65 % | \+ 69 % |
 <!-- /tableau -->
 
 Revenus supérieurs

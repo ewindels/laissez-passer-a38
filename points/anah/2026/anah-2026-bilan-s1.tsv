@@ -1,0 +1,21 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t261	*	*			calcul:moyenne dispositif:maprimerenov-par-geste exercice:2026 mois:janvier-a-juin statut:realisation unite:euro
+p011-t261	*	1			grandeur:montant-des-travaux
+p011-t261	*	2			avancement:engage grandeur:montant
+p011-t261	0	*			revenu:menages-tres-modestes
+p011-t261	1	*			revenu:menages-modestes
+p011-t261	2	*			revenu:menages-intermediaires
+p011-t261	0	1	14627		
+p011-t261	0	2	5636		
+p011-t261	1	1	14369		
+p011-t261	1	2	3761		
+p011-t261	2	1	13780		
+p011-t261	2	2	2119		
+p012-t293	*	*			avancement:engage calcul:moyenne dispositif:maprimerenov-parcours-accompagne exercice:2026 grandeur:montant mois:janvier-a-juin statut:realisation unite:euro
+p012-t293	0	2	41390		revenu:menages-modestes-et-tres-modestes
+p012-t293	1	2	25977		revenu:menages-intermediaires-et-superieurs
+p013-t263	*	*			avancement:engage dispositif:maprimerenov-copropriete exercice:2026 mois:janvier-a-juin statut:realisation
+p013-t263	0	1	437		grandeur:dossiers unite:nombre
+p013-t263	0	2	17146		grandeur:beneficiaires unite:logement
+p013-t263	0	3	11312		calcul:moyenne grandeur:montant unite:euro
+p013-t263	0	4	22881		calcul:moyenne grandeur:montant-des-travaux unite:euro

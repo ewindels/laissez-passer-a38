@@ -1,0 +1,14 @@
+cle: statut-d-occupation
+sens: "le rapport au logement de celui qui l'occupe, ou qui reçoit l'aide"
+absent: "tous les statuts"
+valeurs:
+  proprietaire-occupant:
+    nom: "Propriétaire occupant"
+  proprietaire-bailleur:
+    nom: "Propriétaire bailleur"
+  locataire:
+    nom: "Locataire"
+  locataire-du-parc-prive:
+    nom: "Locataire du parc privé"
+  locataire-du-parc-social:
+    nom: "Locataire du parc social"

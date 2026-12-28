@@ -1,0 +1,140 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p004-t440	*	*			edition:2025 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
+p004-t440	*	1			exercice:2023 unite:logement
+p004-t440	*	2			calcul:part exercice:2023 unite:pourcentage
+p004-t440	*	3			exercice:2024 unite:logement
+p004-t440	*	4			calcul:part exercice:2024 unite:pourcentage
+p004-t440	*	5			exercice:2025 unite:logement
+p004-t440	*	6			calcul:part exercice:2025 unite:pourcentage
+p004-t440	0	*			categorie-de-logement:residence-principale
+p004-t440	1	*			categorie-de-logement:residence-principale type-de-logement:appartement
+p004-t440	2	*			categorie-de-logement:residence-principale type-de-logement:maison
+p004-t440	3	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-prive
+p004-t440	4	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement
+p004-t440	5	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-prive type-de-logement:maison
+p004-t440	6	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-social
+p004-t440	7	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-social type-de-logement:appartement
+p004-t440	8	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-social type-de-logement:maison
+p004-t440	9	*			categorie-de-logement:residence-principale statut-d-occupation:proprietaire-occupant
+p004-t440	10	*			categorie-de-logement:residence-principale statut-d-occupation:proprietaire-occupant type-de-logement:appartement
+p004-t440	11	*			categorie-de-logement:residence-principale statut-d-occupation:proprietaire-occupant type-de-logement:maison
+p004-t440	12	*			categorie-de-logement:residence-secondaire
+p004-t440	13	*			categorie-de-logement:logement-vacant
+p004-t440	0	1	4751000	1000	
+p004-t440	0	2	15.7		
+p004-t440	0	3	4242000	1000	
+p004-t440	0	4	13.9		
+p004-t440	0	5	3915000	1000	
+p004-t440	0	6	12.7		
+p004-t440	1	1	1800000	1000	
+p004-t440	1	2	13.4		
+p004-t440	1	3	1601000	1000	
+p004-t440	1	4	11.7		
+p004-t440	1	5	1349000	1000	
+p004-t440	1	6	9.7		
+p004-t440	2	1	2951000	1000	
+p004-t440	2	2	17.5		
+p004-t440	2	3	2642000	1000	
+p004-t440	2	4	15.6		
+p004-t440	2	5	2566000	1000	
+p004-t440	2	6	15.1		
+p004-t440	3	1	1494000	1000	
+p004-t440	3	2	18.5		
+p004-t440	3	3	1303000	1000	
+p004-t440	3	4	15.9		
+p004-t440	3	5	1147000	1000	
+p004-t440	3	6	13.8		
+p004-t440	4	1	957000	1000	
+p004-t440	4	2	16.6		
+p004-t440	4	3	835000	1000	
+p004-t440	4	4	14.6		
+p004-t440	4	5	694000	1000	
+p004-t440	4	6	12		
+p004-t440	5	1	536000	1000	
+p004-t440	5	2	21.4		
+p004-t440	5	3	468000	1000	
+p004-t440	5	4	18.9		
+p004-t440	5	5	453000	1000	
+p004-t440	5	6	18.1		
+p004-t440	6	1	380000	1000	
+p004-t440	6	2	8.1		
+p004-t440	6	3	351000	1000	
+p004-t440	6	4	7.4		
+p004-t440	6	5	284000	1000	
+p004-t440	6	6	5.8		
+p004-t440	7	1	323000	1000	
+p004-t440	7	2	8.2		
+p004-t440	7	3	307000	1000	
+p004-t440	7	4	7.7		
+p004-t440	7	5	250000	1000	
+p004-t440	7	6	6.1		
+p004-t440	8	1	57000	1000	
+p004-t440	8	2	7.3		
+p004-t440	8	3	44000	1000	
+p004-t440	8	4	5.8		
+p004-t440	8	5	34000	1000	
+p004-t440	8	6	4.3		
+p004-t440	9	1	2876000	1000	
+p004-t440	9	2	16.5		
+p004-t440	9	3	2588000	1000	
+p004-t440	9	4	14.6		
+p004-t440	9	5	2485000	1000	
+p004-t440	9	6	14		
+p004-t440	10	1	518000	1000	
+p004-t440	10	2	13.3		
+p004-t440	10	3	459000	1000	
+p004-t440	10	4	11.5		
+p004-t440	10	5	405000	1000	
+p004-t440	10	6	10		
+p004-t440	11	1	2358000	1000	
+p004-t440	11	2	17.4		
+p004-t440	11	3	2130000	1000	
+p004-t440	11	4	15.6		
+p004-t440	11	5	2080000	1000	
+p004-t440	11	6	15.2		
+p004-t440	12	1	1087000	1000	
+p004-t440	12	2	29.5		
+p004-t440	12	3	975000	1000	
+p004-t440	12	4	26.6		
+p004-t440	12	5	942000	1000	
+p004-t440	12	6	25.6		
+p004-t440	13	1	731000	1000	
+p004-t440	13	2	24.1		
+p004-t440	13	3	601000	1000	
+p004-t440	13	4	20.4		
+p004-t440	13	5	523000	1000	
+p004-t440	13	6	18.4		
+p006-t476	*	*			categorie-de-logement:residence-principale edition:2025 exercice:2025 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
+p006-t476	*	1			unite:logement
+p006-t476	*	2			calcul:part unite:pourcentage
+p006-t476	*	3			scenario:dpe-avec-le-coefficient-de-l-electricite-a-1-9 unite:logement
+p006-t476	*	4			calcul:part scenario:dpe-avec-le-coefficient-de-l-electricite-a-1-9 unite:pourcentage
+p006-t476	7	*			type-de-logement:appartement
+p006-t476	8	*			type-de-logement:maison
+p006-t476	10	*			statut-d-occupation:locataire-du-parc-prive
+p006-t476	11	*			statut-d-occupation:locataire-du-parc-social
+p006-t476	12	*			statut-d-occupation:proprietaire-occupant
+p006-t476	0	1	3915000	1000	
+p006-t476	0	2	12.7		
+p006-t476	0	3	3221000	1000	
+p006-t476	0	4	10.4		
+p006-t476	7	1	1349000	1000	
+p006-t476	7	2	9.7		
+p006-t476	7	3	1029000	1000	
+p006-t476	7	4	7.4		
+p006-t476	8	1	2566000	1000	
+p006-t476	8	2	15.1		
+p006-t476	8	3	2193000	1000	
+p006-t476	8	4	12.9		
+p006-t476	10	1	1147000	1000	
+p006-t476	10	2	13.8		
+p006-t476	10	3	871000	1000	
+p006-t476	10	4	10.5		
+p006-t476	11	1	284000	1000	
+p006-t476	11	2	5.8		
+p006-t476	11	3	231000	1000	
+p006-t476	11	4	4.8		
+p006-t476	12	1	2485000	1000	
+p006-t476	12	2	14		
+p006-t476	12	3	2120000	1000	
+p006-t476	12	4	11.9		

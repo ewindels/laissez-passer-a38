@@ -1,0 +1,10 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p059-t243	*	*			avancement:engage grandeur:montant statut:realisation unite:euro
+p059-t243	*	1			exercice:2020
+p059-t243	*	2			exercice:2022
+p059-t243	0	*			dispositif:maprimerenov-par-geste
+p059-t243	1	*			dispositif:maprimerenov-serenite
+p059-t243	0	1	570000000	1000000	
+p059-t243	0	2	2462000000	1000000	
+p059-t243	1	1	368000000	1000000	
+p059-t243	1	2	503000000	1000000	

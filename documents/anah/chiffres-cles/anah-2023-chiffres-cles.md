@@ -79,15 +79,15 @@ LOGEMENTS EN COPROPRIÉTÉ
 
 |  |  | Propriétaires occupants | Propriétaires bailleurs | TOTAL |
 | --- | --- | --- | --- | --- |
-|  | Nombre de logements | 486 240 | 18 886 | 505 126 |
-|  | Montants des aides (en M€) | 1 890,3 | 61,8 | 1 952 |
-|  | Aide moyenne par logement (en €) | 3 887 | 3 271 | 3 864 |
-|  | Nombre de logements | 30 166 | 3 784 | 33 950 |
-|  | Montants des aides (en M€) | 470,3 | 82,4 | 552,7 |
-|  | Aide moyenne par logement (en €) | 15 589 | 21 787 | 16 280 |
-| › Copropriété | Nombre de logements | - | - | 30 167 |
-| › | Montants des aides (en M€) | - | - | 236,5 |
-| › | Aide moyenne par logement (en €) | - | - | 7 841 |
+| MaPrimeRénov’ | Nombre de logements | 486 240 | 18 886 | 505 126 |
+| MaPrimeRénov’ | Montants des aides (en M€) | 1 890,3 | 61,8 | 1 952 |
+| MaPrimeRénov’ | Aide moyenne par logement (en €) | 3 887 | 3 271 | 3 864 |
+| MaPrimeRénov’ Sérénité | Nombre de logements | 30 166 | 3 784 | 33 950 |
+| MaPrimeRénov’ Sérénité | Montants des aides (en M€) | 470,3 | 82,4 | 552,7 |
+| MaPrimeRénov’ Sérénité | Aide moyenne par logement (en €) | 15 589 | 21 787 | 16 280 |
+| MaPrimeRénov’ Copropriété | Nombre de logements | - | - | 30 167 |
+| MaPrimeRénov’ Copropriété | Montants des aides (en M€) | - | - | 236,5 |
+| MaPrimeRénov’ Copropriété | Aide moyenne par logement (en €) | - | - | 7 841 |
 <!-- /tableau -->
 
 ###### AIDES AUX COPROPRIÉTÉS

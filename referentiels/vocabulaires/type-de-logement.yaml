@@ -1,0 +1,8 @@
+cle: type-de-logement
+sens: "la forme du logement"
+absent: "appartements et maisons"
+valeurs:
+  appartement:
+    nom: "Appartement"
+  maison:
+    nom: "Maison"

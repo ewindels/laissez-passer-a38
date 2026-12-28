@@ -33,3 +33,7 @@ valeurs:
     # une exécution « au 30 juin »
   juin-a-decembre:
     nom: "De juin à décembre"
+  janvier-a-mars:
+    nom: "De janvier à mars"
+  janvier-au-16-juin:
+    nom: "Du 1er janvier au 16 juin"

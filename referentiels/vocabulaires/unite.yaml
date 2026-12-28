@@ -75,3 +75,9 @@ valeurs:
     nom: "Consultation par an et par habitant (standardisé)"
   metre-carre-de-surface-utile-nette-par-poste-de-travail:
     nom: "Mètre carré de surface utile nette (SUN) par poste de travail"
+  logement:
+    nom: Logement
+  megawattheure:
+    nom: Mégawattheure
+  euro-par-tonne-de-co2:
+    nom: Euro par tonne de CO2

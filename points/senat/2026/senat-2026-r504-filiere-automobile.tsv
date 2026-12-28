@@ -1,0 +1,73 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p199-t394	*	*			statut:realisation
+p199-t394	*	1			exercice:2018 grandeur:beneficiaires unite:vehicule
+p199-t394	*	2			exercice:2018 grandeur:depense unite:euro
+p199-t394	*	3			exercice:2019 grandeur:beneficiaires unite:vehicule
+p199-t394	*	4			exercice:2019 grandeur:depense unite:euro
+p199-t394	*	5			exercice:2020 grandeur:beneficiaires unite:vehicule
+p199-t394	*	6			exercice:2020 grandeur:depense unite:euro
+p199-t394	*	7			exercice:2021 grandeur:beneficiaires unite:vehicule
+p199-t394	*	8			exercice:2021 grandeur:depense unite:euro
+p199-t394	*	9			exercice:2022 grandeur:beneficiaires unite:vehicule
+p199-t394	*	10			exercice:2022 grandeur:depense unite:euro
+p199-t394	*	11			exercice:2023 grandeur:beneficiaires unite:vehicule
+p199-t394	*	12			exercice:2023 grandeur:depense unite:euro
+p199-t394	*	13			exercice:2024 grandeur:beneficiaires unite:vehicule
+p199-t394	*	14			exercice:2024 grandeur:depense unite:euro
+p199-t394	*	15			exercice:2025 grandeur:beneficiaires mois:janvier-au-16-juin unite:vehicule
+p199-t394	*	16			exercice:2025 grandeur:depense mois:janvier-au-16-juin unite:euro
+p199-t394	0	*			dispositif:bonus-ecologique
+p199-t394	1	*			dispositif:prime-a-la-conversion
+p199-t394	2	*			dispositif:leasing-social
+p199-t394	3	*			dispositif:aides-a-l-acquisition-de-vehicules-propres
+p199-t394	0	1	33366		
+p199-t394	0	2	177800000	1000000	
+p199-t394	0	3	43741		
+p199-t394	0	4	261100000	1000000	
+p199-t394	0	5	96205		
+p199-t394	0	6	538300000	1000000	
+p199-t394	0	7	239068		
+p199-t394	0	8	1016000000	1000000	
+p199-t394	0	9	270204		
+p199-t394	0	10	1053100000	1000000	
+p199-t394	0	11	278099		
+p199-t394	0	12	1195000000	1000000	
+p199-t394	0	13	234396		
+p199-t394	0	14	1184600000	1000000	
+p199-t394	0	15	51048		
+p199-t394	0	16	220700000	1000000	
+p199-t394	1	2	363500000	1000000	
+p199-t394	1	3	366500		
+p199-t394	1	4	797600000	1000000	
+p199-t394	1	5	183484		
+p199-t394	1	6	525900000	1000000	
+p199-t394	1	7	112155		
+p199-t394	1	8	282100000	1000000	
+p199-t394	1	9	89310		
+p199-t394	1	10	234300000	1000000	
+p199-t394	1	11	67987		
+p199-t394	1	12	205100000	1000000	
+p199-t394	1	13	48892		
+p199-t394	1	14	162000000	1000000	
+p199-t394	1	15	7196		
+p199-t394	1	16	24700000	1000000	
+p199-t394	2	13	45582		
+p199-t394	2	14	265700000	1000000	
+p199-t394	2	15	1147		
+p199-t394	2	16	6400000	1000000	
+p199-t394	3	1	33366		
+p199-t394	3	2	541200000	1000000	
+p199-t394	3	3	410241		
+p199-t394	3	4	1058800000	1000000	
+p199-t394	3	5	279689		
+p199-t394	3	6	1064200000	1000000	
+p199-t394	3	7	351223		
+p199-t394	3	8	1298200000	1000000	
+p199-t394	3	9	359514		
+p199-t394	3	10	1287400000	1000000	
+p199-t394	3	11	346086		
+p199-t394	3	12	1400500000	1000000	
+p199-t394	3	13	328870		
+p199-t394	3	14	1612300000	1000000	
+p199-t394	3	15	59391		
+p199-t394	3	16	251800000	1000000	

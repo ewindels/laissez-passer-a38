@@ -349,12 +349,11 @@ NB : Certains dossiers engagés ont été déposés en 2024.
 POUR LA RÉNOVATION PAR GESTE
 
 <!-- tableau id=p012-t261 pages=12 -->
-|  |  |  |
-| --- | --- | --- |
 |  | Montant moyen des travaux déclarés (TTC) | Montant moyen de subvention MaPrimeRénov’ |
-| › TMO | 13 300 € | 4 737 € |
-| ›› MO | 12 818 € | 3 100 € |
-| ›› INT | 12 458 € | 1 832 € |
+| --- | --- | --- |
+| TMO | 13 300 € | 4 737 € |
+| MO | 12 818 € | 3 100 € |
+| INT | 12 458 € | 1 832 € |
 <!-- /tableau -->
 
 INT 38%
@@ -394,14 +393,17 @@ POUR LA RÉNOVATION D’AMPLEUR (MPR PARCOURS ACCOMPAGNE)
 RÉPARTITION DES RÉNOVATIONS D’AMPLEUR (MPR PARCOURS ACCOMPAGNE UNIQUEMENT) FINANCÉES SELON LES REVENUS DES MÉNAGES (PROPRIÉTAIRES OCCUPANTS)
 
 <!-- tableau id=p014-t206 pages=14 -->
-|  |  |  |
+| Données 2025 À l’engagement sur MPR parcours accompagné | Montant moyen des travaux déclarés | Montant moyen de subvention MaPrimeRénov’ |
 | --- | --- | --- |
-| Données 2025 À l’engagement sur MPR parcours accompagné | Montant moyen des travaux déclarés | Montant moyen MaPrimeRénov’de subvention |
-| › TMO/MO | 57 556 € HT | 45 396 € |
-| ›› INT/SUP | 64 766 € TTC | 25 867 € |
-| ›› Pour comparaison Données 2024 à l’engagement | Montant moyen des travaux réalisés | Montant moyen de subvention MaPrimeRénov’ |
-| ››› TMO/MO | 53 200 € HT | 39 680 € |
-| ›› INT/SUP | 60 084 € TTC | 23 017 € |
+| TMO/MO | 57 556 € HT | 45 396 € |
+| INT/SUP | 64 766 € TTC | 25 867 € |
+<!-- /tableau -->
+
+<!-- tableau id=p014-t374 pages=14 -->
+| Pour comparaison Données 2024 à l’engagement | Montant moyen des travaux réalisés | Montant moyen de subvention MaPrimeRénov’ |
+| --- | --- | --- |
+| TMO/MO | 53 200 € HT | 39 680 € |
+| INT/SUP | 60 084 € TTC | 23 017 € |
 <!-- /tableau -->
 
 9%
@@ -429,12 +431,11 @@ DE MÉNAGESAUX REVENUS MODESTES
 POUR LA RÉNOVATION DES COPROPRIETES
 
 <!-- tableau id=p015-t263 pages=15 -->
-|  |  |  |
-| --- | --- | --- |
-| Année de construction | Nombre de Nombrede Montants moyens dossiers logements de subventions par engagés engagés logement | Montants moyens de travaux par logement (€ HT) |
-| › 1949 ou avant | 122 1 882 14 949 € | 27 324 € |
-| ›› Entre 1950 et 1975 | 960 47 646 12 241 € | 22 625 € |
-| ›› 1976 ou après | 169 8 573 10 019 € | 21 031 € |
+| Année de construction | Nombre de dossiers engagés | Nombre de logements engagés | Montants moyens de subventions par logement | Montants moyens de travaux par logement (€ HT) |
+| --- | --- | --- | --- | --- |
+| 1949 ou avant | 122 | 1 882 | 14 949 € | 27 324 € |
+| Entre 1950 et 1975 | 960 | 47 646 | 12 241 € | 22 625 € |
+| 1976 ou après | 169 | 8 573 | 10 019 € | 21 031 € |
 <!-- /tableau -->
 
 58 101
@@ -565,33 +566,32 @@ ISOLATION DES MURS PAR L’EXTÉRIEUR
 <!-- tableau id=p020-t102 pages=20 -->
 - **Titre** : PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 
-|  |
-| --- |
-| Pourcentage de Plafond des Nombre de % en financement Montants de Montants de Montants Montants dépenses gestes de nombre de Anah (montant Type de travaux travaux subventions moyens des moyens des éligibles MPR (à travaux travaux moyen des primes engagés engagées travaux subventions titre indicatif) engagés engagés / montant moyen des travaux) |
-| Bardage ventilé (en outre-mer uniquement) 75€/m² 31 0% 282 755 € 152 568 € 9 121 € 4 922 € 54% |
-| Chaudière à bûches 16 000 € 805 0% 16 302 283 € 2 643 823 € 20 251 € 3 284 € 16% |
-| Chaudière à granulés 18 000 € 4 048 2% 82 167 052 € 17 730 411 € 20 298 € 4 380 € 22% |
-| Chaudière gaz THPE NC 82 0% 404 000 € 86 356 € 4 927 € 1 053 € 21% |
-| Chauffage solaire combiné 16 000 € 10 629 5% 153 502 686 € 92 776 265 € 14 442 € 8 729 € 60% |
-| Chauffe-eau solaire individuel 7 000 € 3 304 1% 17 733 910 € 11 578 062 € 5 367 € 3 504 € 65% |
-| Chauffe-eau solaire individuel Outre-mer (en outre-2 600 € 612 0% 1 797 828 € 706 247 € 2 938 € 1 154 € 39% mer uniquement) |
-| Chauffe-eau thermodynamique 3 500 € 20 590 9% 68 447 887 € 17 263 591 € 3 324 € 838 € 25% |
-| Dépose de cuve à fioul 4 4 971 2% 5 737 3 372 1 59% 000 € 100 € 180 € 154 € 678 € |
-| Foyer fermé, insert 4 000 € 6 670 3% 46 215 697 € 5 473 965 € 6 929 € 821 € 12% |
-| Isolation de la toiture en pente -plafond de combles 75€/m² 7 592 3% 80 843 586 € 11 006 536 € 10 649 € 1 450 € 14% |
-| Isolation de la toiture-terrasse 180€/m² 339 0% 4 186 174 € 1 128 818 € 12 349 € 3 330 € 27% |
-| Isolation des murs par l'extérieur 150€/m² 24 876 11% 512 698 523 € 117 644 096 € 20 610 € 4 729 € 23% |
-| Isolation des murs par l'intérieur 70€/m² 4 683 2% 31 078 469 € 6 559 289 € 6 636 € 1 401 € 21% |
-| Partie thermique d'un panneau hybride 4 000 € 223 0% 877 119 € 344 291 € 3 933 € 1 544 € 39% |
-| Poêle à bûches 4 000 € 21 351 9% 130 569 311 € 20 158 382 € 6 115 € 944 € 15% |
-| Poêle à granulés 5 000 € 43 342 19% 279 928 913 € 45 387 459 € 6 459 € 1 047 € 16% |
-| Pompe à chaleur air / eau 12 000 € 60 320 26% 861 278 304 € 240 433 764 € 14 278 € 3 986 € 28% |
-| Pompes à chaleur géothermique 18 000 € 2 379 1% 45 680 136 € 21 572 872 € 19 201 € 9 068 € 47% |
-| Protection solaire de toiture (en outre-mer 200€/m² 76 0% 640 125 € 229 489 € 8 423 € 3 020 € 36% uniquement) |
-| Remplacement des fenêtres ou porte-fenêtres 1 000€/équipement 14 648 6% 135 847 822 € 6 957 605 € 9 274 € 475 € 5% |
-| Réseau de chaleur et de froid 1 800 € 84 0% 291 045 € 38 591 € 3 465 € 459 € 13% |
-| Sur-toiture ventilée (en outre-mer uniquement) 75€/m² 144 0% 3 733 724 € 1 311 519 € 25 929 € 9 108 € 35% |
-| Ventilation double flux 6 000 € 1 272 1% 4 715 384 € 2 917 059 € 3 707 € 2 293 € 62% |
+| Type de travaux | Plafond des dépenses éligibles MPR (à titre indicatif) | Nombre de gestes de travaux engagés | % en nombre de travaux engagés | Montants de travaux engagés | Montants de subventions engagées | Montants moyens des travaux | Montants moyens des subventions | Pourcentage de financement Anah (montant moyen des primes / montant moyen des travaux) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bardage ventilé (en outre-mer uniquement) | 75€/m² | 31 | 0% | 282 755 € | 152 568 € | 9 121 € | 4 922 € | 54% |
+| Chaudière à bûches | 16 000 € | 805 | 0% | 16 302 283 € | 2 643 823 € | 20 251 € | 3 284 € | 16% |
+| Chaudière à granulés | 18 000 € | 4 048 | 2% | 82 167 052 € | 17 730 411 € | 20 298 € | 4 380 € | 22% |
+| Chaudière gaz THPE | NC | 82 | 0% | 404 000 € | 86 356 € | 4 927 € | 1 053 € | 21% |
+| Chauffage solaire combiné | 16 000 € | 10 629 | 5% | 153 502 686 € | 92 776 265 € | 14 442 € | 8 729 € | 60% |
+| Chauffe-eau solaire individuel | 7 000 € | 3 304 | 1% | 17 733 910 € | 11 578 062 € | 5 367 € | 3 504 € | 65% |
+| Chauffe-eau solaire individuel Outre-mer (en outre-mer uniquement) | 2 600 € | 612 | 0% | 1 797 828 € | 706 247 € | 2 938 € | 1 154 € | 39% |
+| Chauffe-eau thermodynamique | 3 500 € | 20 590 | 9% | 68 447 887 € | 17 263 591 € | 3 324 € | 838 € | 25% |
+| Dépose de cuve à fioul | 4 000 € | 4 971 | 2% | 5 737 100 € | 3 372 180 € | 1 154 € | 678 € | 59% |
+| Foyer fermé, insert | 4 000 € | 6 670 | 3% | 46 215 697 € | 5 473 965 € | 6 929 € | 821 € | 12% |
+| Isolation de la toiture en pente - plafond de combles | 75€/m² | 7 592 | 3% | 80 843 586 € | 11 006 536 € | 10 649 € | 1 450 € | 14% |
+| Isolation de la toiture-terrasse | 180€/m² | 339 | 0% | 4 186 174 € | 1 128 818 € | 12 349 € | 3 330 € | 27% |
+| Isolation des murs par l'extérieur | 150€/m² | 24 876 | 11% | 512 698 523 € | 117 644 096 € | 20 610 € | 4 729 € | 23% |
+| Isolation des murs par l'intérieur | 70€/m² | 4 683 | 2% | 31 078 469 € | 6 559 289 € | 6 636 € | 1 401 € | 21% |
+| Partie thermique d'un panneau hybride | 4 000 € | 223 | 0% | 877 119 € | 344 291 € | 3 933 € | 1 544 € | 39% |
+| Poêle à bûches | 4 000 € | 21 351 | 9% | 130 569 311 € | 20 158 382 € | 6 115 € | 944 € | 15% |
+| Poêle à granulés | 5 000 € | 43 342 | 19% | 279 928 913 € | 45 387 459 € | 6 459 € | 1 047 € | 16% |
+| Pompe à chaleur air / eau | 12 000 € | 60 320 | 26% | 861 278 304 € | 240 433 764 € | 14 278 € | 3 986 € | 28% |
+| Pompes à chaleur géothermique | 18 000 € | 2 379 | 1% | 45 680 136 € | 21 572 872 € | 19 201 € | 9 068 € | 47% |
+| Protection solaire de toiture (en outre-mer uniquement) | 200€/m² | 76 | 0% | 640 125 € | 229 489 € | 8 423 € | 3 020 € | 36% |
+| Remplacement des fenêtres ou porte-fenêtres | 1 000€/équipement | 14 648 | 6% | 135 847 822 € | 6 957 605 € | 9 274 € | 475 € | 5% |
+| Réseau de chaleur et de froid | 1 800 € | 84 | 0% | 291 045 € | 38 591 € | 3 465 € | 459 € | 13% |
+| Sur-toiture ventilée (en outre-mer uniquement) | 75€/m² | 144 | 0% | 3 733 724 € | 1 311 519 € | 25 929 € | 9 108 € | 35% |
+| Ventilation double flux | 6 000 € | 1 272 | 1% | 4 715 384 € | 2 917 059 € | 3 707 € | 2 293 € | 62% |
 <!-- /tableau -->
 
 <!-- p. 21 -->

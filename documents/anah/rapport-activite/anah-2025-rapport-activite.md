@@ -1669,30 +1669,30 @@ Les deux dispositifs MaPrimeRénov’ ont connu des évolutions diamétralement 
 
 Le parcours accompagné pour la rénovation d’ampleur a enregistré une hausse de 35 % du volume d’aides versées pour se fixer à 3,2 Mds€. Malgré la fermeture du guichet de dépôt (de fin juin à septembre 2025), la diminution des plafonds de subvention et la restriction d’éligibilité aux logements classés E, F ou G à partir de septembre 2025 ; le nombre de logements rénovés a connu une croissance de 32 % pour atteindre +120 000 logements.
 
-La rénovation énergétique par geste de travaux, en revanche, a subi une baisse
-
-MaPrimeRénov’ de 33 % du volume d’aides versées pour descendre à +600 M€, en raison de deux phénomènes : une diminution de 25 % du nombre de dossiers déposés, ainsi qu’une réduction de 400 € du montant moyen de la prime sollicitée par projet de rénovation. Ce ralentissement peut s’expliquer par plusieurs événements : une baisse progressive de la prime allouée pour les équipements de chauffage biomasse au cours de 2024, suivie d’une suppression totale en 2025 pour les chaudières à bois, mais surtout par une bascule des candidats à la rénovation énergétique vers le dispositif MaPrimeRénov’ Rénovation d’ampleur, plus ambitieux en termes d’objectifs, d’accompagnement et de subventions allouées.
+La rénovation énergétique par geste de travaux, en revanche, a subi une baisse de 33 % du volume d’aides versées pour descendre à +600 M€, en raison de deux phénomènes : une diminution de 25 % du nombre de dossiers déposés, ainsi qu’une réduction de 400 € du montant moyen de la prime sollicitée par projet de rénovation. Ce ralentissement peut s’expliquer par plusieurs événements : une baisse progressive de la prime allouée pour les équipements de chauffage biomasse au cours de 2024, suivie d’une suppression totale en 2025 pour les chaudières à bois, mais surtout par une bascule des candidats à la rénovation énergétique vers le dispositif MaPrimeRénov’ Rénovation d’ampleur, plus ambitieux en termes d’objectifs, d’accompagnement et de subventions allouées.
 
 <!-- tableau id=p073-t307 pages=73 -->
+- **Titre** : MaPrimeRénov’
+
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
-| Propriétaires bailleurs | 2025 | 36 | 0,1 | 2 282 |
-| – catégorie supérieure | 2024 | 130 | 0,2 | 1 706 |
-| Propriétaires bailleurs | 2025 | 2 520 | 5,5 | 2 181 |
-| – catégorie intermédiaire | 2024 | 3 259 | 7,2 | 2 220 |
-| Propriétaires bailleurs | 2025 | 1 597 | 5,5 | 3 463 |
-| – catégorie « modestes » | 2024 | 2 061 | 6,7 | 3 328 |
-| Propriétaires bailleurs | 2025 | 2 660 | 12,8 | 4 829 |
-| – catégorie « très modestes » | 2024 | 3 565 | 16,5 | 4 627 |
-| Propriétaires occupants | 2025 | 183 | 0,5 | 2 887 |
-| – catégorie supérieure | 2024 | 635 | 1,5 | 2 280 |
-| Propriétaires occupants | 2025 | 68 525 | 124,1 | 1 812 |
-| – catégorie intermédiaire | 2024 | 79 493 | 158,9 | 1 999 |
-| Propriétaires occupants | 2025 | 45 535 | 139,8 | 3 071 |
-| – catégorie « modestes » | 2024 | 59 549 | 198,8 | 3 339 |
-| Propriétaires occupants | 2025 | 66 369 | 311,9 | 4 700 |
-| – catégorie « très modestes » | 2024 | 100 735 | 513,8 | 5 101 |
-|  | 2025 | 187 425 | 600,4 | 3 203 |
+| Propriétaires bailleurs – catégorie supérieure | 2025 | 36 | 0,1 | 2 282 |
+| Propriétaires bailleurs – catégorie supérieure | 2024 | 130 | 0,2 | 1 706 |
+| Propriétaires bailleurs – catégorie intermédiaire | 2025 | 2 520 | 5,5 | 2 181 |
+| Propriétaires bailleurs – catégorie intermédiaire | 2024 | 3 259 | 7,2 | 2 220 |
+| Propriétaires bailleurs – catégorie « modestes » | 2025 | 1 597 | 5,5 | 3 463 |
+| Propriétaires bailleurs – catégorie « modestes » | 2024 | 2 061 | 6,7 | 3 328 |
+| Propriétaires bailleurs – catégorie « très modestes » | 2025 | 2 660 | 12,8 | 4 829 |
+| Propriétaires bailleurs – catégorie « très modestes » | 2024 | 3 565 | 16,5 | 4 627 |
+| Propriétaires occupants – catégorie supérieure | 2025 | 183 | 0,5 | 2 887 |
+| Propriétaires occupants – catégorie supérieure | 2024 | 635 | 1,5 | 2 280 |
+| Propriétaires occupants – catégorie intermédiaire | 2025 | 68 525 | 124,1 | 1 812 |
+| Propriétaires occupants – catégorie intermédiaire | 2024 | 79 493 | 158,9 | 1 999 |
+| Propriétaires occupants – catégorie « modestes » | 2025 | 45 535 | 139,8 | 3 071 |
+| Propriétaires occupants – catégorie « modestes » | 2024 | 59 549 | 198,8 | 3 339 |
+| Propriétaires occupants – catégorie « très modestes » | 2025 | 66 369 | 311,9 | 4 700 |
+| Propriétaires occupants – catégorie « très modestes » | 2024 | 100 735 | 513,8 | 5 101 |
+| TOTAL | 2025 | 187 425 | 600,4 | 3 203 |
 | TOTAL | 2024 | 249 427 | 903,6 | 3 622 |
 <!-- /tableau -->
 
@@ -1704,15 +1704,15 @@ MaPrimeRénov’ de 33 % du volume d’aides versées pour descendre à +600 M
 
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
-|  | 2025 | 55 027 | 2 316,6 | 42 101 |
+| Propriétaires occupants | 2025 | 55 027 | 2 316,6 | 42 101 |
 | Propriétaires occupants | 2024 | 38 790 | 1 593 | 41 066 |
-| + | 2025 | 7 178 | 198,2 | 27 612 |
+| Propriétaires bailleurs | 2025 | 7 178 | 198,2 | 27 612 |
 | Propriétaires bailleurs | 2024 | 3 756 | 95,3 | 25 368 |
 | Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toute copropriété confondue) | 2025 | 58 101 | 697,3 | 12 001 |
-| + | 2024 | 37 971 | 448,7 | 11 818 |
+| Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toute copropriété confondue) | 2024 | 37 971 | 448,7 | 11 818 |
 | Propriétaires occupants et bailleurs aux niveaux de ressources intermédiaires et supérieurs (forfait MPR Rénovation globale) | 2025 | 12 417 | 322,1 | 25 938 |
-| + | 2024 | 10 857 | 248,9 | 22 923 |
-| + | 2025 | 120 306 | 3 212,2 | 26 700 |
+| Propriétaires occupants et bailleurs aux niveaux de ressources intermédiaires et supérieurs (forfait MPR Rénovation globale) | 2024 | 10 857 | 248,9 | 22 923 |
+| TOTAL | 2025 | 120 306 | 3 212,2 | 26 700 |
 | TOTAL | 2024 | 91 374 | 2 385,7 | 26 109 |
 <!-- /tableau -->
 

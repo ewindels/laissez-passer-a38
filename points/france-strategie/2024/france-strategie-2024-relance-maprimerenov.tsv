@@ -1,0 +1,83 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p052-t141	*	*			dispositif:maprimerenov-par-geste statut:realisation unite:euro
+p052-t141	*	1			avancement:engage exercice:2020 grandeur:montant
+p052-t141	*	2			exercice:2020 grandeur:montant-des-travaux
+p052-t141	*	3			avancement:engage exercice:2021 grandeur:montant
+p052-t141	*	4			exercice:2021 grandeur:montant-des-travaux
+p052-t141	*	5			avancement:engage exercice:2022 grandeur:montant
+p052-t141	*	6			exercice:2022 grandeur:montant-des-travaux
+p052-t141	*	7			avancement:engage exercice:2023 grandeur:montant mois:janvier-a-juin
+p052-t141	*	8			exercice:2023 grandeur:montant-des-travaux mois:janvier-a-juin
+p052-t141	0	*			revenu:menages-tres-modestes
+p052-t141	1	*			revenu:menages-modestes
+p052-t141	2	*			revenu:menages-intermediaires
+p052-t141	3	*			revenu:menages-superieurs
+p052-t141	0	1	347000000	1000000	
+p052-t141	0	2	804000000	1000000	
+p052-t141	0	3	1298000000	1000000	
+p052-t141	0	4	3024000000	1000000	
+p052-t141	0	5	1497000000	1000000	
+p052-t141	0	6	3101000000	1000000	
+p052-t141	0	7	710000000	1000000	
+p052-t141	0	8	1500000000	1000000	
+p052-t141	1	1	118000000	1000000	
+p052-t141	1	2	405000000	1000000	
+p052-t141	1	3	435000000	1000000	
+p052-t141	1	4	1469000000	1000000	
+p052-t141	1	5	438000000	1000000	
+p052-t141	1	6	1416000000	1000000	
+p052-t141	1	7	238000000	1000000	
+p052-t141	1	8	768000000	1000000	
+p052-t141	2	3	338000000	1000000	
+p052-t141	2	4	1957000000	1000000	
+p052-t141	2	5	374000000	1000000	
+p052-t141	2	6	2143000000	1000000	
+p052-t141	2	7	207000000	1000000	
+p052-t141	2	8	1114000000	1000000	
+p052-t141	3	3	17000000	1000000	
+p052-t141	3	4	242000000	1000000	
+p052-t141	3	5	19000000	1000000	
+p052-t141	3	6	303000000	1000000	
+p052-t141	3	7	18000000	1000000	
+p052-t141	3	8	238000000	1000000	
+p052-t141	4	1	465000000	1000000	
+p052-t141	4	2	1209000000	1000000	
+p052-t141	4	3	2087000000	1000000	
+p052-t141	4	4	6691000000	1000000	
+p052-t141	4	5	2328000000	1000000	
+p052-t141	4	6	6963000000	1000000	
+p052-t141	4	7	1173000000	1000000	
+p052-t141	4	8	3619000000	1000000	
+p066-t363	*	*			avancement:engage statut:realisation
+p066-t363	*	1			exercice:2022 grandeur:dossiers unite:nombre
+p066-t363	*	2			exercice:2023 grandeur:dossiers mois:janvier-a-juin unite:nombre
+p066-t363	*	3			exercice:2022 grandeur:montant unite:euro
+p066-t363	*	4			exercice:2023 grandeur:montant mois:janvier-a-juin unite:euro
+p066-t363	*	5			exercice:2022 grandeur:montant-des-travaux unite:euro
+p066-t363	*	6			exercice:2023 grandeur:montant-des-travaux mois:janvier-a-juin unite:euro
+p066-t363	0	*			dispositif:maprimerenov-renovation-globale
+p066-t363	1	*			dispositif:maprimerenov-serenite
+p066-t363	2	*			dispositif:maprimerenov-copropriete
+p066-t363	3	*			dispositif:maprimerenov-renovations-d-ampleur
+p066-t363	0	1	2443		
+p066-t363	0	2	4484		
+p066-t363	0	3	18000000	1000000	
+p066-t363	0	4	36000000	1000000	
+p066-t363	0	5	84000000	1000000	
+p066-t363	0	6	188000000	1000000	
+p066-t363	1	1	38264		
+p066-t363	1	2	13978		
+p066-t363	1	3	590000000	1000000	
+p066-t363	1	4	206000000	1000000	
+p066-t363	1	5	1244000000	1000000	
+p066-t363	1	6	466000000	1000000	
+p066-t363	2	3	189000000	1000000	
+p066-t363	2	4	47000000	1000000	
+p066-t363	2	5	459000000	1000000	
+p066-t363	2	6	135000000	1000000	
+p066-t363	3	1	66604		
+p066-t363	3	2	26535		
+p066-t363	3	3	797000000	1000000	
+p066-t363	3	4	289000000	1000000	
+p066-t363	3	5	1787000000	1000000	
+p066-t363	3	6	789000000	1000000	

@@ -27,3 +27,7 @@ valeurs:
     nom: Bénéficiaires du RSA
   demandeurs-d-emploi-hors-rsa:
     nom: Demandeurs d'emploi qui n'ont pas le RSA
+  personnes-physiques:
+    nom: Personnes physiques
+  personnes-morales:
+    nom: Personnes morales
