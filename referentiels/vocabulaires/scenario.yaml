@@ -13,3 +13,7 @@ valeurs:
     nom: Estimation avant la réforme
   sans-la-reforme:
     nom: Sans la réforme
+  estimation-basse:
+    nom: Borne basse d'une estimation
+  estimation-haute:
+    nom: Borne haute d'une estimation

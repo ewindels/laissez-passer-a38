@@ -1,9 +1,0 @@
-cle: redevable
-sens: la catégorie de redevables à laquelle s'applique la valeur
-absent: tous les redevables de l'impôt
-valeurs:
-  entreprises-de-moins-de-250-millions-d-euros-de-chiffre-d-affaires:
-    nom: Entreprises de moins de 250 millions d'euros de chiffre d'affaires
-  entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires:
-    nom: Entreprises de plus de 250 millions d'euros de chiffre d'affaires
-    # le taux normal de l'impôt sur les sociétés a baissé plus tard pour elles (2019 à 2021)

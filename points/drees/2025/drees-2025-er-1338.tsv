@@ -30,15 +30,15 @@ p005-t180	2	4	18000000000	1000000000
 p005-t180	2	5	18800000000	1000000000	
 p005-t180	2	6	19400000000	1000000000	
 p005-t180	2	7	20800000000	1000000000	
-p006-t392	*	*			couverture:hors-c2s grandeur:evolution-du-reste-a-charge-moyen periode:2018-2021 soin:postes-du-100-pour-cent-sante statut:realisation unite:euro
-p006-t392	0	1	8		population:0-9-ans
-p006-t392	0	2	10		population:10-19-ans
-p006-t392	0	3	8		population:20-29-ans
-p006-t392	0	4	9		population:30-39-ans
-p006-t392	0	5	15		population:40-49-ans
-p006-t392	0	6	30		population:50-59-ans
-p006-t392	0	7	56		population:60-69-ans
-p006-t392	0	8	77		population:70-79-ans
-p006-t392	0	9	82		population:80-89-ans
-p006-t392	0	10	57		population:90-ans-ou-plus
+p006-t392	*	*			calcul:variation couverture:hors-c2s grandeur:reste-a-charge periode:2018-2021 soin:postes-du-100-pour-cent-sante statut:realisation unite:euro
+p006-t392	0	1	8		age:0-9
+p006-t392	0	2	10		age:10-19
+p006-t392	0	3	8		age:20-29
+p006-t392	0	4	9		age:30-39
+p006-t392	0	5	15		age:40-49
+p006-t392	0	6	30		age:50-59
+p006-t392	0	7	56		age:60-69
+p006-t392	0	8	77		age:70-79
+p006-t392	0	9	82		age:80-89
+p006-t392	0	10	57		age:90-et-plus
 p006-t392	0	11	31		

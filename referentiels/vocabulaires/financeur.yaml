@@ -1,6 +1,7 @@
 cle: financeur
-sens: celui qui finance la dépense de santé
+sens: l'acteur qui finance la dépense, lorsqu'elle est ventilée entre plusieurs payeurs (santé, formation…)
 absent: tous les financeurs
+# Ne pas confondre avec `administration` (qui désigne l'administration publique qui porte une recette ou une dépense dans les comptes publics).
 valeurs:
   securite-sociale:
     nom: Sécurité sociale

@@ -1,5 +1,6 @@
 cle: ligne-recette
 sens: code d'une ligne de recette de l'état A du budget général (1101), ou d'un de ses regroupements (21)
+absent: valeur hors nomenclature de l'état A (ou total dans `categorie-recette`)
 ouvert: true
 forme: \d{2}|\d{4}
 # Une règle réciproque vaut dans les deux sens : un point qui porte tous les tags que le code

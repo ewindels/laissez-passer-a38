@@ -79,7 +79,7 @@ class TestPoints(unittest.TestCase):
     def test_depense_fiscale_renumerotee(self):
         """Le `.tsv` garde le numéro imprimé ; le point compilé porte le dernier, et le même id que lui."""
         def compiler(numero):
-            tsv = points.ENTETE + f"\np001-t001\t0\t1\t1000\t\tdepense-fiscale:{numero} exercice:2025 unite:euro\n"
+            tsv = points.ENTETE + f"\np001-t001\t0\t1\t1000\t\tdepense-fiscale:{numero} exercice:2025 grandeur:cout unite:euro\n"
             pts, es = points.compiler("plf-2026-pap-test", tsv, MD, points.charger_vocabulaires())
             self.assertEqual(es, [])
             return pts[0]
@@ -188,9 +188,25 @@ class TestPoints(unittest.TestCase):
         # etape avec publication refusée
         avec_etape = (
             points.ENTETE
-            + "\np001-t001\t0\t1\t1\t\tetape:lfi exercice:2024 publication:plf unite:ratio\n"
+            + "\np001-t001\t0\t1\t1\t\tetape:lfi exercice:2024 grandeur:cout publication:plf unite:ratio\n"
         )
         self.assertIn("etape et edition/publication", self.verifier_tmp(avec_etape, md=md_ind))
+
+    def test_invariants_structurels(self):
+        base = "p001-t001\t0\t1\t1000\t\t"
+        self.assertIn("unite", self.verifier_tmp(points.ENTETE + "\n" + base + "exercice:2025 grandeur:cout\n"))
+        self.assertIn("soit grandeur, soit indicateur", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "exercice:2025 unite:euro\n"
+        ))
+        self.assertIn("exercice et periode", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "exercice:2025 grandeur:cout periode:2024-2025 unite:euro\n"
+        ))
+        self.assertIn("categorie-exoneration et dispositif", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "categorie-exoneration:allegements-generaux dispositif:apprentissage exercice:2025 grandeur:cout unite:euro\n"
+        ))
+        self.assertIn("repartition", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "exercice:2025 grandeur:dossiers repartition:mois unite:pourcentage\n"
+        ))
 
 
 if __name__ == "__main__":

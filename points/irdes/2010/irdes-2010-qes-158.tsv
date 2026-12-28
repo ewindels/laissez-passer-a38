@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p002-t742	*	*			dispositif:franchises-medicales exercice:2008 grandeur:part-ayant-modifie-ses-achats-de-medicaments statut:realisation unite:pourcentage
-p002-t742	0	1	14.3		population:revenu-mensuel-par-uc-jusqu-a-870-euros
-p002-t742	1	1	14.2		population:revenu-mensuel-par-uc-de-870-a-1166-euros
-p002-t742	2	1	11.9		population:revenu-mensuel-par-uc-de-1167-a-1485-euros
-p002-t742	3	1	12.1		population:revenu-mensuel-par-uc-de-1486-a-1996-euros
-p002-t742	4	1	8.4		population:revenu-mensuel-par-uc-de-1997-euros-ou-plus
+p002-t742	0	1	14.3		revenu:mensuel-par-uc-jusqu-a-870-euros
+p002-t742	1	1	14.2		revenu:mensuel-par-uc-de-870-a-1166-euros
+p002-t742	2	1	11.9		revenu:mensuel-par-uc-de-1167-a-1485-euros
+p002-t742	3	1	12.1		revenu:mensuel-par-uc-de-1486-a-1996-euros
+p002-t742	4	1	8.4		revenu:mensuel-par-uc-de-1997-euros-ou-plus

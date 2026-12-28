@@ -3,27 +3,27 @@ p155-t223	*	*			dispositif:catalogue-mon-compte-formation exercice:2025 statut:r
 p155-t223	0	0	14100		grandeur:organismes-de-formation unite:nombre
 p155-t223	0	1	185500		grandeur:formations-proposees unite:nombre
 p155-t223	0	2	3670		grandeur:certifications-proposees unite:nombre
-p155-t223	0	3	2440		grandeur:montant-moyen unite:euro
+p155-t223	0	3	2440		calcul:moyenne grandeur:montant unite:euro
 p155-t223	0	4	92		grandeur:duree-moyenne-de-formation unite:heure
 p155-t477	*	*			dispositif:compte-personnel-de-formation exercice:2025 grandeur:entrees-en-formation statut:realisation unite:nombre
 p155-t477	0	1	515900		situation:inscrits-a-france-travail
 p155-t477	1	1	720300		situation:non-inscrits-a-france-travail
 p155-t477	2	1	1236200		
-p156-t089	*	*			dispositif:compte-personnel-de-formation exercice:2025 statut:realisation
+p156-t089	*	*			dispositif:compte-personnel-de-formation exercice:2025 grandeur:beneficiaires statut:realisation
 p156-t089	*	2			situation:inscrits-a-france-travail
 p156-t089	*	3			situation:non-inscrits-a-france-travail
-p156-t089	0	*			grandeur:beneficiaires unite:personne
-p156-t089	2	*			grandeur:part-de-beneficiaires population:femmes unite:pourcentage
-p156-t089	3	*			grandeur:part-de-beneficiaires population:hommes unite:pourcentage
-p156-t089	5	*			grandeur:part-de-beneficiaires population:moins-de-25-ans unite:pourcentage
-p156-t089	6	*			grandeur:part-de-beneficiaires population:25-39-ans unite:pourcentage
-p156-t089	7	*			grandeur:part-de-beneficiaires population:40-49-ans unite:pourcentage
-p156-t089	8	*			grandeur:part-de-beneficiaires population:50-ans-ou-plus unite:pourcentage
-p156-t089	10	*			grandeur:part-de-beneficiaires population:prequalification-bepc-ou-sans-diplome unite:pourcentage
-p156-t089	11	*			grandeur:part-de-beneficiaires population:cap-ou-bep unite:pourcentage
-p156-t089	12	*			grandeur:part-de-beneficiaires population:baccalaureat-ou-brevet-professionnel unite:pourcentage
-p156-t089	13	*			grandeur:part-de-beneficiaires population:bac-2-ou-superieur unite:pourcentage
-p156-t089	14	*			grandeur:part-de-beneficiaires population:diplome-non-renseigne unite:pourcentage
+p156-t089	0	*			unite:personne
+p156-t089	2	*			calcul:part sexe:femmes unite:pourcentage
+p156-t089	3	*			calcul:part sexe:hommes unite:pourcentage
+p156-t089	5	*			age:moins-de-25 calcul:part unite:pourcentage
+p156-t089	6	*			age:25-39 calcul:part unite:pourcentage
+p156-t089	7	*			age:40-49 calcul:part unite:pourcentage
+p156-t089	8	*			age:50-et-plus calcul:part unite:pourcentage
+p156-t089	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome unite:pourcentage
+p156-t089	11	*			calcul:part diplome:niveau-3 unite:pourcentage
+p156-t089	12	*			calcul:part diplome:niveau-4 unite:pourcentage
+p156-t089	13	*			calcul:part diplome:bac-2-ou-superieur unite:pourcentage
+p156-t089	14	*			calcul:part diplome:non-renseigne unite:pourcentage
 p156-t089	0	1	1126501		
 p156-t089	0	2	461938		
 p156-t089	0	3	664563		

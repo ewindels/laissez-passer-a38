@@ -1,9 +1,11 @@
 cle: situation
-sens: la situation des bénéficiaires que compte la valeur (type de droit, famille, carrière, accompagnement, emploi)
-absent: tous les bénéficiaires
+sens: la modalité du droit, du parcours ou du rapport à l'emploi des bénéficiaires (hors `composition-familiale` et `population`)
+absent: toutes les situations
 valeurs:
   majore:
     nom: Avec majoration pour isolement
+  non-majore:
+    nom: Sans majoration pour isolement
   jeune:
     nom: RSA « jeune actif »
   sans-prime-d-activite:
@@ -18,42 +20,22 @@ valeurs:
     nom: RSA socle et RSA activité (avant 2016)
   sans-rsa-socle:
     nom: RSA activité sans RSA socle (« RSA activité seul »)
-  non-majore:
-    nom: Sans majoration pour isolement
-  seul-sans-enfant:
-    nom: "Personne seule sans enfant"
-  seul-avec-un-enfant:
-    nom: "Personne seule avec un enfant"
-  seul-avec-deux-enfants:
-    nom: "Personne seule avec deux enfants"
-  seul-avec-trois-enfants:
-    nom: "Personne seule avec trois enfants"
-  seul-avec-quatre-enfants-ou-plus:
-    nom: "Personne seule avec quatre enfants ou plus"
-  en-couple-sans-enfant:
-    nom: "En couple sans enfant"
-  en-couple-avec-un-enfant:
-    nom: "En couple avec un enfant"
-  en-couple-avec-deux-enfants:
-    nom: "En couple avec deux enfants"
-  en-couple-avec-trois-enfants:
-    nom: "En couple avec trois enfants"
   carriere-complete:
-    nom: "Retraités à carrière complète"
+    nom: Retraités à carrière complète
   monopensionne-a-carriere-complete:
-    nom: "Retraités d'un seul régime, à carrière complète"
+    nom: Retraités d'un seul régime, à carrière complète
   taux-d-incapacite-de-50-a-79-pour-cent:
-    nom: "Taux d'incapacité de 50 % à 79 % (AAH 2)"
+    nom: Taux d'incapacité de 50 % à 79 % (AAH 2)
   taux-d-incapacite-de-80-pour-cent-ou-plus:
-    nom: "Taux d'incapacité de 80 % ou plus (AAH 1)"
+    nom: Taux d'incapacité de 80 % ou plus (AAH 1)
   accompagnement-suivi:
-    nom: "Accompagnement « suivi » de Pôle emploi"
+    nom: Accompagnement « suivi » de Pôle emploi
   accompagnement-guide:
-    nom: "Accompagnement « guidé » de Pôle emploi"
+    nom: Accompagnement « guidé » de Pôle emploi
   accompagnement-renforce:
-    nom: "Accompagnement « renforcé » de Pôle emploi"
+    nom: Accompagnement « renforcé » de Pôle emploi
   accompagnement-global:
-    nom: "Accompagnement « global » de Pôle emploi"
+    nom: Accompagnement « global » de Pôle emploi
   inscrits-a-france-travail:
     nom: Inscrits à France Travail
     # « demandeurs d'emploi » dans les bilans de Mon compte formation
@@ -61,29 +43,29 @@ valeurs:
     nom: Non-inscrits à France Travail
     # « salariés et autres » ou « actifs occupés » dans les bilans de Mon compte formation : tous les autres titulaires
   inscrits-a-france-travail-sans-emploi:
-    nom: "Inscrits à France Travail sans emploi"
+    nom: Inscrits à France Travail sans emploi
   inscrits-a-france-travail-avec-emploi:
-    nom: "Inscrits à France Travail avec emploi"
+    nom: Inscrits à France Travail avec emploi
   une-formation-dans-l-annee:
-    nom: "Une formation dans l'année"
+    nom: Une formation dans l'année
   deux-formations-dans-l-annee:
-    nom: "Deux formations dans l'année"
+    nom: Deux formations dans l'année
   trois-formations-dans-l-annee:
-    nom: "Trois formations dans l'année"
+    nom: Trois formations dans l'année
   quatre-formations-ou-plus-dans-l-annee:
-    nom: "Quatre formations ou plus dans l'année"
+    nom: Quatre formations ou plus dans l'année
   deux-formations-ou-plus-dans-l-annee:
-    nom: "Deux formations ou plus dans l'année"
+    nom: Deux formations ou plus dans l'année
   sans-formation-anterieure:
-    nom: "Aucune formation les années précédentes"
+    nom: Aucune formation les années précédentes
     # depuis 2020 pour le CPF
   deja-formes-en-2020:
-    nom: "Déjà formés en 2020"
+    nom: Déjà formés en 2020
   deja-formes-en-2021:
-    nom: "Déjà formés en 2021"
+    nom: Déjà formés en 2021
   deja-formes-en-2022:
-    nom: "Déjà formés en 2022"
+    nom: Déjà formés en 2022
   deja-formes-en-2023:
-    nom: "Déjà formés en 2023"
+    nom: Déjà formés en 2023
   deja-formes-en-2024:
-    nom: "Déjà formés en 2024"
+    nom: Déjà formés en 2024

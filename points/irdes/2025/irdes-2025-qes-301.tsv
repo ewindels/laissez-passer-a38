@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p004-t610	*	*			periode:2016-2022 population:medecins-generalistes-liberaux statut:realisation unite:pourcentage
+p004-t610	*	*			categorie-sociale:medecins-generalistes-liberaux periode:2016-2022 statut:realisation unite:pourcentage
 p004-t610	*	1			grandeur:taux-de-maintien
 p004-t610	*	2			grandeur:taux-d-entree
 p004-t610	*	3			grandeur:taux-de-sortie

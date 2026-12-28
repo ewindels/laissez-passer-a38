@@ -56,11 +56,11 @@ p109-t215	*	10			exercice:2012
 p109-t215	*	11			exercice:2013
 p109-t215	0	*			dispositif:reduction-bas-salaires scenario:sans-les-35-heures
 p109-t215	1	*			dispositif:reduction-temps-de-travail-robien
-p109-t215	2	*			dispositif:allegements-generaux scenario:sans-les-35-heures
+p109-t215	2	*			categorie-exoneration:allegements-generaux scenario:sans-les-35-heures
 p109-t215	3	*			dispositif:aide-rtt-aubry-i
 p109-t215	4	*			dispositif:allegement-rtt-aubry-ii
 p109-t215	5	*			dispositif:reduction-generale
-p109-t215	6	*			dispositif:allegements-generaux scenario:avec-les-35-heures
+p109-t215	6	*			categorie-exoneration:allegements-generaux scenario:avec-les-35-heures
 p109-t215	7	*			dispositif:passage-aux-35-heures methode:estimation-contrefactuelle
 p109-t215	0	1	7600000000	1000000000	
 p109-t215	0	2	7800000000	1000000000	
@@ -143,8 +143,8 @@ p109-t395	*	8			exercice:2010
 p109-t395	*	9			exercice:2011
 p109-t395	*	10			exercice:2012
 p109-t395	*	11			exercice:2013
-p109-t395	0	*			dispositif:allegements-generaux scenario:sans-les-35-heures
-p109-t395	1	*			dispositif:allegements-generaux
+p109-t395	0	*			categorie-exoneration:allegements-generaux scenario:sans-les-35-heures
+p109-t395	1	*			categorie-exoneration:allegements-generaux
 p109-t395	2	*			dispositif:passage-aux-35-heures methode:estimation-contrefactuelle
 p109-t395	0	1	8199999999.999999	1000000000	
 p109-t395	0	2	8300000000.000001	1000000000	

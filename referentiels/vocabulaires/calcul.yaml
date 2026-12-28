@@ -1,0 +1,24 @@
+cle: calcul
+sens: la transformation statistique appliquée à la grandeur
+absent: niveau (valeur brute, non transformée)
+valeurs:
+  part:
+    nom: Part (en %)
+  evolution-annuelle:
+    nom: Évolution annuelle (d'une année sur l'autre, en %)
+  evolution-mensuelle:
+    nom: Évolution mensuelle (par rapport au mois précédent, en %)
+  evolution-annuelle-moyenne:
+    nom: Évolution annuelle moyenne (sur la période, en %)
+  evolution:
+    nom: Évolution (sur la période, en %)
+  variation:
+    nom: Variation en niveau (d'une année sur l'autre ou sur la période)
+  contribution-evolution-annuelle:
+    nom: Contribution à l'évolution annuelle (en points)
+  moyenne:
+    nom: Moyenne (par bénéficiaire, salarié ou unité sur la période)
+  moyenne-mensuelle:
+    nom: Moyenne mensuelle
+  moyenne-horaire:
+    nom: Moyenne horaire

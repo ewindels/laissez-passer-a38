@@ -78,5 +78,36 @@ valeurs:
   d'une nomenclature (`t2`, `p105`, `1101`).
 - Le nom canonique est le nom officiel actuel, sans parenthèse d'histoire (« ex-TICPE » va dans les motifs).
 
-Les ids sont faits pour durer. Tant que le vocabulaire se cherche, ils peuvent encore changer. Le vérificateur
-(`outils/vocabulaires.py`) ne contrôle que la forme des fichiers et que chaque `implique` vise une valeur qui existe.
+## Choisir ou ajouter un tag (anti-dérive)
+
+Avant d'ajouter une valeur — et plus encore une clé — suivre cet ordre strict :
+
+1. **Combiner plutôt que composer.** Une transformation statistique (part, évolution, variation, moyenne) va dans
+   `calcul` (+ `repartition` si plusieurs axes peuvent sommer à 100 %), jamais dans une nouvelle `grandeur`. Un
+   filtre démographique ou géographique va dans son axe dédié (`sexe`, `age`, `diplome`, `categorie-sociale`,
+   `composition-familiale`, `revenu`, `territoire`, `regime`, `couverture`, `temps-de-travail`, `employeur`,
+   `taille-d-entreprise`), jamais recodé dans `grandeur`, `population` ou `dispositif`.
+2. **Vérifier les synonymes.** Si le concept existe déjà sous un autre libellé, ajouter un `motif` à la valeur
+   existante plutôt qu'un nouvel id. Ne jamais dupliquer un id dans deux clés différentes.
+3. **Frontières entre clés proches :**
+   - `grandeur` vs `calcul` : `grandeur` porte la quantité de base (ou un ratio métier à dénominateur externe fixe
+     comme `taux-de-recours`, `part-du-pib`) ; `calcul` porte les parts, évolutions, variations et moyennes.
+   - `population` vs `situation` vs axes démographiques : `sexe`, `age`, `diplome`, `categorie-sociale`,
+     `composition-familiale`, `revenu` portent la démographie ; `population` porte le public cible (éligibilité,
+     recours, santé) ; `situation` porte la modalité du droit ou du parcours.
+   - `administration` vs `financeur` : `administration` dit qui porte la recette ou la dépense dans les comptes
+     publics ; `financeur` ventile une dépense entre plusieurs payeurs (ménages, employeurs, organismes…).
+   - `methode` vs `scenario` : `methode` dit comment le chiffre est élaboré (`microsimulation`, `enquete`…) ;
+     `scenario` porte les hypothèses et bornes (`tendanciel`, `estimation-basse`, `estimation-haute`).
+   - `dispositif` vs `categorie-exoneration` : un total de catégorie d'exonérations va dans
+     `categorie-exoneration`, un dispositif précis dans `dispositif` (jamais les deux ensemble).
+4. **Clés structurelles vs catalogues.** Les clés structurelles (`grandeur`, `calcul`, `repartition`, `unite`,
+   `statut`, `etape`, `publication`, `methode`, `scenario`, `serie`, `portee`) sont stables : on n'y ajoute une
+   valeur ou une nouvelle clé que lorsque l'axe est général (réutilisable sur plusieurs documents) et ne peut pas
+   s'exprimer par combinaison. Les catalogues (`dispositif`, `impot`, `prestation`, `soin`, `formation`,
+   `indicateur`, `territoire`) s'étendent au fil des documents.
+5. **Diagnostic.** `python -m outils.audit_vocabulaire` mesure la réutilisation, la compression d'axes, les
+   collisions inter-clés et les quasi-doublons.
+
+Les ids sont faits pour durer. Le vérificateur (`outils/vocabulaires.py`) contrôle la forme des fichiers, la
+présence de `absent` (sauf `unite`), et que chaque `implique` vise une valeur qui existe.

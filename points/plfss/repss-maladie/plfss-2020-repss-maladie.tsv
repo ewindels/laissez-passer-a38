@@ -3,7 +3,7 @@ p080-t367	*	*			statut:realisation
 p080-t367	*	1			exercice:2015
 p080-t367	*	2			exercice:2016
 p080-t367	*	3			exercice:2017
-p080-t367	0	*			grandeur:part-de-la-population territoire:territoires-de-vie-sante-sous-denses unite:pourcentage
+p080-t367	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses unite:pourcentage
 p080-t367	1	*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
 p080-t367	2	*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
 p080-t367	0	1	6.6		

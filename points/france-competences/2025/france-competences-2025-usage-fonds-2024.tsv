@@ -2,12 +2,12 @@ tableau	rangee	colonne	valeur	facteur	tags
 p008-t105	*	*			exercice:2023 statut:realisation
 p008-t105	*	2			grandeur:depense unite:euro
 p008-t105	*	3			grandeur:entrees-en-formation unite:nombre
-p008-t105	*	4			grandeur:montant-moyen unite:euro
+p008-t105	*	4			calcul:moyenne grandeur:montant unite:euro
 p008-t105	*	5			grandeur:duree-moyenne-de-formation
 p008-t105	0	*			dispositif:plan-de-developpement-des-competences
 p008-t105	1	*			dispositif:compte-personnel-de-formation
 p008-t105	2	*			dispositif:contrat-de-professionnalisation
-p008-t105	3	*			dispositif:contrat-d-apprentissage
+p008-t105	3	*			dispositif:apprentissage
 p008-t105	4	*			dispositif:projet-de-transition-professionnelle
 p008-t105	5	*			dispositif:formation-des-personnes-en-recherche-d-emploi
 p008-t105	0	2	2663000000	1000000	

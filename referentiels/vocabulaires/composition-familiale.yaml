@@ -1,0 +1,22 @@
+cle: composition-familiale
+sens: la configuration familiale du ménage ou du foyer
+absent: toutes les configurations familiales
+valeurs:
+  seul-sans-enfant:
+    nom: Personne seule sans enfant
+  seul-avec-un-enfant:
+    nom: Personne seule avec un enfant
+  seul-avec-deux-enfants:
+    nom: Personne seule avec deux enfants
+  seul-avec-trois-enfants:
+    nom: Personne seule avec trois enfants
+  seul-avec-quatre-enfants-ou-plus:
+    nom: Personne seule avec quatre enfants ou plus
+  en-couple-sans-enfant:
+    nom: En couple sans enfant
+  en-couple-avec-un-enfant:
+    nom: En couple avec un enfant
+  en-couple-avec-deux-enfants:
+    nom: En couple avec deux enfants
+  en-couple-avec-trois-enfants:
+    nom: En couple avec trois enfants

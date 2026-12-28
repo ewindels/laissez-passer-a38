@@ -7,22 +7,22 @@ p120-t113	*	4			dispositif:mon-compte-formation situation:non-inscrits-a-france-
 p120-t113	*	5			dispositif:cpf-avant-mon-compte-formation situation:inscrits-a-france-travail
 p120-t113	*	6			dispositif:mon-compte-formation situation:inscrits-a-france-travail
 p120-t113	0	*			grandeur:entrees-en-formation unite:nombre
-p120-t113	2	*			grandeur:part-de-beneficiaires population:femmes unite:pourcentage
-p120-t113	3	*			grandeur:part-de-beneficiaires population:hommes unite:pourcentage
-p120-t113	5	*			grandeur:part-de-beneficiaires population:moins-de-25-ans unite:pourcentage
-p120-t113	6	*			grandeur:part-de-beneficiaires population:25-39-ans unite:pourcentage
-p120-t113	7	*			grandeur:part-de-beneficiaires population:40-49-ans unite:pourcentage
-p120-t113	8	*			grandeur:part-de-beneficiaires population:50-ans-ou-plus unite:pourcentage
-p120-t113	10	*			grandeur:part-de-beneficiaires population:sans-diplome-ou-bepc unite:pourcentage
-p120-t113	11	*			grandeur:part-de-beneficiaires population:prequalification unite:pourcentage
-p120-t113	12	*			grandeur:part-de-beneficiaires population:cap-ou-bep unite:pourcentage
-p120-t113	13	*			grandeur:part-de-beneficiaires population:baccalaureat-ou-brevet-professionnel unite:pourcentage
-p120-t113	14	*			grandeur:part-de-beneficiaires population:bac-2-ou-superieur unite:pourcentage
-p120-t113	15	*			grandeur:part-de-beneficiaires population:diplome-non-renseigne unite:pourcentage
-p120-t113	17	*			grandeur:part-de-beneficiaires population:employes unite:pourcentage
-p120-t113	18	*			grandeur:part-de-beneficiaires population:ingenieurs-et-cadres unite:pourcentage
-p120-t113	19	*			grandeur:part-de-beneficiaires population:ouvriers unite:pourcentage
-p120-t113	20	*			grandeur:part-de-beneficiaires population:professions-intermediaires unite:pourcentage
+p120-t113	2	*			calcul:part grandeur:beneficiaires sexe:femmes unite:pourcentage
+p120-t113	3	*			calcul:part grandeur:beneficiaires sexe:hommes unite:pourcentage
+p120-t113	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires unite:pourcentage
+p120-t113	6	*			age:25-39 calcul:part grandeur:beneficiaires unite:pourcentage
+p120-t113	7	*			age:40-49 calcul:part grandeur:beneficiaires unite:pourcentage
+p120-t113	8	*			age:50-et-plus calcul:part grandeur:beneficiaires unite:pourcentage
+p120-t113	10	*			calcul:part diplome:sans-diplome-ou-bepc grandeur:beneficiaires unite:pourcentage
+p120-t113	11	*			calcul:part diplome:prequalification grandeur:beneficiaires unite:pourcentage
+p120-t113	12	*			calcul:part diplome:niveau-3 grandeur:beneficiaires unite:pourcentage
+p120-t113	13	*			calcul:part diplome:niveau-4 grandeur:beneficiaires unite:pourcentage
+p120-t113	14	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires unite:pourcentage
+p120-t113	15	*			calcul:part diplome:non-renseigne grandeur:beneficiaires unite:pourcentage
+p120-t113	17	*			calcul:part categorie-sociale:employes grandeur:beneficiaires unite:pourcentage
+p120-t113	18	*			calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
+p120-t113	19	*			calcul:part categorie-sociale:ouvriers grandeur:beneficiaires unite:pourcentage
+p120-t113	20	*			calcul:part categorie-sociale:professions-intermediaires grandeur:beneficiaires unite:pourcentage
 p120-t113	0	1	539382		
 p120-t113	0	2	1059249		
 p120-t113	0	3	346828		
@@ -115,19 +115,19 @@ p120-t113	20	1	15.9
 p120-t113	20	2	6.7		
 p120-t113	20	3	15.8		
 p120-t113	20	4	6.1		
-p155-t134	*	*			situation:inscrits-a-france-travail statut:realisation
-p155-t134	*	1			exercice:2015 grandeur:entrees-en-formation unite:nombre
-p155-t134	*	2			exercice:2015 grandeur:part-des-entrees-en-formation unite:pourcentage
-p155-t134	*	3			exercice:2016 grandeur:entrees-en-formation unite:nombre
-p155-t134	*	4			exercice:2016 grandeur:part-des-entrees-en-formation unite:pourcentage
-p155-t134	*	5			exercice:2017 grandeur:entrees-en-formation unite:nombre
-p155-t134	*	6			exercice:2017 grandeur:part-des-entrees-en-formation unite:pourcentage
-p155-t134	*	7			exercice:2018 grandeur:entrees-en-formation unite:nombre
-p155-t134	*	8			exercice:2018 grandeur:part-des-entrees-en-formation unite:pourcentage
-p155-t134	*	9			exercice:2019 grandeur:entrees-en-formation unite:nombre
-p155-t134	*	10			exercice:2019 grandeur:part-des-entrees-en-formation unite:pourcentage
-p155-t134	*	11			exercice:2020 grandeur:entrees-en-formation unite:nombre
-p155-t134	*	12			exercice:2020 grandeur:part-des-entrees-en-formation unite:pourcentage
+p155-t134	*	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail statut:realisation
+p155-t134	*	1			exercice:2015 unite:nombre
+p155-t134	*	2			calcul:part exercice:2015 unite:pourcentage
+p155-t134	*	3			exercice:2016 unite:nombre
+p155-t134	*	4			calcul:part exercice:2016 unite:pourcentage
+p155-t134	*	5			exercice:2017 unite:nombre
+p155-t134	*	6			calcul:part exercice:2017 unite:pourcentage
+p155-t134	*	7			exercice:2018 unite:nombre
+p155-t134	*	8			calcul:part exercice:2018 unite:pourcentage
+p155-t134	*	9			exercice:2019 unite:nombre
+p155-t134	*	10			calcul:part exercice:2019 unite:pourcentage
+p155-t134	*	11			exercice:2020 unite:nombre
+p155-t134	*	12			calcul:part exercice:2020 unite:pourcentage
 p155-t134	6	*			financeur:france-travail
 p155-t134	8	*			financeur:conseils-regionaux
 p155-t134	10	*			dispositif:cpf-autonome

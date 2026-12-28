@@ -1,8 +1,10 @@
 cle: grandeur
-sens: la quantité que mesure la valeur
+sens: la quantité de base que mesure la valeur (sans sa transformation statistique, portée par `calcul`)
 absent: la quantité est déjà portée par la clé indicateur
-# ae et cp sont des sigles officiels de la LOLF, comme plf et lfi. Remplace type, l'ancienne grandeur et mesure : brut, net et remboursements
-# n'ont de sens que pour une recette, ce sont donc des grandeurs, pas un axe à part.
+# ae et cp sont des sigles officiels de la LOLF, comme plf et lfi.
+# Les parts, évolutions, variations et moyennes génériques vont dans `calcul` (+ `repartition` si besoin),
+# pas dans de nouvelles grandeurs composées. Seuls les ratios métier à dénominateur externe fixe
+# (`taux-de-recours`, `part-du-pib`, `part-de-l-ondam`…) restent des grandeurs propres.
 valeurs:
   recette:
     nom: Recette
@@ -28,263 +30,174 @@ valeurs:
   cout:
     nom: Coût
     # le produit auquel on renonce : une exonération de cotisations, une dépense fiscale
-  beneficiaires:
-    nom: Bénéficiaires
-  redevables:
-    nom: Redevables
-    # ceux qui paient l'impôt : l'unité dit s'ils se comptent en foyers fiscaux, en successions…
-  taux-normal:
-    nom: Taux normal
-    # le taux que l'impôt applique par défaut, hors taux réduits, contributions et surtaxes ; l'unité est le pourcentage
-  depense:
-    nom: Dépense
-    # une prestation versée, hors budget de l'État (dont les crédits sont ae et cp)
-  montant-verse:
-    nom: Montant versé
-    # ce que versent les employeurs : prime de partage de la valeur, heures supplémentaires
-  montant-moyen:
-    nom: Montant moyen
-    # par bénéficiaire, sur la période
-  montant-mensuel-moyen:
-    nom: Montant mensuel moyen
-  part-de-beneficiaires:
-    nom: Part de bénéficiaires
-    # dans la population qui pourrait l'être, dite par l'unité et les autres tags
-  nouveaux-beneficiaires:
-    nom: Nouveaux bénéficiaires
-  personnes-couvertes:
-    nom: Personnes couvertes
-    # l'allocataire, son conjoint et les personnes à charge
-  taux-de-sortie:
-    nom: Taux de sortie
-    # la part des allocataires d'une fin d'année qui n'ont plus de minimum social d'insertion un an après
-    # ou, pour des médecins, la part de ceux qui ont cessé d'exercer sur la période
-  quantite:
-    nom: Quantité
-  part-de-marche:
-    nom: Part de marché
-  economie:
-    nom: Économie
-    # ce qu'une mesure évite de dépenser
-  dossiers:
-    nom: Dossiers
-  part-de-la-depense:
-    nom: Part de la dépense
-    # la part que prend l'une des autres clés (financeur, soin, panier, formation, dispositif, population) dans le total
-  part-de-la-consommation:
-    nom: Part de la consommation
-    # la part d'un bien ou d'un panier dans la consommation du poste : audioprothèses 100 % santé dans toutes les audioprothèses
-  part-des-honoraires:
-    nom: Part des honoraires
-    # la part d'un type d'actes dans les honoraires dentaires
-  montant-horaire-moyen:
-    nom: Montant horaire moyen
-    # par heure de formation
+  cout-par-annee-de-revenus:
+    nom: Coût d'une dépense fiscale, par année de revenus
+    # les Voies et moyens (grandeur `cout`) donnent le coût par année budgétaire
   cout-pedagogique:
     nom: Coût pédagogique
     # le prix des formations, quel que soit le payeur
-  taux-de-recours:
-    nom: Taux de recours
-  part-des-entrees-en-formation:
-    nom: Part des entrées en formation
-  evolution-annuelle-des-entrees-en-formation:
-    nom: Évolution annuelle des entrées en formation
-  evolution-annuelle-des-beneficiaires:
-    nom: Évolution annuelle des bénéficiaires
-  duree-annuelle-du-travail:
-    nom: Durée annuelle du travail
+  depense:
+    nom: Dépense
+    # une prestation versée, hors budget de l'État (dont les crédits sont ae et cp)
+  economie:
+    nom: Économie
+    # ce qu'une mesure évite de dépenser
+  montant:
+    nom: Montant
+    # grandeur de base des montants moyens (`calcul:moyenne`, `moyenne-mensuelle`, `moyenne-horaire`)
+  montant-verse:
+    nom: Montant versé
+    # ce que versent les employeurs : prime de partage de la valeur, heures supplémentaires
+  montant-du:
+    nom: Montant dû
+    # ce que les assurés doivent au titre des franchises et participations de l'année
+  montant-constate:
+    nom: Montant constaté
+    # les créances que l'assurance maladie constate, à récupérer
+  montant-recouvre:
+    nom: Montant recouvré
+  montant-des-droits-par-trimestre:
+    nom: Montant des droits par trimestre
+    # versés ou non : la population dit lesquels
+  montant-des-droits-par-mois:
+    nom: Montant des droits par mois
+    # versés ou non : la population dit lesquels
+  montant-mensuel-moyen-par-unite-de-consommation:
+    nom: Montant mensuel moyen par unité de consommation
+  reste-a-charge:
+    nom: Reste à charge moyen par personne (après assurance maladie obligatoire)
+  consommation:
+    nom: Consommation de soins ou de biens médicaux
+  honoraires:
+    nom: Honoraires
+  volume:
+    nom: Volume (nombre d'actes, d'équipements ou volume de consommation)
+  prix:
+    nom: Prix
+  quantite:
+    nom: Quantité
+  assiette-exoneree:
+    nom: Assiette exonérée
+  beneficiaires:
+    nom: Bénéficiaires
+  nouveaux-beneficiaires:
+    nom: Nouveaux bénéficiaires
+  redevables:
+    nom: Redevables
+    # ceux qui paient l'impôt : l'unité dit s'ils se comptent en foyers fiscaux, en successions…
+  personnes-couvertes:
+    nom: Personnes couvertes
+    # l'allocataire, son conjoint et les personnes à charge
+  personnes-exemptees:
+    nom: Personnes exemptées
+  nombre-de-foyers:
+    nom: Nombre de foyers
+  effectifs:
+    nom: Effectifs
+  population:
+    nom: Population
+  population-active:
+    nom: Population active
   emplois-crees:
     nom: Emplois créés
     # en cumul depuis le début de la mesure
-  evolution-annuelle-de-la-depense:
-    nom: Évolution annuelle de la dépense
-    # en valeur, d'une année sur l'autre
-  evolution-annuelle-moyenne-de-la-depense:
-    nom: Évolution annuelle moyenne de la dépense
-    # sur la période
-  evolution-annuelle-du-volume:
-    nom: Évolution annuelle du volume
-  evolution-annuelle-des-prix:
-    nom: Évolution annuelle des prix
-  evolution-du-reste-a-charge-moyen:
-    nom: Évolution du reste à charge moyen
-    # par personne, après l'assurance maladie obligatoire, sur la période
-  part-des-volumes:
-    nom: Part des volumes
-    # en nombre d'actes ou d'équipements
+  dossiers:
+    nom: Dossiers
+  entrees-en-formation:
+    nom: Entrées en formation
+    # les dossiers validés, annulations déduites ; `dossiers` compte les dossiers acceptés
+  duree-moyenne-de-formation:
+    nom: Durée moyenne d'une formation
+  organismes-de-formation:
+    nom: Organismes de formation
+  formations-proposees:
+    nom: Formations proposées
+  certifications-proposees:
+    nom: Certifications proposées
+  nombre-d-heures:
+    nom: Nombre d'heures
+  nombre-moyen-d-heures-supplementaires:
+    nom: Nombre moyen d'heures supplémentaires
+    # par agent ou salarié, sur l'année, rémunérées ou non
+  duree-annuelle-du-travail:
+    nom: Durée annuelle du travail
+  duree-hebdomadaire-habituelle-du-travail:
+    nom: Durée hebdomadaire habituelle du travail
+  jours-de-conges:
+    nom: Jours de congés
+    # congés payés, RTT ou compte épargne-temps, par agent ou salarié et par an
+  accessibilite-potentielle-localisee:
+    nom: Accessibilité potentielle localisée (APL)
+    # aux médecins généralistes de moins de 65 ans
+  patients-sans-medecin-traitant:
+    nom: Patients sans médecin traitant
+  taux-normal:
+    nom: Taux normal
+    # le taux que l'impôt applique par défaut, hors taux réduits, contributions et surtaxes ; l'unité est le pourcentage
+  taux-de-recours:
+    nom: Taux de recours
+  taux-de-non-recours:
+    nom: Taux de non-recours
+    # la part des foyers éligibles à une prestation qui ne la touchent pas
+  taux-de-non-recours-en-montant:
+    nom: Taux de non-recours en montant
+    # la part des droits qui n'est pas versée, faute de recours
+  part-de-recourants-non-eligibles:
+    nom: Part de recourants non éligibles
+    # parmi les foyers recourants, ceux que la simulation ne juge pas éligibles (« beta error »)
+  part-de-recourants-non-eligibles-en-montant:
+    nom: Part des recourants non éligibles dans les montants versés
+  taux-de-recouvrement:
+    nom: Taux de recouvrement
   taux-de-tiers-payant-integral:
     nom: Taux de tiers payant intégral
-  variation-de-la-depense:
-    nom: Variation de la dépense
-    # en euros, d'une année sur l'autre ou sur la période
-  personnes-exemptees:
-    nom: Personnes exemptées
-  part-ayant-modifie-ses-achats-de-medicaments:
-    nom: Part ayant modifié ses achats de médicaments
   taux-de-maintien:
     nom: Taux de maintien
     # la part des médecins présents au début de la période qui exercent encore à la fin
   taux-d-entree:
     nom: Taux d'entrée
+  taux-de-sortie:
+    nom: Taux de sortie
+    # la part des allocataires d'une fin d'année qui n'ont plus de minimum social d'insertion un an après
+    # ou, pour des médecins, la part de ceux qui ont cessé d'exercer sur la période
   taux-de-sortie-hors-retraite:
     nom: Taux de sortie hors retraite
-  taux-de-non-recours:
-    nom: "Taux de non-recours"
-    # la part des foyers éligibles à une prestation qui ne la touchent pas
-  taux-de-non-recours-en-montant:
-    nom: "Taux de non-recours en montant"
-    # la part des droits qui n'est pas versée, faute de recours
-  part-de-recourants-non-eligibles:
-    nom: "Part de recourants non éligibles"
-    # parmi les foyers recourants, ceux que la simulation ne juge pas éligibles (« beta error »)
-  part-de-recourants-non-eligibles-en-montant:
-    nom: "Part des recourants non éligibles dans les montants versés"
-  nombre-de-foyers:
-    nom: "Nombre de foyers"
-  montant-des-droits-par-trimestre:
-    nom: "Montant des droits par trimestre"
-    # versés ou non : la population dit lesquels
-  montant-des-droits-par-mois:
-    nom: "Montant des droits par mois"
-    # versés ou non : la population dit lesquels
-  montant-mensuel-moyen-par-unite-de-consommation:
-    nom: "Montant mensuel moyen par unité de consommation"
   taux-de-sortie-vers-l-emploi:
-    nom: "Taux de sortie vers l'emploi"
+    nom: Taux de sortie vers l'emploi
     # la part des allocataires d'une fin d'année sortis des minima sociaux et en emploi un an après
   taux-de-sortie-vers-l-emploi-salarie:
-    nom: "Taux de sortie vers l'emploi salarié"
+    nom: Taux de sortie vers l'emploi salarié
   taux-de-sortie-vers-l-emploi-non-salarie:
-    nom: "Taux de sortie vers l'emploi non salarié"
+    nom: Taux de sortie vers l'emploi non salarié
   part-en-emploi-parmi-les-sortants:
-    nom: "Part en emploi parmi les sortants"
+    nom: Part en emploi parmi les sortants
   taux-d-entree-dans-le-dispositif:
-    nom: "Taux d'entrée dans le dispositif"
+    nom: Taux d'entrée dans le dispositif
     # y compris depuis un autre minimum social, à la différence de `taux-d-entree`
   taux-de-sortie-du-dispositif:
-    nom: "Taux de sortie du dispositif"
+    nom: Taux de sortie du dispositif
     # y compris vers un autre minimum social, à la différence de `taux-de-sortie`
   taux-d-acces-a-l-emploi:
-    nom: "Taux mensuel moyen d'accès à l'emploi"
+    nom: Taux mensuel moyen d'accès à l'emploi
     # les reprises d'emploi du mois, rapportées aux inscrits à Pôle emploi (catégories A et B) du mois d'avant
-  part-de-beneficiaires-dans-le-regime-principal:
-    nom: "Part de bénéficiaires dans leur régime principal"
-  part-de-beneficiaires-dans-un-regime-non-principal:
-    nom: "Part de bénéficiaires dans un régime non principal seulement"
-  part-de-non-beneficiaires:
-    nom: "Part de non-bénéficiaires"
-  repartition-des-beneficiaires:
-    nom: "Répartition des bénéficiaires"
-    # la part de chaque groupe dans l'ensemble des bénéficiaires
+  part-de-marche:
+    nom: Part de marché
   part-du-pib:
-    nom: "Part du PIB"
+    nom: Part du PIB
     # la dépense, rapportée au produit intérieur brut
-  assiette-exoneree:
-    nom: "Assiette exonérée"
-  nombre-d-heures:
-    nom: "Nombre d'heures"
-  nombre-moyen-d-heures:
-    nom: "Nombre moyen d'heures"
-    # par salarié concerné, sur l'année
-  cout-par-annee-de-revenus:
-    nom: "Coût d'une dépense fiscale, par année de revenus"
-    # les Voies et moyens (grandeur `cout`) donnent le coût par année budgétaire
-  # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
-  # solde, emplois (ETPT), schema-d-emplois,
-  # entrees, sorties, plafond, valeur-d-indicateur.
-  entrees-en-formation:
-    nom: "Entrées en formation"
-    # les dossiers validés, annulations déduites ; `dossiers` compte les dossiers acceptés
-  duree-moyenne-de-formation:
-    nom: "Durée moyenne d'une formation"
-  organismes-de-formation:
-    nom: "Organismes de formation"
-  formations-proposees:
-    nom: "Formations proposées"
-  certifications-proposees:
-    nom: "Certifications proposées"
-  duree-hebdomadaire-habituelle-du-travail:
-    nom: "Durée hebdomadaire habituelle du travail"
-  evolution-de-la-duree-annuelle-du-travail:
-    nom: "Évolution de la durée annuelle du travail"
-  evolution-de-la-duree-hebdomadaire-habituelle-du-travail:
-    nom: "Évolution de la durée hebdomadaire habituelle du travail"
-  nombre-moyen-d-heures-supplementaires:
-    nom: "Nombre moyen d'heures supplémentaires"
-    # par agent ou salarié, sur l'année, rémunérées ou non
-  jours-de-conges:
-    nom: "Jours de congés"
-    # congés payés, RTT ou compte épargne-temps, par agent ou salarié et par an
-  part-a-temps-partiel:
-    nom: "Part à temps partiel"
-  part-des-effectifs:
-    nom: "Part des effectifs"
-  montant-du:
-    nom: "Montant dû"
-    # ce que les assurés doivent au titre des franchises et participations de l'année
-  montant-constate:
-    nom: "Montant constaté"
-    # les créances que l'assurance maladie constate, à récupérer
-  montant-recouvre:
-    nom: "Montant recouvré"
-  taux-de-recouvrement:
-    nom: "Taux de recouvrement"
   part-de-l-ondam:
-    nom: "Part de l'Ondam"
-  part-de-la-population:
-    nom: "Part de la population"
-  accessibilite-potentielle-localisee:
-    nom: "Accessibilité potentielle localisée (APL)"
-    # aux médecins généralistes de moins de 65 ans
-  patients-sans-medecin-traitant:
-    nom: "Patients sans médecin traitant"
-  taux-de-patients-sans-medecin-traitant:
-    nom: "Taux de patients sans médecin traitant"
-  evolution-des-entrees-en-formation:
-    nom: "Évolution des entrées en formation"
-    # sur plusieurs années (clé periode)
-  evolution-des-beneficiaires:
-    nom: "Évolution des bénéficiaires"
-    # sur plusieurs années (clé periode)
-  evolution-annuelle-des-dossiers:
-    nom: "Évolution annuelle des dossiers"
-  evolution-mensuelle-des-dossiers:
-    nom: "Évolution mensuelle des dossiers"
-    # par rapport au mois précédent
-  evolution-mensuelle-des-entrees-en-formation:
-    nom: "Évolution mensuelle des entrées en formation"
-    # par rapport au mois précédent
-  contribution-a-l-evolution-annuelle-des-entrees-en-formation:
-    nom: "Contribution à l'évolution annuelle des entrées en formation"
-  part-des-dossiers:
-    nom: "Part des dossiers"
-  repartition-mensuelle-des-dossiers:
-    nom: "Répartition mensuelle des dossiers"
-    # la part du mois dans l'année
-  repartition-mensuelle-des-entrees-en-formation:
-    nom: "Répartition mensuelle des entrées en formation"
-    # la part du mois dans l'année
-  repartition-par-domaine-des-entrees-en-formation:
-    nom: "Répartition par domaine des entrées en formation"
-    # la part d'une formation dans les entrées du groupe que disent les autres tags
-  repartition-par-profil-des-entrees-en-formation:
-    nom: "Répartition par profil des entrées en formation"
-    # la part d'un groupe (population, situation) dans les entrées de la formation
-  repartition-par-modalite-des-entrees-en-formation:
-    nom: "Répartition par modalité des entrées en formation"
-    # la part d'une modalité pédagogique dans les entrées de la formation
-  part-dans-la-categorie-de-formation:
-    nom: "Part dans la catégorie de formation"
-    # la part d'une formation dans la catégorie qui la contient juste au-dessus : non certifiantes dans la création d'entreprise
+    nom: Part de l'Ondam
+  part-ayant-modifie-ses-achats-de-medicaments:
+    nom: Part ayant modifié ses achats de médicaments
+  part-de-beneficiaires-dans-le-regime-principal:
+    nom: Part de bénéficiaires dans leur régime principal
+  part-de-beneficiaires-dans-un-regime-non-principal:
+    nom: Part de bénéficiaires dans un régime non principal seulement
+  part-de-non-beneficiaires:
+    nom: Part de non-bénéficiaires
   part-des-entrees-sans-cofinancement:
-    nom: "Part des entrées en formation sans cofinancement"
+    nom: Part des entrées en formation sans cofinancement
     # payées par les seuls droits du compte
   part-des-entrees-avec-cofinancement:
-    nom: "Part des entrées en formation avec cofinancement"
+    nom: Part des entrées en formation avec cofinancement
     # par celui que dit la clé financeur ; une entrée peut en avoir plusieurs
-  population-active:
-    nom: "Population active"
-  part-de-la-population-active:
-    nom: "Part de la population active"
-  evolution-annuelle-de-la-population-active:
-    nom: "Évolution annuelle de la population active"

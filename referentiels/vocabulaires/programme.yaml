@@ -1,5 +1,6 @@
 cle: programme
 sens: programme budgétaire de la LOLF, par son numéro
+absent: toute la mission (ou valeur hors budget de l'État)
 rattachement-avec:
 - indicateur
 ouvert: true

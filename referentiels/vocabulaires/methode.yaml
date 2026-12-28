@@ -17,7 +17,3 @@ valeurs:
     nom: Enquête sur les forces de travail
   estimation-par-enquete:
     nom: "Estimation à partir d'une enquête"
-  estimation-basse:
-    nom: "Borne basse d'une estimation"
-  estimation-haute:
-    nom: "Borne haute d'une estimation"

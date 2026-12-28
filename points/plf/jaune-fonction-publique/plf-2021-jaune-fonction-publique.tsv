@@ -9,8 +9,8 @@ p150-t369	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p150-t369	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p150-t369	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
 p150-t369	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
-p150-t369	5	*			grandeur:evolution-de-la-duree-annuelle-du-travail periode:2013-2019 unite:heure
-p150-t369	6	*			grandeur:evolution-de-la-duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
+p150-t369	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
+p150-t369	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
 p150-t369	0	1	1737		
 p150-t369	0	2	1587		
 p150-t369	0	3	1606		
@@ -42,18 +42,18 @@ p150-t369	6	3	-0.1
 p150-t369	6	4	0.1		
 p150-t369	6	5	-0.2		
 p153-t135	*	*			statut:realisation temps-de-travail:temps-complet
-p153-t135	*	1			employeur:fonction-publique-hors-enseignants population:hommes
-p153-t135	*	2			employeur:fonction-publique-hors-enseignants population:femmes
+p153-t135	*	1			employeur:fonction-publique-hors-enseignants sexe:hommes
+p153-t135	*	2			employeur:fonction-publique-hors-enseignants sexe:femmes
 p153-t135	*	3			employeur:fonction-publique-hors-enseignants
-p153-t135	*	4			employeur:secteur-prive population:hommes
-p153-t135	*	5			employeur:secteur-prive population:femmes
+p153-t135	*	4			employeur:secteur-prive sexe:hommes
+p153-t135	*	5			employeur:secteur-prive sexe:femmes
 p153-t135	*	6			employeur:secteur-prive
 p153-t135	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p153-t135	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p153-t135	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
 p153-t135	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
-p153-t135	5	*			grandeur:evolution-de-la-duree-annuelle-du-travail periode:2013-2019 unite:heure
-p153-t135	6	*			grandeur:evolution-de-la-duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
+p153-t135	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
+p153-t135	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
 p153-t135	0	1	1701		
 p153-t135	0	2	1594		
 p153-t135	0	3	1640		
@@ -91,18 +91,18 @@ p153-t135	6	4	-0.2
 p153-t135	6	5	0		
 p153-t135	6	6	-0.2		
 p153-t480	*	*			statut:realisation temps-de-travail:temps-complet
-p153-t480	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants population:hommes
-p153-t480	*	2			employeur:fonction-publique-de-l-etat-hors-enseignants population:femmes
-p153-t480	*	3			employeur:fonction-publique-territoriale population:hommes
-p153-t480	*	4			employeur:fonction-publique-territoriale population:femmes
-p153-t480	*	5			employeur:fonction-publique-hospitaliere population:hommes
-p153-t480	*	6			employeur:fonction-publique-hospitaliere population:femmes
+p153-t480	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants sexe:hommes
+p153-t480	*	2			employeur:fonction-publique-de-l-etat-hors-enseignants sexe:femmes
+p153-t480	*	3			employeur:fonction-publique-territoriale sexe:hommes
+p153-t480	*	4			employeur:fonction-publique-territoriale sexe:femmes
+p153-t480	*	5			employeur:fonction-publique-hospitaliere sexe:hommes
+p153-t480	*	6			employeur:fonction-publique-hospitaliere sexe:femmes
 p153-t480	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p153-t480	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p153-t480	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
 p153-t480	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
-p153-t480	5	*			grandeur:evolution-de-la-duree-annuelle-du-travail periode:2013-2019 unite:heure
-p153-t480	6	*			grandeur:evolution-de-la-duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
+p153-t480	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
+p153-t480	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
 p153-t480	0	1	1782		
 p153-t480	0	2	1678		
 p153-t480	0	3	1625		
@@ -140,15 +140,15 @@ p153-t480	6	4	-0.2
 p153-t480	6	5	-0.6		
 p153-t480	6	6	0.1		
 p154-t329	*	*			employeur:fonction-publique-hors-enseignants statut:realisation temps-de-travail:temps-complet
-p154-t329	*	1			population:cadres-et-professions-intellectuelles-superieures
-p154-t329	*	2			population:professions-intermediaires
-p154-t329	*	3			population:employes-et-ouvriers
+p154-t329	*	1			categorie-sociale:cadres-et-professions-intellectuelles-superieures
+p154-t329	*	2			categorie-sociale:professions-intermediaires
+p154-t329	*	3			categorie-sociale:employes-et-ouvriers
 p154-t329	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p154-t329	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p154-t329	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
 p154-t329	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
-p154-t329	5	*			grandeur:evolution-de-la-duree-annuelle-du-travail periode:2013-2019 unite:heure
-p154-t329	6	*			grandeur:evolution-de-la-duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
+p154-t329	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
+p154-t329	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
 p154-t329	0	1	1829		
 p154-t329	0	2	1577		
 p154-t329	0	3	1611		
@@ -178,20 +178,20 @@ p155-t248	*	1			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p155-t248	*	2			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p155-t248	*	3			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
 p155-t248	*	4			exercice:2019 grandeur:jours-de-conges unite:jour
-p155-t248	*	5			grandeur:evolution-de-la-duree-annuelle-du-travail periode:2013-2019 unite:heure
-p155-t248	*	6			grandeur:evolution-de-la-duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
-p155-t248	0	*			population:metiers-de-l-action-sociale
-p155-t248	1	*			population:metiers-de-l-administration
-p155-t248	2	*			population:metiers-du-batiment-et-des-travaux-publics
-p155-t248	3	*			population:metiers-de-l-entretien-et-de-la-maintenance
-p155-t248	4	*			population:metiers-des-espaces-verts
-p155-t248	5	*			population:metiers-des-finances-publiques
-p155-t248	6	*			population:metiers-de-l-education-hors-enseignants
-p155-t248	7	*			population:metiers-de-la-securite-et-de-la-defense
-p155-t248	8	*			population:metiers-des-services-a-la-personne
-p155-t248	9	*			population:metiers-des-soins
-p155-t248	10	*			population:metiers-du-sport-et-de-la-culture
-p155-t248	11	*			population:metiers-de-la-technique-et-des-transports
+p155-t248	*	5			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
+p155-t248	*	6			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
+p155-t248	0	*			categorie-sociale:metiers-de-l-action-sociale
+p155-t248	1	*			categorie-sociale:metiers-de-l-administration
+p155-t248	2	*			categorie-sociale:metiers-du-batiment-et-des-travaux-publics
+p155-t248	3	*			categorie-sociale:metiers-de-l-entretien-et-de-la-maintenance
+p155-t248	4	*			categorie-sociale:metiers-des-espaces-verts
+p155-t248	5	*			categorie-sociale:metiers-des-finances-publiques
+p155-t248	6	*			categorie-sociale:metiers-de-l-education-hors-enseignants
+p155-t248	7	*			categorie-sociale:metiers-de-la-securite-et-de-la-defense
+p155-t248	8	*			categorie-sociale:metiers-des-services-a-la-personne
+p155-t248	9	*			categorie-sociale:metiers-des-soins
+p155-t248	10	*			categorie-sociale:metiers-du-sport-et-de-la-culture
+p155-t248	11	*			categorie-sociale:metiers-de-la-technique-et-des-transports
 p155-t248	0	1	1542		
 p155-t248	0	2	38.1		
 p155-t248	0	3	58		
@@ -265,15 +265,15 @@ p155-t248	11	4	34
 p155-t248	11	5	12		
 p155-t248	11	6	-0.1		
 p156-t390	*	*			employeur:fonction-publique-hors-enseignants statut:realisation temps-de-travail:temps-complet
-p156-t390	*	1			population:moins-de-30-ans
-p156-t390	*	2			population:30-49-ans
-p156-t390	*	3			population:50-ans-ou-plus
+p156-t390	*	1			age:moins-de-30
+p156-t390	*	2			age:30-49
+p156-t390	*	3			age:50-et-plus
 p156-t390	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p156-t390	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p156-t390	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
 p156-t390	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
-p156-t390	5	*			grandeur:evolution-de-la-duree-annuelle-du-travail periode:2013-2019 unite:heure
-p156-t390	6	*			grandeur:evolution-de-la-duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
+p156-t390	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
+p156-t390	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
 p156-t390	0	1	1672		
 p156-t390	0	2	1636		
 p156-t390	0	3	1635		
@@ -307,27 +307,27 @@ p461-t129	0	*			employeur:fonction-publique-hors-enseignants
 p461-t129	1	*			employeur:fonction-publique-de-l-etat-hors-enseignants
 p461-t129	2	*			employeur:fonction-publique-territoriale
 p461-t129	3	*			employeur:fonction-publique-hospitaliere
-p461-t129	5	*			employeur:fonction-publique-hors-enseignants population:femmes
-p461-t129	6	*			employeur:fonction-publique-hors-enseignants population:hommes
-p461-t129	8	*			employeur:fonction-publique-hors-enseignants population:cadres-et-professions-intellectuelles-superieures
-p461-t129	9	*			employeur:fonction-publique-hors-enseignants population:professions-intermediaires
-p461-t129	10	*			employeur:fonction-publique-hors-enseignants population:employes-et-ouvriers
-p461-t129	12	*			employeur:fonction-publique-hors-enseignants population:fonctionnaires
-p461-t129	13	*			employeur:fonction-publique-hors-enseignants population:contractuels
-p461-t129	14	*			employeur:fonction-publique-hors-enseignants population:autres-statuts
-p461-t129	16	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-action-sociale
-p461-t129	17	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-administration
-p461-t129	18	*			employeur:fonction-publique-hors-enseignants population:metiers-du-batiment-et-des-travaux-publics
-p461-t129	19	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-entretien-et-de-la-maintenance
-p461-t129	20	*			employeur:fonction-publique-hors-enseignants population:metiers-des-espaces-verts
-p461-t129	21	*			employeur:fonction-publique-hors-enseignants population:metiers-des-finances-publiques
-p461-t129	22	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-education-hors-enseignants
-p461-t129	23	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-justice
-p461-t129	24	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-securite-et-de-la-defense
-p461-t129	25	*			employeur:fonction-publique-hors-enseignants population:metiers-des-services-a-la-personne
-p461-t129	26	*			employeur:fonction-publique-hors-enseignants population:metiers-des-soins
-p461-t129	27	*			employeur:fonction-publique-hors-enseignants population:metiers-du-sport-et-de-la-culture
-p461-t129	28	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-technique-et-des-transports
+p461-t129	5	*			employeur:fonction-publique-hors-enseignants sexe:femmes
+p461-t129	6	*			employeur:fonction-publique-hors-enseignants sexe:hommes
+p461-t129	8	*			categorie-sociale:cadres-et-professions-intellectuelles-superieures employeur:fonction-publique-hors-enseignants
+p461-t129	9	*			categorie-sociale:professions-intermediaires employeur:fonction-publique-hors-enseignants
+p461-t129	10	*			categorie-sociale:employes-et-ouvriers employeur:fonction-publique-hors-enseignants
+p461-t129	12	*			categorie-sociale:fonctionnaires employeur:fonction-publique-hors-enseignants
+p461-t129	13	*			categorie-sociale:contractuels employeur:fonction-publique-hors-enseignants
+p461-t129	14	*			categorie-sociale:autres-statuts employeur:fonction-publique-hors-enseignants
+p461-t129	16	*			categorie-sociale:metiers-de-l-action-sociale employeur:fonction-publique-hors-enseignants
+p461-t129	17	*			categorie-sociale:metiers-de-l-administration employeur:fonction-publique-hors-enseignants
+p461-t129	18	*			categorie-sociale:metiers-du-batiment-et-des-travaux-publics employeur:fonction-publique-hors-enseignants
+p461-t129	19	*			categorie-sociale:metiers-de-l-entretien-et-de-la-maintenance employeur:fonction-publique-hors-enseignants
+p461-t129	20	*			categorie-sociale:metiers-des-espaces-verts employeur:fonction-publique-hors-enseignants
+p461-t129	21	*			categorie-sociale:metiers-des-finances-publiques employeur:fonction-publique-hors-enseignants
+p461-t129	22	*			categorie-sociale:metiers-de-l-education-hors-enseignants employeur:fonction-publique-hors-enseignants
+p461-t129	23	*			categorie-sociale:metiers-de-la-justice employeur:fonction-publique-hors-enseignants
+p461-t129	24	*			categorie-sociale:metiers-de-la-securite-et-de-la-defense employeur:fonction-publique-hors-enseignants
+p461-t129	25	*			categorie-sociale:metiers-des-services-a-la-personne employeur:fonction-publique-hors-enseignants
+p461-t129	26	*			categorie-sociale:metiers-des-soins employeur:fonction-publique-hors-enseignants
+p461-t129	27	*			categorie-sociale:metiers-du-sport-et-de-la-culture employeur:fonction-publique-hors-enseignants
+p461-t129	28	*			categorie-sociale:metiers-de-la-technique-et-des-transports employeur:fonction-publique-hors-enseignants
 p461-t129	29	*			employeur:secteur-prive
 p461-t129	30	*			employeur:secteur-prive taille-d-entreprise:0-a-9-salaries
 p461-t129	31	*			employeur:secteur-prive taille-d-entreprise:10-a-49-salaries

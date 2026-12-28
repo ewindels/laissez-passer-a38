@@ -568,6 +568,24 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
         if "etape" not in tags and "edition" not in tags and tags.get("statut") in ("prevision", "objectif"):
             erreurs.append(f"ligne {n} : une prévision ou un objectif sans etape a une edition et une publication")
             continue
+        if "unite" not in tags:
+            erreurs.append(f"ligne {n} : tout point a une unite")
+            continue
+        if ("grandeur" in tags) == ("indicateur" in tags):
+            erreurs.append(f"ligne {n} : un point porte soit grandeur, soit indicateur (pas les deux ni aucun)")
+            continue
+        if "exercice" in tags and "periode" in tags:
+            erreurs.append(f"ligne {n} : exercice et periode sont exclusifs")
+            continue
+        if "categorie-exoneration" in tags and "dispositif" in tags:
+            erreurs.append(f"ligne {n} : categorie-exoneration et dispositif sont exclusifs")
+            continue
+        if "categorie-recette" in tags and ("impot" in tags or "ligne-recette" in tags):
+            erreurs.append(f"ligne {n} : categorie-recette est exclusif avec impot et ligne-recette")
+            continue
+        if "repartition" in tags and tags.get("calcul") != "part":
+            erreurs.append(f"ligne {n} : repartition va toujours avec calcul:part")
+            continue
         hors = _rattachement(tags, vocs)
         sens = {a: b for a, b in tags.items() if a not in hors}
         ratt = {a: tags[a] for a in sorted(hors)}

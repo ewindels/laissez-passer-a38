@@ -1,6 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p036-t274	*	*			exercice:2018 methode:microsimulation prestation:rsa statut:realisation territoire:france-metropolitaine
-p036-t274	*	3			grandeur:montant-mensuel-moyen unite:euro
+p036-t274	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p036-t274	*	4			grandeur:montant-mensuel-moyen-par-unite-de-consommation unite:euro
 p036-t274	0	*			population:foyers-eligibles
 p036-t274	1	*			population:foyers-eligibles-non-recourants

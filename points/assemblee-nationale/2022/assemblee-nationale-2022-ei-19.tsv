@@ -3,7 +3,7 @@ p027-t206	*	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realis
 p027-t206	*	1			grandeur:montant-verse unite:euro
 p027-t206	*	2			grandeur:beneficiaires unite:etablissement
 p027-t206	*	3			grandeur:beneficiaires unite:salarie
-p027-t206	*	4			grandeur:montant-moyen unite:euro
+p027-t206	*	4			calcul:moyenne grandeur:montant unite:euro
 p027-t206	0	*			exercice:2019
 p027-t206	1	*			exercice:2020
 p027-t206	2	*			exercice:2021

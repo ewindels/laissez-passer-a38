@@ -4,32 +4,32 @@ p435-t210	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-comple
 p435-t210	*	2			grandeur:duree-annuelle-du-travail temps-de-travail:temps-partiel unite:heure
 p435-t210	*	3			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
 p435-t210	*	4			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-partiel unite:heure
-p435-t210	*	5			grandeur:part-a-temps-partiel unite:pourcentage
+p435-t210	*	5			calcul:part grandeur:effectifs temps-de-travail:temps-partiel unite:pourcentage
 p435-t210	0	*			employeur:fonction-publique-hors-enseignants
 p435-t210	1	*			employeur:fonction-publique-de-l-etat-hors-enseignants
 p435-t210	2	*			employeur:fonction-publique-territoriale
 p435-t210	3	*			employeur:fonction-publique-hospitaliere
-p435-t210	5	*			employeur:fonction-publique-hors-enseignants population:femmes
-p435-t210	6	*			employeur:fonction-publique-hors-enseignants population:hommes
-p435-t210	8	*			employeur:fonction-publique-hors-enseignants population:cadres-et-professions-intellectuelles-superieures
-p435-t210	9	*			employeur:fonction-publique-hors-enseignants population:professions-intermediaires
-p435-t210	10	*			employeur:fonction-publique-hors-enseignants population:employes-et-ouvriers
-p435-t210	12	*			employeur:fonction-publique-hors-enseignants population:fonctionnaires
-p435-t210	13	*			employeur:fonction-publique-hors-enseignants population:contractuels
-p435-t210	14	*			employeur:fonction-publique-hors-enseignants population:autres-statuts
-p435-t210	16	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-action-sociale
-p435-t210	17	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-administration
-p435-t210	18	*			employeur:fonction-publique-hors-enseignants population:metiers-du-batiment-et-des-travaux-publics
-p435-t210	19	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-entretien-et-de-la-maintenance
-p435-t210	20	*			employeur:fonction-publique-hors-enseignants population:metiers-des-espaces-verts
-p435-t210	21	*			employeur:fonction-publique-hors-enseignants population:metiers-des-finances-publiques
-p435-t210	22	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-education-hors-enseignants
-p435-t210	23	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-justice
-p435-t210	24	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-securite-et-de-la-defense
-p435-t210	25	*			employeur:fonction-publique-hors-enseignants population:metiers-des-services-a-la-personne
-p435-t210	26	*			employeur:fonction-publique-hors-enseignants population:metiers-des-soins
-p435-t210	27	*			employeur:fonction-publique-hors-enseignants population:metiers-du-sport-et-de-la-culture
-p435-t210	28	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-technique-et-des-transports
+p435-t210	5	*			employeur:fonction-publique-hors-enseignants sexe:femmes
+p435-t210	6	*			employeur:fonction-publique-hors-enseignants sexe:hommes
+p435-t210	8	*			categorie-sociale:cadres-et-professions-intellectuelles-superieures employeur:fonction-publique-hors-enseignants
+p435-t210	9	*			categorie-sociale:professions-intermediaires employeur:fonction-publique-hors-enseignants
+p435-t210	10	*			categorie-sociale:employes-et-ouvriers employeur:fonction-publique-hors-enseignants
+p435-t210	12	*			categorie-sociale:fonctionnaires employeur:fonction-publique-hors-enseignants
+p435-t210	13	*			categorie-sociale:contractuels employeur:fonction-publique-hors-enseignants
+p435-t210	14	*			categorie-sociale:autres-statuts employeur:fonction-publique-hors-enseignants
+p435-t210	16	*			categorie-sociale:metiers-de-l-action-sociale employeur:fonction-publique-hors-enseignants
+p435-t210	17	*			categorie-sociale:metiers-de-l-administration employeur:fonction-publique-hors-enseignants
+p435-t210	18	*			categorie-sociale:metiers-du-batiment-et-des-travaux-publics employeur:fonction-publique-hors-enseignants
+p435-t210	19	*			categorie-sociale:metiers-de-l-entretien-et-de-la-maintenance employeur:fonction-publique-hors-enseignants
+p435-t210	20	*			categorie-sociale:metiers-des-espaces-verts employeur:fonction-publique-hors-enseignants
+p435-t210	21	*			categorie-sociale:metiers-des-finances-publiques employeur:fonction-publique-hors-enseignants
+p435-t210	22	*			categorie-sociale:metiers-de-l-education-hors-enseignants employeur:fonction-publique-hors-enseignants
+p435-t210	23	*			categorie-sociale:metiers-de-la-justice employeur:fonction-publique-hors-enseignants
+p435-t210	24	*			categorie-sociale:metiers-de-la-securite-et-de-la-defense employeur:fonction-publique-hors-enseignants
+p435-t210	25	*			categorie-sociale:metiers-des-services-a-la-personne employeur:fonction-publique-hors-enseignants
+p435-t210	26	*			categorie-sociale:metiers-des-soins employeur:fonction-publique-hors-enseignants
+p435-t210	27	*			categorie-sociale:metiers-du-sport-et-de-la-culture employeur:fonction-publique-hors-enseignants
+p435-t210	28	*			categorie-sociale:metiers-de-la-technique-et-des-transports employeur:fonction-publique-hors-enseignants
 p435-t210	29	*			employeur:secteur-prive
 p435-t210	30	*			employeur:secteur-prive taille-d-entreprise:0-a-9-salaries
 p435-t210	31	*			employeur:secteur-prive taille-d-entreprise:10-a-49-salaries

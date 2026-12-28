@@ -5,9 +5,9 @@ p001-t361	*	2			taille-d-entreprise:10-salaries-ou-plus
 p001-t361	0	*			grandeur:beneficiaires unite:salarie
 p001-t361	1	*			grandeur:beneficiaires unite:entreprise
 p001-t361	2	*			grandeur:montant-verse unite:euro
-p001-t361	3	*			composante:salaries grandeur:part-de-beneficiaires unite:pourcentage
-p001-t361	4	*			composante:entreprises grandeur:part-de-beneficiaires unite:pourcentage
-p001-t361	6	*			grandeur:montant-moyen unite:euro
+p001-t361	3	*			calcul:part composante:salaries grandeur:beneficiaires unite:pourcentage
+p001-t361	4	*			calcul:part composante:entreprises grandeur:beneficiaires unite:pourcentage
+p001-t361	6	*			calcul:moyenne grandeur:montant unite:euro
 p001-t361	0	1	911000	1000	
 p001-t361	0	2	4707000	1000	
 p001-t361	0	3	5617000	1000	

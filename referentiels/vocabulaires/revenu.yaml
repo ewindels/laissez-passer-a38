@@ -1,0 +1,14 @@
+cle: revenu
+sens: la tranche de niveau de vie ou de revenu des personnes ou ménages
+absent: tous les niveaux de revenu
+valeurs:
+  mensuel-par-uc-jusqu-a-870-euros:
+    nom: Revenu mensuel par UC jusqu'à 870 euros
+  mensuel-par-uc-de-870-a-1166-euros:
+    nom: Revenu mensuel par UC de 870 à 1 166 euros
+  mensuel-par-uc-de-1167-a-1485-euros:
+    nom: Revenu mensuel par UC de 1 167 à 1 485 euros
+  mensuel-par-uc-de-1486-a-1996-euros:
+    nom: Revenu mensuel par UC de 1 486 à 1 996 euros
+  mensuel-par-uc-de-1997-euros-ou-plus:
+    nom: Revenu mensuel par UC de 1 997 euros ou plus
