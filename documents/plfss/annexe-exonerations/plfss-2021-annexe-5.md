@@ -2032,16 +2032,18 @@ Ce dispositif était pleinement efficient selon le rapport du Comité d’évalu
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
 <!-- pied-page: 58 • PLFSS 2021 - Annexe 5 -->
 
-<!-- tableau id=p058-t069 pages=58 -->
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 1993, pour le premier dispositif de réductions des cotisations sur les bas salaires. 1er juillet 2005, pour le dispositif actuel, qui fusionne plusieurs dispositifs pré-existants. Dernière modification entrée en vigueur le 1er janvier 2020. |
-| › Données chiffrées | Effectifs exonérés en 2019 : 12,49 millions (11,04 millions en 2018, 9,8 millions en 2017 ; nd en 2016 ; 10,92 millions en 2015 ; 10,8 millions en 2014) Établissements déclarants en 2019 : 1,87 million (1,82 million en 2018, 1,6 million en 2017 ; 2016 : nd ; 1,8 million en 2015 ; 1,54 million en 2014) Coût 2019 : 20 809 M€ pour les régimes obligatoires de base de la sécurité sociale (ROBSS) (23 213 M€ en 2018, 22 343 M€ en 2017 ; 21 848 M€ en 2016 ; 21 184 M€ en 2015 ; 20 883 M€ en 2014), 27 850 M€ pour l’ensemble des administrations de sécurité sociale (ASSO) |
-| › | Source : ACOSS, CCMSA, et autres régimes concernés, données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale est affectataire de ressources fiscales de l’État, pour solde de tout compte. |
-| › Textes | Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2018-1356 du 28 décembre 2018 relatif à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs. Circulaire DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Instruction interministérielle DSS/5B/5D/2019/141 du 19 juin 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la baisse du taux de cotisations d’assurance maladie et du renforcement de la réduction générale des cotisations et contributions sociales à la charge des employeurs. |
-| › Évaluation du dispositif | Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS1) Revues et synthèses d’évaluations : Y. L’Horty, P. Martin et T. Mayer, « Baisses de charges : stop ou encore ? », Les notes du Conseil d’analyse économique, n° 49, janvier 2019 ; « Les exonérations générales de cotisations », Comité de suivi des aides publiques aux entreprises et des engagements, juillet 2017 ; B. Ourliac et C. Nouveau, « Les allègements de cotisations sociales patronales sur les bas salaires en France de 1993 à 2009 », Document d’étude de la DARES, n° 169, 2012. Autres évaluations : - Évaluation des dispositifs « Balladur » et « Juppé » : B. Crépon et R. Desplatz, « Une nouvelle évaluation des effets des allègements de charges sociales sur les bas salaires », Économie et Statistique, n° 348, 2001. - Évaluation du dispositif « Fillon » : M. Bunuel, F. Gilles et Y. L’Horty, « Les effets des allègements de cotisations sociales sur l’emploi et les salaires : une évaluation de la réforme de 2003 », Économie et Statistique, n° 429-430, 2010. - Évaluation sous l’angle de l’effet sur les exportations : C. Malgouyres, « Coût du travail et exportations : analyses sur données d’entreprises », Rapport IPP, n° 20, janvier 2019. |
-<!-- /tableau -->
+<!-- champs id=p058-t069 -->
+- **Entrée en vigueur :** 1er juillet 1993, pour le premier dispositif de réductions des cotisations sur les bas salaires. 1er juillet 2005, pour le dispositif actuel, qui fusionne plusieurs dispositifs pré-existants. Dernière modification entrée en vigueur le 1er janvier 2020.
+- **Données chiffrées :**
+- **Effectifs exonérés en 2019 :** 12,49 millions (11,04 millions en 2018, 9,8 millions en 2017 ; nd en 2016 ; 10,92 millions en 2015 ; 10,8 millions en 2014)
+- **Établissements déclarants en 2019 :** 1,87 million (1,82 million en 2018, 1,6 million en 2017 ; 2016 : nd ; 1,8 million en 2015 ; 1,54 million en 2014)
+- **Coût 2019 :** 20 809 M€ pour les régimes obligatoires de base de la sécurité sociale (ROBSS) (23 213 M€ en 2018, 22 343 M€ en 2017 ; 21 848 M€ en 2016 ; 21 184 M€ en 2015 ; 20 883 M€ en 2014), 27 850 M€ pour l’ensemble des administrations de sécurité sociale (ASSO)
+- **Source :** ACOSS, CCMSA, et autres régimes concernés, données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale est affectataire de ressources fiscales de l’État, pour solde de tout compte.
+- **Textes :** Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2018-1356 du 28 décembre 2018 relatif à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs. Circulaire DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Instruction interministérielle DSS/5B/5D/2019/141 du 19 juin 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la baisse du taux de cotisations d’assurance maladie et du renforcement de la réduction générale des cotisations et contributions sociales à la charge des employeurs.
+- **Évaluation du dispositif :** Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS1) Revues et synthèses d’évaluations : Y. L’Horty, P. Martin et T. Mayer, « Baisses de charges : stop ou encore ? », Les notes du Conseil d’analyse économique, n° 49, janvier 2019 ; « Les exonérations générales de cotisations », Comité de suivi des aides publiques aux entreprises et des engagements, juillet 2017 ; B. Ourliac et C. Nouveau, « Les allègements de cotisations sociales patronales sur les bas salaires en France de 1993 à 2009 », Document d’étude de la DARES, n° 169, 2012. Autres évaluations : - Évaluation des dispositifs « Balladur » et « Juppé » : B. Crépon et R. Desplatz, « Une nouvelle évaluation des effets des allègements de charges sociales sur les bas salaires », Économie et Statistique, n° 348, 2001. - Évaluation du dispositif « Fillon » : M. Bunuel, F. Gilles et Y. L’Horty, « Les effets des allègements de cotisations sociales sur l’emploi et les salaires : une évaluation de la réforme de 2003 », Économie et Statistique, n° 429-430, 2010. - Évaluation sous l’angle de l’effet sur les exportations : C. Malgouyres, « Coût du travail et exportations : analyses sur données d’entreprises », Rapport IPP, n° 20, janvier 2019.
+<!-- /champs -->
 
 <!-- p. 59 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
@@ -2298,17 +2300,18 @@ Depuis le 1er janvier 2019, les salariés effectuant des heures supplémentaires
 
 Le dispositif a été jugé peu efficient par le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011, dans sa version antérieure à la loi de finances rectificative pour 2012 (avec un volet salarial et un volet fiscal). Le dispositif n’a pas fait l’objet d’une nouvelle évaluation dans sa nouvelle configuration issue de la loi de finances rectificative pour 2012, ciblée sur les entreprises de moins de 20 salariés.
 
-<!-- tableau id=p069-t149 pages=69 -->
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées | Effectifs exonérés en 2019 : 2 155 050 (1 948 829 en 2018, 1 638 635 en 2017 ; nd en 2016 ; 1 994 734 en 2015 ; 2 019 896 en 2014) Coût 2019 : 595 M€ (552 M€ en 2018 ; 522 M€ en 2017 ; 497 M€ en 2016 ; 479 M€ en 2015 ; 494 M€ en 2014) |
-| › | Source : ACOSS et CCMSA Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure compensée |
-| › Mission et programme | Mission Travail et emploi, programme Accompagnement des mutations économiques et développement de l’emploi (103). |
-| › Textes | Articles L. 241-18, D. 241-24 et D. 241-25 du code de la sécurité sociale. Circulaire DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012. |
-| › Évaluation du dispositif | Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS2) ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014 |
-<!-- /tableau -->
+<!-- champs id=p069-t149 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées :**
+- **Effectifs exonérés en 2019 :** 2 155 050 (1 948 829 en 2018, 1 638 635 en 2017 ; nd en 2016 ; 1 994 734 en 2015 ; 2 019 896 en 2014)
+- **Coût 2019 :** 595 M€ (552 M€ en 2018 ; 522 M€ en 2017 ; 497 M€ en 2016 ; 479 M€ en 2015 ; 494 M€ en 2014)
+- **Source :** ACOSS et CCMSA
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée
+- **Mission et programme :** Mission Travail et emploi, programme Accompagnement des mutations économiques et développement de l’emploi (103).
+- **Textes :** Articles L. 241-18, D. 241-24 et D. 241-25 du code de la sécurité sociale. Circulaire DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+- **Évaluation du dispositif :** Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS2) ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014
+<!-- /champs -->
 
 <!-- p. 70 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
@@ -2362,15 +2365,17 @@ Les salariés réalisant des heures supplémentaires ou complémentaires bénéf
 
 Le dispositif applicable dans la version antérieure à la loi de finances rectificative pour 2012  été jugé peu efficient par le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011,. Le dispositif récemment créé par la loi de financement de la sécurité sociale pour 2019 et par la loi du 24 décembre 2018 portant mesures d’urgence économiques et sociales n’a pas encore fait l’objet d’une évaluation.
 
-<!-- tableau id=p071-t149 pages=71 -->
-| Entrée en vigueur | Mesure initialement applicable aux rémunérations dues à raison des heures de travail effectuées du 1er octobre 2007 au 1er septembre 2012. Mesure nouvellement applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er janvier 2019. |
-| --- | --- |
-| Données chiffrées | Effectifs exonérés en 2019 : 5 555 367 Coût 2019 : 1 715 M€ |
-| › | Source : ACOSS et CCMSA Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure non compensée |
-| › Textes | Articles L. 241-17, D. 241-21 et 22 du code de la sécurité sociale. Instruction interministérielle n° DSS/5B/2019/71 du 29 mars 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la réduction des cotisations salariales sur les heures supplémentaires et complémentaires. |
-| › Évaluation du dispositif | Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014. |
-<!-- /tableau -->
+<!-- champs id=p071-t149 -->
+- **Entrée en vigueur :** Mesure initialement applicable aux rémunérations dues à raison des heures de travail effectuées du 1er octobre 2007 au 1er septembre 2012. Mesure nouvellement applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er janvier 2019.
+- **Données chiffrées :**
+- **Effectifs exonérés en 2019 :** 5 555 367
+- **Coût 2019 :** 1 715 M€
+- **Source :** ACOSS et CCMSA
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure non compensée
+- **Textes :** Articles L. 241-17, D. 241-21 et 22 du code de la sécurité sociale. Instruction interministérielle n° DSS/5B/2019/71 du 29 mars 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la réduction des cotisations salariales sur les heures supplémentaires et complémentaires.
+- **Évaluation du dispositif :** Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014.
+<!-- /champs -->
 
 <!-- p. 72 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->

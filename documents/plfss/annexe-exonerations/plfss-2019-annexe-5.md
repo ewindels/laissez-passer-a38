@@ -2115,17 +2115,19 @@ La baisse du taux de cotisations d’allocations familiales de 1,8 point pour le
 
 Ce dispositif est pleinement efficient selon le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 (fiche NS1).
 
-<!-- tableau id=p058-t270 pages=58 -->
 Ce dispositif n’a pas fait l’objet d’une évaluation dans sa version issue de la loi de financement rectificative de la sécurité sociale pour 2014.
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015 |
-| › Données chiffrées | Effectifs salariés 2017 : 9,8 millions (2016 : non disponibles (10,92 millions en 2015,10,8 millions en 2014, ) Effectifs employeurs 2017 : 1,6 millions (2016 : non disponibles (1,80 million en 2015, 1,54 million en 2014Coût 2017 : 22 343 (Coût 2016 : 21 848 M€ (21 184 M€ en 2015,20 883 M€ en 2014, |
-| › | Source : ACOSS, CCMSA, et autres régimes concernés données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources. |
-| › Textes | Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2014-1688 du 29 décembre 2014 relatif à la mise en œuvre de la réduction générale des cotisations et contributions patronales. Décret n° 2015-1852 du 29 décembre 2015 relatif au taux des cotisations d'assurance maladie du régime général et de divers régimes de sécurité sociale. Circulaire DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/5D/2017/351 du 19 décembre 2017 relative au calcul du plafond de la sécurité sociale et au fait générateur des cotisations et contributions de sécurité sociale. |
-<!-- /tableau -->
+<!-- champs id=p058-t270 -->
+- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015
+- **Données chiffrées :**
+- **Effectifs salariés 2017 :** 9,8 millions (2016 : non disponibles (10,92 millions en 2015,10,8 millions en 2014, )
+- **Effectifs employeurs 2017 :** 1,6 millions (2016 : non disponibles (1,80 million en 2015, 1,54 million en 2014
+- **Coût 2017 :** 22 343 (Coût 2016 : 21 848 M€ (21 184 M€ en 2015,20 883 M€ en 2014,
+- **Source :** ACOSS, CCMSA, et autres régimes concernés données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources.
+- **Textes :** Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2014-1688 du 29 décembre 2014 relatif à la mise en œuvre de la réduction générale des cotisations et contributions patronales. Décret n° 2015-1852 du 29 décembre 2015 relatif au taux des cotisations d'assurance maladie du régime général et de divers régimes de sécurité sociale. Circulaire DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/5D/2017/351 du 19 décembre 2017 relative au calcul du plafond de la sécurité sociale et au fait générateur des cotisations et contributions de sécurité sociale.
+<!-- /champs -->
 
 <!-- p. 59 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
@@ -2398,16 +2400,18 @@ Le dispositif a été jugé peu efficient dans sa version antérieure à la loi 
 
 Il n’a pas fait l’objet d’une évaluation dans sa nouvelle configuration dans le cadre du rapport IGAS-IGF sur la revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015.
 
-<!-- tableau id=p066-t224 pages=66 -->
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées | Effectifs exonérés en 2017 : 1 638 635 (2016 : non disponibles, 1 994 734 en 2015, 2 019 896 en 2014) Établissements déclarants en 2017 : 614 301 (2016 : non disponibles, 641 683 en 2015, 538 453 en 2014) Coût en 2017 : 522 M€ (2016 : 497 M€, 479 M€ en 2015, 494 M€ en 2014) |
-| › | Source : ACOSS et CCMSA Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure compensée |
-| › Mission et programme | Mission Travail et emploi ; programme Accompagnement des mutations économiques et développement de l’emploi (103). |
-| › Textes | Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012. |
-<!-- /tableau -->
+<!-- champs id=p066-t224 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées :**
+- **Effectifs exonérés en 2017 :** 1 638 635 (2016 : non disponibles, 1 994 734 en 2015, 2 019 896 en 2014)
+- **Établissements déclarants en 2017 :** 614 301 (2016 : non disponibles, 641 683 en 2015, 538 453 en 2014)
+- **Coût en 2017 :** 522 M€ (2016 : 497 M€, 479 M€ en 2015, 494 M€ en 2014)
+- **Source :** ACOSS et CCMSA
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée
+- **Mission et programme :** Mission Travail et emploi ; programme Accompagnement des mutations économiques et développement de l’emploi (103).
+- **Textes :** Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+<!-- /champs -->
 
 <!-- p. 67 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
