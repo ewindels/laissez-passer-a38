@@ -88,12 +88,15 @@ class TestPoints(unittest.TestCase):
         self.assertEqual(ancien["sens"]["depense-fiscale"], "200401")
         self.assertEqual(ancien["id"], nouveau["id"])
 
-    def test_unite_en_euros(self):
+    def test_unite_en_euros_ou_en_duree(self):
         for texte, attendu in (
             ("402 €", 402.0),
             ("461 euros", 461.0),
             ("2,26 Mds euros", 2.26),
             ("3,5 millions d’euros", 3.5),
+            ("85 h", 85.0),
+            ("61 heures", 61.0),
+            ("11,5 mois**", 11.5),
             ("12 euros par mois", None),
             ("2019 et 2020 euros", None),
         ):

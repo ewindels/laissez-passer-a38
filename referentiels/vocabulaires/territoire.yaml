@@ -45,3 +45,6 @@ valeurs:
     nom: "Irlande"
   nouvelle-zelande:
     nom: "Nouvelle-Zélande"
+  territoires-de-vie-sante-sous-denses:
+    nom: "Territoires de vie-santé sous-denses"
+    # où l'accessibilité potentielle localisée aux généralistes est inférieure à 2,5 consultations par an et par habitant

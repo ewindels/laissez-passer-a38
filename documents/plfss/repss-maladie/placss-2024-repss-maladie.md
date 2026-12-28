@@ -4374,9 +4374,30 @@ Rendements des franchises et des participations forfaitaires : les données pré
 
 ###### Graphique 1 ● Répartition des montants dû au titre des franchises et des participations forfaitaires en 2022 en millions d’euros
 
+<!-- tableau id=p214-t148 pages=214 unite="en millions d’euros" -->
+|  | Franchises | Participations forfaitaires |
+| --- | --- | --- |
+| Infirmier | 80 |  |
+| Kinésithérapeutes | 85 |  |
+| Autres paramédicaux | 6 |  |
+| Transports | 30 |  |
+| Médicaments | 631 |  |
+| Médecin généraliste |  | 177 |
+| Médecin spécialiste |  | 166 |
+| Laboratoire de biologie |  | 263 |
+<!-- /tableau -->
+
 Source: CNAM, calculs DSS. Champ : régime général, France entière.
 
 ###### Graphique 2 ● Evolution des montants dû au titre des participations forfaitaires et franchises en millions d’euros et de leur poids rapporté à l’ONDAM
+
+<!-- tableau id=p214-t390 pages=214 -->
+|  | 2009 | 2022 | 2023 |
+| --- | --- | --- | --- |
+| Participation forfaitaire | 527,3 | 636,3 | 605,9 |
+| Franchises | 815,0 | 832,0 | 832,3 |
+| Poids dans l’ONDAM | 0,9% |  | 0,6% |
+<!-- /tableau -->
 
 Source: CNAM, calculs DSS. Champ : régime général, France entière. Recouvrement des participations forfaitaires et franchises médicales : Les participations forfaitaires et franchises sont déduites automatiquement des remboursements effectués pour les patients ne bénéficiant pas du tiers-payant. Elles peuvent être récupérées sur l’ensemble des prestations d’assurance maladie (remboursement de soins ou prestations en espèces telles que les indemnités journalières, les pensions d’incapacité, etc.). Si tous les frais de santé du patient sont pris en charge en tiers payant et qu’il ne perçoit pas de remboursement, il doit s’acquitter des montants dus directement à l’assurance maladie. Dans le cadre des contrats responsables, les organismes complémentaires ont interdiction de prendre en charge ces participations forfaitaires et franchises. Le tableau n°1 présente pour le régime général les taux de recouvrement des participations forfaitaires et franchises pour la période 2010 à 2024. Il est important de noter que le recouvrement pouvant avoir lieu jusqu’à 5 ans après le fait générateur de la participation forfaitaire ou de la franchise, les données pour les années de 2020 à 2024 restent incomplètes. En effet, pour les PF et franchises dues au titre de 2020, le recouvrement est possible jusqu’en 2025, et pour les PF et franchises dues au titre de 2024, le recouvrement est possible jusqu’en 2029, ce qui explique que le taux de recouvrement en 2024 soit seulement de 60,7 %. De manière générale, le taux de recouvrement des PF et franchises a diminué progressivement sur la période 2010-2019 (créances pour lesquelles la période de recouvrement est maximale, soit 5 ans), passant de 95,4 % à 89,1 %, dans un contexte de hausse du nombre d’assurés bénéficiant du tiers payant.
 
@@ -4397,8 +4418,7 @@ Source: CNAM, calculs DSS. Champ : régime général, France entière. Recouvrem
 <!-- tableau id=p215-t200 pages=215 -->
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 (*) | 2020 (*) | 2021 (*) | 2022 (*) | 2023(*) | 2024(*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Participations |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Forfaitaires |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Participations Forfaitaires |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Constats | 244,2 | 257,5 | 266,0 | 276,1 | 312,1 | 308,5 | 289,3 | 314,5 | 341,1 | 369,1 | 460,8 | 506,7 | 500,8 | 471,7 | 691,2 |
 | › Recouvrements | 229,2 | 240,9 | 246,7 | 256,6 | 288,9 | 280,1 | 262,4 | 283,1 | 304,2 | 327,0 | 410,3 | 436,7 | 418,4 | 372,2 | 402,3 |
 | Franchises |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

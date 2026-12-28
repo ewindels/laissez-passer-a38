@@ -71,3 +71,5 @@ valeurs:
     nom: "Foyer (au sens d'une prestation sociale)"
   etablissement:
     nom: Établissement (ou employeur déclarant)
+  consultation-par-an-et-par-habitant:
+    nom: "Consultation par an et par habitant (standardisé)"

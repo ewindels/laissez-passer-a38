@@ -1,0 +1,187 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p435-t210	*	*			exercice:2018 statut:realisation
+p435-t210	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-complet unite:heure
+p435-t210	*	2			grandeur:duree-annuelle-du-travail temps-de-travail:temps-partiel unite:heure
+p435-t210	*	3			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
+p435-t210	*	4			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-partiel unite:heure
+p435-t210	*	5			grandeur:part-a-temps-partiel unite:pourcentage
+p435-t210	0	*			employeur:fonction-publique-hors-enseignants
+p435-t210	1	*			employeur:fonction-publique-de-l-etat-hors-enseignants
+p435-t210	2	*			employeur:fonction-publique-territoriale
+p435-t210	3	*			employeur:fonction-publique-hospitaliere
+p435-t210	5	*			employeur:fonction-publique-hors-enseignants population:femmes
+p435-t210	6	*			employeur:fonction-publique-hors-enseignants population:hommes
+p435-t210	8	*			employeur:fonction-publique-hors-enseignants population:cadres-et-professions-intellectuelles-superieures
+p435-t210	9	*			employeur:fonction-publique-hors-enseignants population:professions-intermediaires
+p435-t210	10	*			employeur:fonction-publique-hors-enseignants population:employes-et-ouvriers
+p435-t210	12	*			employeur:fonction-publique-hors-enseignants population:fonctionnaires
+p435-t210	13	*			employeur:fonction-publique-hors-enseignants population:contractuels
+p435-t210	14	*			employeur:fonction-publique-hors-enseignants population:autres-statuts
+p435-t210	16	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-action-sociale
+p435-t210	17	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-administration
+p435-t210	18	*			employeur:fonction-publique-hors-enseignants population:metiers-du-batiment-et-des-travaux-publics
+p435-t210	19	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-entretien-et-de-la-maintenance
+p435-t210	20	*			employeur:fonction-publique-hors-enseignants population:metiers-des-espaces-verts
+p435-t210	21	*			employeur:fonction-publique-hors-enseignants population:metiers-des-finances-publiques
+p435-t210	22	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-education-hors-enseignants
+p435-t210	23	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-justice
+p435-t210	24	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-securite-et-de-la-defense
+p435-t210	25	*			employeur:fonction-publique-hors-enseignants population:metiers-des-services-a-la-personne
+p435-t210	26	*			employeur:fonction-publique-hors-enseignants population:metiers-des-soins
+p435-t210	27	*			employeur:fonction-publique-hors-enseignants population:metiers-du-sport-et-de-la-culture
+p435-t210	28	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-technique-et-des-transports
+p435-t210	29	*			employeur:secteur-prive
+p435-t210	30	*			employeur:secteur-prive taille-d-entreprise:0-a-9-salaries
+p435-t210	31	*			employeur:secteur-prive taille-d-entreprise:10-a-49-salaries
+p435-t210	32	*			employeur:secteur-prive taille-d-entreprise:50-a-499-salaries
+p435-t210	33	*			employeur:secteur-prive taille-d-entreprise:500-salaries-ou-plus
+p435-t210	0	1	1640		
+p435-t210	0	2	1025		
+p435-t210	0	3	39.3		
+p435-t210	0	4	25.7		
+p435-t210	0	5	20.8		
+p435-t210	1	1	1728		
+p435-t210	1	2	1027		
+p435-t210	1	3	41.2		
+p435-t210	1	4	26.7		
+p435-t210	1	5	13.9		
+p435-t210	2	1	1596		
+p435-t210	2	2	995		
+p435-t210	2	3	38.4		
+p435-t210	2	4	24.2		
+p435-t210	2	5	25.1		
+p435-t210	3	1	1598		
+p435-t210	3	2	1092		
+p435-t210	3	3	38.4		
+p435-t210	3	4	28		
+p435-t210	3	5	21.2		
+p435-t210	5	1	1591		
+p435-t210	5	2	1037		
+p435-t210	5	3	38.7		
+p435-t210	5	4	26.3		
+p435-t210	5	5	28.7		
+p435-t210	6	1	1702		
+p435-t210	6	2	948		
+p435-t210	6	3	40.1		
+p435-t210	6	4	21.9		
+p435-t210	6	5	7.5		
+p435-t210	8	1	1839		
+p435-t210	8	2	976		
+p435-t210	8	3	43.4		
+p435-t210	8	4	25.1		
+p435-t210	8	5	13.6		
+p435-t210	9	1	1578		
+p435-t210	9	2	1058		
+p435-t210	9	3	38.2		
+p435-t210	9	4	26.1		
+p435-t210	9	5	23.5		
+p435-t210	10	1	1610		
+p435-t210	10	2	1016		
+p435-t210	10	3	38.6		
+p435-t210	10	4	25.5		
+p435-t210	10	5	21.3		
+p435-t210	12	1	1608		
+p435-t210	12	2	1130		
+p435-t210	12	3	38.9		
+p435-t210	12	4	28.4		
+p435-t210	12	5	15.8		
+p435-t210	13	1	1626		
+p435-t210	13	2	897		
+p435-t210	13	3	38.3		
+p435-t210	13	4	22.2		
+p435-t210	13	5	34.4		
+p435-t210	14	1	2378		
+p435-t210	14	2	1034		
+p435-t210	14	3	52.7		
+p435-t210	14	4	26.7		
+p435-t210	14	5	17.1		
+p435-t210	16	1	1489		
+p435-t210	16	2	1166		
+p435-t210	16	3	38		
+p435-t210	16	4	28.3		
+p435-t210	16	5	23.1		
+p435-t210	17	1	1641		
+p435-t210	17	2	1083		
+p435-t210	17	3	38.8		
+p435-t210	17	4	26.8		
+p435-t210	17	5	17.8		
+p435-t210	18	1	1596		
+p435-t210	18	2	1061		
+p435-t210	18	3	37.2		
+p435-t210	18	4	23.9		
+p435-t210	18	5	12.1		
+p435-t210	19	1	1496		
+p435-t210	19	2	973		
+p435-t210	19	3	37		
+p435-t210	19	4	24.8		
+p435-t210	19	5	27.2		
+p435-t210	20	1	1586		
+p435-t210	20	2	1330		
+p435-t210	20	3	36.5		
+p435-t210	20	4	25.8		
+p435-t210	20	5	7.2		
+p435-t210	21	1	1652		
+p435-t210	21	2	1256		
+p435-t210	21	3	38.8		
+p435-t210	21	4	31.3		
+p435-t210	21	5	14.6		
+p435-t210	22	1	1678		
+p435-t210	22	2	818		
+p435-t210	22	3	41.1		
+p435-t210	22	4	22.9		
+p435-t210	22	5	26.4		
+p435-t210	23	1	1990		
+p435-t210	23	2	658		
+p435-t210	23	3	47.6		
+p435-t210	23	4	26.6		
+p435-t210	23	5	11.9		
+p435-t210	24	1	1808		
+p435-t210	24	2	992		
+p435-t210	24	3	43.1		
+p435-t210	24	4	24.1		
+p435-t210	24	5	2.6		
+p435-t210	25	1	1825		
+p435-t210	25	2	1121		
+p435-t210	25	3	42.8		
+p435-t210	25	4	26.8		
+p435-t210	25	5	22.6		
+p435-t210	26	1	1615		
+p435-t210	26	2	1074		
+p435-t210	26	3	39		
+p435-t210	26	4	27.3		
+p435-t210	26	5	27		
+p435-t210	27	1	1492		
+p435-t210	27	2	867		
+p435-t210	27	3	36		
+p435-t210	27	4	20		
+p435-t210	27	5	40.8		
+p435-t210	28	1	1663		
+p435-t210	28	2	1117		
+p435-t210	28	3	38.7		
+p435-t210	28	4	26.9		
+p435-t210	28	5	9.6		
+p435-t210	29	1	1708		
+p435-t210	29	2	981		
+p435-t210	29	3	39.2		
+p435-t210	29	4	22.7		
+p435-t210	29	5	18.1		
+p435-t210	30	1	1690		
+p435-t210	30	2	998		
+p435-t210	30	3	38.3		
+p435-t210	30	4	22.4		
+p435-t210	30	5	22.9		
+p435-t210	31	1	1696		
+p435-t210	31	2	1035		
+p435-t210	31	3	38.9		
+p435-t210	31	4	24		
+p435-t210	31	5	16.5		
+p435-t210	32	1	1701		
+p435-t210	32	2	1066		
+p435-t210	32	3	39.3		
+p435-t210	32	4	25.3		
+p435-t210	32	5	12.9		
+p435-t210	33	1	1719		
+p435-t210	33	2	1171		
+p435-t210	33	3	40		
+p435-t210	33	4	28		
+p435-t210	33	5	9.1		

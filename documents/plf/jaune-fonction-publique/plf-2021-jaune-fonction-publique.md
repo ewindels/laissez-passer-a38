@@ -21581,15 +21581,42 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 <!-- tableau id=p461-t129 pages=461 -->
 Figure 8.1‑1 : Durées travaillées en 2019 (hors enseignants)
 
-|  | Durée annuelle effective (en heures) | Durée habituelle hebdomadaire (en heures) |
-| --- | --- | --- |
-|  | Temps plein Temps partiel | Temps plein Temps partiel |
-| › onction publique (hors enseignants (1)) FPE FPT FPH | 1 640 1 018 1 737 1 026 1 587 953 1 606 1 146 | 39,4 26,0 41,3 26,7 38,5 24,3 38,4 28,7 |
-| ›› Sexe Femmes Hommes | 1 594 1 023 1 701 981 | 38,9 26,3 40,1 23,6 |
-| ››› Catégorie socioprofessionnelle Cadres et professions intellectuelles supérieures Professions intermédiaires Employés et ouvriers | 1 829 1 088 1 577 1 031 1 611 994 | 43,8 26,9 38,0 26,6 38,6 25,3 |
-| ››› Statut Fonctionnaires Contractuels Autre catégorie et statut (2) | 1 607 1 105 1 598 883 2 434 1 405 | 39,0 28,9 37,8 21,9 55,1 31,4 |
-| ››› Famille de métiers (3) Action sociale Administration Bâtiment, travaux publics Entretien et maintenance Espaces verts, paysages Finances publiques Éducation, formation et recherche (hors enseignants) Justice Sécurité et défense Services à la personne Soins Sport et loisirs, animation, culture Technique, informatique, transports | 1 542 1 109 1 627 1 050 1 616 981 1 477 921 1 553 ns 1 677 1 291 1 749 877 2 006 ns 1 825 997 1 942 1 146 1 599 1 075 1 412 857 1 650 1 207 | 38,1 28,0 38,8 27,1 37,2 23,4 36,8 24,3 36,7 ns 39,3 31,6 41,8 23,4 49,0 ns 43,1 24,4 45,0 27,3 38,8 27,5 36,2 20,9 39,0 28,8 |
-| ›› ecteur privé (4) De 1 à 9 salariés De 10 à 49 salariés De 50 à 499 salariés 500 salariés ou plus | 1 711 984 1 698 1 004 1 709 1 067 1 703 1 051 1 716 1 117 | 39,2 22,8 38,3 22,5 39,0 24,5 39,3 25,1 40,0 27,5 |
+|  | Durée annuelle effective (en heures) › Temps plein | Durée annuelle effective (en heures) › Temps partiel | Durée habituelle hebdomadaire (en heures) › Temps plein | Durée habituelle hebdomadaire (en heures) › Temps partiel |
+| --- | --- | --- | --- | --- |
+| Fonction publique (hors enseignants (1)) | 1 640 | 1 018 | 39,4 | 26,0 |
+| › FPE | 1 737 | 1 026 | 41,3 | 26,7 |
+| › FPT | 1 587 | 953 | 38,5 | 24,3 |
+| › FPH | 1 606 | 1 146 | 38,4 | 28,7 |
+| Sexe |  |  |  |  |
+| › Femmes | 1 594 | 1 023 | 38,9 | 26,3 |
+| › Hommes | 1 701 | 981 | 40,1 | 23,6 |
+| Catégorie socioprofessionnelle |  |  |  |  |
+| › Cadres et professions intellectuelles supérieures | 1 829 | 1 088 | 43,8 | 26,9 |
+| › Professions intermédiaires | 1 577 | 1 031 | 38,0 | 26,6 |
+| › Employés et ouvriers | 1 611 | 994 | 38,6 | 25,3 |
+| Statut |  |  |  |  |
+| › Fonctionnaires | 1 607 | 1 105 | 39,0 | 28,9 |
+| › Contractuels | 1 598 | 883 | 37,8 | 21,9 |
+| › Autre catégorie et statut (2) | 2 434 | 1 405 | 55,1 | 31,4 |
+| Famille de métiers (3) |  |  |  |  |
+| › Action sociale | 1 542 | 1 109 | 38,1 | 28,0 |
+| › Administration | 1 627 | 1 050 | 38,8 | 27,1 |
+| › Bâtiment, travaux publics | 1 616 | 981 | 37,2 | 23,4 |
+| › Entretien et maintenance | 1 477 | 921 | 36,8 | 24,3 |
+| › Espaces verts, paysages | 1 553 | ns | 36,7 | ns |
+| › Finances publiques | 1 677 | 1 291 | 39,3 | 31,6 |
+| › Éducation, formation et recherche (hors enseignants) | 1 749 | 877 | 41,8 | 23,4 |
+| › Justice | 2 006 | ns | 49,0 | ns |
+| › Sécurité et défense | 1 825 | 997 | 43,1 | 24,4 |
+| › Services à la personne | 1 942 | 1 146 | 45,0 | 27,3 |
+| › Soins | 1 599 | 1 075 | 38,8 | 27,5 |
+| › Sport et loisirs, animation, culture | 1 412 | 857 | 36,2 | 20,9 |
+| › Technique, informatique, transports | 1 650 | 1 207 | 39,0 | 28,8 |
+| Secteur privé (4) | 1 711 | 984 | 39,2 | 22,8 |
+| › De 1 à 9 salariés | 1 698 | 1 004 | 38,3 | 22,5 |
+| › De 10 à 49 salariés | 1 709 | 1 067 | 39,0 | 24,5 |
+| › De 50 à 499 salariés | 1 703 | 1 051 | 39,3 | 25,1 |
+| › 500 salariés ou plus | 1 716 | 1 117 | 40,0 | 27,5 |
 <!-- /tableau -->
 
 Source : Enquête Emploi 2019, Insee. Traitement DGAFP – SDessi

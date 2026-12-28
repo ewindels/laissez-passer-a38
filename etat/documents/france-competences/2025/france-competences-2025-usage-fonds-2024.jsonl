@@ -3,6 +3,9 @@
 {"controle": "chevron-seul", "tableau": "p036-t480"}
 {"controle": "chevron-seul", "tableau": "p050-t376-x332"}
 {"controle": "chevron-seul", "tableau": "p054-t149"}
+{"controle": "contradiction", "tableaux": ["caisse-des-depots-2023-cpf#p011-t244", "france-competences-2025-usage-fonds-2024#p008-t105", "plf-2025-jaune-formation-professionnelle#p132-t293"]}
+{"controle": "contradiction", "tableaux": ["caisse-des-depots-2023-cpf#p011-t682", "caisse-des-depots-2024-cpf#p015-t699", "france-competences-2025-usage-fonds-2024#p008-t105", "senat-2026-r887-regulation-cpf#p061-t296"]}
+{"controle": "contradiction", "tableaux": ["france-competences-2025-usage-fonds-2024#p008-t105", "plf-2026-jaune-formation-professionnelle#p097-t511"]}
 {"controle": "en-tete-repete", "tableau": "p023-t387"}
 {"controle": "nombres-isoles", "page": 12}
 {"controle": "nombres-isoles", "page": 15}

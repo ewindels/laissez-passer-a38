@@ -154,8 +154,8 @@ p003-t074	18	*			population:niveaux-7-et-8
 p003-t074	20	*			population:residents-d-ile-de-france
 p003-t074	21	*			population:residents-des-autres-regions-metropolitaines
 p003-t074	22	*			population:residents-des-dom-tom
-p003-t074	24	*			population:inscrits-a-france-travail
-p003-t074	25	*			population:non-inscrits-a-france-travail
+p003-t074	24	*			situation:inscrits-a-france-travail
+p003-t074	25	*			situation:non-inscrits-a-france-travail
 p003-t074	1	1	49		
 p003-t074	1	2	46		
 p003-t074	1	3	49		

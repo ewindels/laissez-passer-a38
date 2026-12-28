@@ -62,10 +62,6 @@ valeurs:
     nom: Résidents des autres régions métropolitaines
   residents-des-dom-tom:
     nom: Résidents des DOM-TOM
-  inscrits-a-france-travail:
-    nom: Inscrits à France Travail
-  non-inscrits-a-france-travail:
-    nom: Non-inscrits à France Travail
   revenu-mensuel-par-uc-jusqu-a-870-euros:
     nom: Revenu mensuel par UC jusqu'à 870 euros
   revenu-mensuel-par-uc-de-870-a-1166-euros:
@@ -133,3 +129,85 @@ valeurs:
     nom: "Employés"
   ouvriers:
     nom: "Ouvriers"
+  moins-de-25-ans:
+    nom: "Moins de 25 ans"
+  17-29-ans:
+    nom: "17-29 ans"
+  25-39-ans:
+    nom: "25-39 ans"
+  30-49-ans:
+    nom: "30-49 ans"
+  50-ans-ou-plus:
+    nom: "50 ans ou plus"
+  80-ans-ou-plus:
+    nom: "80 ans ou plus"
+  sans-diplome-ou-bepc:
+    nom: "Sans diplôme ou BEPC"
+  prequalification:
+    nom: "Préqualification"
+  prequalification-bepc-ou-sans-diplome:
+    nom: "Préqualification, BEPC ou sans diplôme"
+  cap-ou-bep:
+    nom: "CAP ou BEP"
+  baccalaureat-ou-brevet-professionnel:
+    nom: "Baccalauréat ou brevet professionnel"
+  bac-2-ou-superieur:
+    nom: "Bac + 2 ou supérieur"
+  diplome-non-renseigne:
+    nom: "Diplôme non renseigné"
+  ingenieurs-et-cadres:
+    nom: "Ingénieurs et cadres"
+  non-cadres:
+    nom: "Non-cadres"
+  employes-et-ouvriers:
+    nom: "Employés et ouvriers"
+  fonctionnaires:
+    nom: "Fonctionnaires"
+  contractuels:
+    nom: "Contractuels"
+  autres-statuts:
+    nom: "Autres statuts"
+  metiers-de-l-action-sociale:
+    nom: "Métiers de l'action sociale"
+  metiers-de-l-administration:
+    nom: "Métiers de l'administration"
+  metiers-du-batiment-et-des-travaux-publics:
+    nom: "Métiers du bâtiment et des travaux publics"
+  metiers-de-l-entretien-et-de-la-maintenance:
+    nom: "Métiers de l'entretien et de la maintenance"
+  metiers-des-espaces-verts:
+    nom: "Métiers des espaces verts"
+  metiers-des-finances-publiques:
+    nom: "Métiers des finances publiques"
+  metiers-de-l-education-hors-enseignants:
+    nom: "Métiers de l'éducation, hors enseignants"
+  metiers-de-la-justice:
+    nom: "Métiers de la justice"
+  metiers-de-la-securite-et-de-la-defense:
+    nom: "Métiers de la sécurité et de la défense"
+  metiers-des-services-a-la-personne:
+    nom: "Métiers des services à la personne"
+  metiers-des-soins:
+    nom: "Métiers des soins"
+  metiers-du-sport-et-de-la-culture:
+    nom: "Métiers du sport et de la culture"
+  metiers-de-la-technique-et-des-transports:
+    nom: "Métiers de la technique et des transports"
+  cadres-administratifs-et-techniques:
+    nom: "Cadres administratifs et techniques"
+  professions-intermediaires-de-la-sante-et-du-travail-social:
+    nom: "Professions intermédiaires de la santé et du travail social"
+  professions-intermediaires-de-l-administration-et-de-la-securite:
+    nom: "Professions intermédiaires de l'administration et de la sécurité"
+  employes-administratifs:
+    nom: "Employés administratifs"
+  agents-de-service:
+    nom: "Agents de service"
+  aides-soignants-et-assimiles:
+    nom: "Aides-soignants et assimilés"
+  policiers-militaires-et-pompiers:
+    nom: "Policiers, militaires et pompiers"
+  patients-en-ald:
+    nom: "Patients en ALD"
+  patients-sans-ald:
+    nom: "Patients sans ALD"

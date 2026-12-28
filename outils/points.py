@@ -24,9 +24,10 @@ NUM_DOT = re.compile(r"^[−–\-+]? ?\d+\.\d+$")
 NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
 NUM_POINT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}$")
 NOTE_FIN = re.compile(r"(?:\s*\([^)]*\)|\s*\*+)+$")
-# « 6,4 Md€ », « 46 M € », « 461 euros », « 3 millions d'euros » : l'échelle est dans le facteur du point
-EUROS_FIN = re.compile(
-    r"(?<=\d)\s*(?:(?:Mds?|M|k)?\s?(?:€|[Ee]uros?)|(?:milliers?|millions?|milliards?)\s+d['’]\s?euros?)$"
+# « 6,4 Md€ », « 46 M € », « 461 euros », « 3 millions d'euros » : l'échelle est dans le facteur du point.
+# « 85 h », « 61 heures », « 4,2 mois » : une durée.
+UNITE_FIN = re.compile(
+    r"(?<=\d)\s*(?:(?:Mds?|M|k)?\s?(?:€|[Ee]uros?)|(?:milliers?|millions?|milliards?)\s+d['’]\s?euros?|h|heures?|mois)$"
 )
 COMPARATEURS = (
     (re.compile(r"^(?:>=|≥|⩾)\s*"), "superieur-ou-egal"),
@@ -83,7 +84,7 @@ def extraire_valeur(cellule, points=False):
             comp = nom
             c = c[m.end():].strip()
             break
-    c = EUROS_FIN.sub("", NOTE_FIN.sub("", c).strip())
+    c = UNITE_FIN.sub("", NOTE_FIN.sub("", c).strip())
     if c.endswith("%"):
         c = c[:-1].strip()
     if c.startswith((r"\+", r"\-")):
@@ -464,7 +465,7 @@ def _rattachement(tags, voc):
 
 def tolerance(brut, k):
     """La moitié du dernier chiffre imprimé, dans l'unité canonique."""
-    c = EUROS_FIN.sub("", NOTE_FIN.sub("", (brut or "").strip()).strip())
+    c = UNITE_FIN.sub("", NOTE_FIN.sub("", (brut or "").strip()).strip())
     m = re.search(r"[.,](\d+)\s*%?\s*$", c)
     return 0.5 * 10 ** -(len(m.group(1)) if m else 0) * k
 

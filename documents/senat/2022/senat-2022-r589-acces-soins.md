@@ -354,6 +354,23 @@ Un double phénomène accentue la gravité de la situation : l’augmentation et
 
 Par ailleurs, le nombre de Français sans médecin traitant au 30 juin 2021 représente 11 % de la population des patients consommant de 17 ans et plus, ainsi que l’illustre le tableau ci-après. Ce taux progresse d’ailleurs de 1,2 point depuis 2017.
 
+<!-- tableau id=p022-t168 pages=22 -->
+|  | Effectif de patients sans MT | Taux de patients sans MT |
+| --- | --- | --- |
+| PATIENTS TOUS REGIMES | 5 959 000 | 11,0 % |
+| Hommes | 3 409 000 | 13,3 % |
+| Femmes | 2 551 000 | 9,0 % |
+| Sans ALD | 5 339 000 | 12,9 % |
+| En ALD | 620 000 | 4,9 % |
+| 17-29 ans | 2 136 000 | 20,8 % |
+| 30-39 ans | 1 055 000 | 12,5 % |
+| 40-49 ans | 904 000 | 10,6 % |
+| 50-59 ans | 754 000 | 8,5 % |
+| 60-69 ans | 546 000 | 6,9 % |
+| 70-79 ans | 335 000 | 5,6 % |
+| 80 ans et plus | 228 000 | 5,7 % |
+<!-- /tableau -->
+
 Source : données fournies par la CNAM
 
 au questionnaire du rapporteur.

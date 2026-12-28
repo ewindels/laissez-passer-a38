@@ -192,3 +192,51 @@ valeurs:
   # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
   # solde, emplois (ETPT), schema-d-emplois,
   # entrees, sorties, plafond, valeur-d-indicateur.
+  entrees-en-formation:
+    nom: "Entrées en formation"
+    # les dossiers validés, annulations déduites ; `dossiers` compte les dossiers acceptés
+  duree-moyenne-de-formation:
+    nom: "Durée moyenne d'une formation"
+  organismes-de-formation:
+    nom: "Organismes de formation"
+  formations-proposees:
+    nom: "Formations proposées"
+  certifications-proposees:
+    nom: "Certifications proposées"
+  duree-hebdomadaire-habituelle-du-travail:
+    nom: "Durée hebdomadaire habituelle du travail"
+  evolution-de-la-duree-annuelle-du-travail:
+    nom: "Évolution de la durée annuelle du travail"
+  evolution-de-la-duree-hebdomadaire-habituelle-du-travail:
+    nom: "Évolution de la durée hebdomadaire habituelle du travail"
+  nombre-moyen-d-heures-supplementaires:
+    nom: "Nombre moyen d'heures supplémentaires"
+    # par agent ou salarié, sur l'année, rémunérées ou non
+  jours-de-conges:
+    nom: "Jours de congés"
+    # congés payés, RTT ou compte épargne-temps, par agent ou salarié et par an
+  part-a-temps-partiel:
+    nom: "Part à temps partiel"
+  part-des-effectifs:
+    nom: "Part des effectifs"
+  montant-du:
+    nom: "Montant dû"
+    # ce que les assurés doivent au titre des franchises et participations de l'année
+  montant-constate:
+    nom: "Montant constaté"
+    # les créances que l'assurance maladie constate, à récupérer
+  montant-recouvre:
+    nom: "Montant recouvré"
+  taux-de-recouvrement:
+    nom: "Taux de recouvrement"
+  part-de-l-ondam:
+    nom: "Part de l'Ondam"
+  part-de-la-population:
+    nom: "Part de la population"
+  accessibilite-potentielle-localisee:
+    nom: "Accessibilité potentielle localisée (APL)"
+    # aux médecins généralistes de moins de 65 ans
+  patients-sans-medecin-traitant:
+    nom: "Patients sans médecin traitant"
+  taux-de-patients-sans-medecin-traitant:
+    nom: "Taux de patients sans médecin traitant"

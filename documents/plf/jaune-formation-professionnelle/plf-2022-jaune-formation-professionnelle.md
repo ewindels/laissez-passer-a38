@@ -2954,6 +2954,32 @@ La loi n° 2018-771 du 5 septembre 2018 « pour la liberté de choisir son aveni
 <!-- p. 120 -->
 <!-- entete-page: 120 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
+<!-- tableau id=p120-t113 pages=120 -->
+| 2019-2020 | Dossiers « première version du CPF » | Dossiers MCF | Dossiers salariés « première version du CPF » | Dossiers salariés MCF | Dossiers DE « première version du CPF » | Dossiers DE MCF |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’entrées en formation | 539 382 | 1 059 249 | 346 828 | 681 171 | 192 554 | 378 078 |
+| Sexe |  |  |  |  |  |  |
+| › Femme | 45,3 % | 49,4 % | 47,3 % | 51,1 % | 41,7 % | 46,2 % |
+| › Homme | 54,7 % | 50,6 % | 52,7 % | 48,9 % | 58,3 % | 53,8 % |
+| Tranche d’âge |  |  |  |  |  |  |
+| › Moins de 25 ans | 5,6 % | 6,3 % | 3,5 % | 5,0 % | 9,2 % | 8,7 % |
+| › 25 à 39 ans | 45,6 % | 47,2 % | 44,2 % | 44,7 % | 48,2 % | 51,8 % |
+| › 40 à 49 ans | 29,2 % | 26,5 % | 31,4 % | 28,1 % | 25,2 % | 23,5 % |
+| › 50 ans et plus | 19,6 % | 20,0 % | 20,9 % | 22,2 % | 17,4 % | 16,1 % |
+| Diplôme |  |  |  |  |  |  |
+| › BEPC / sans diplôme | 0,3 % | 0,4 % | 0,4 % | 0,4 % | 0,0 % | 0,4 % |
+| › Préqualification | 7,4 % | 18,0 % | 7,6 % | 17,3 % | 7,0 % | 19,2 % |
+| › CAP, BEP | 20,7 % | 20,9 % | 17,7 % | 18,8 % | 26,0 % | 24,8 % |
+| › Bac ou brevet pro. | 18,4 % | 21,4 % | 17,4 % | 20,6 % | 20,2 % | 22,8 % |
+| › Bac + 2 ou supérieur | 36,9 % | 39,3 % | 42,3 % | 43,0 % | 27,2 % | 32,8 % |
+| › Non renseigné | 16,4 % | 0,0 % | 14,6 % |  | 19,5 % |  |
+| CSP |  |  |  |  |  |  |
+| › Employés | 40,6 % | 63,1 % | 40,6 % | 64,2 % |  |  |
+| › Ingénieurs / Cadres | 24,9 % | 19,9 % | 25,0 % | 21,0 % |  |  |
+| › Ouvriers | 18,6 % | 10,3 % | 18,6 % | 8,7 % |  |  |
+| › Professions intermédiaires | 15,9 % | 6,7 % | 15,8 % | 6,1 % |  |  |
+<!-- /tableau -->
+
 Sources :  Caisse des dépôts et consignations Globalement, les employés sont nettement plus représentés parmi l’ensemble des bénéficiaires, à l’inverse des professions intermédiaires. Cette observation est encore plus marquée pour les utilisateurs de l’application MCF. En effet, dans les dossiers MCF, 64 % des bénéficiaires sont des employés, contre 41 % pour les bénéficiaires « 1ère version du CPF ». Seulement 21 % des bénéficiaires MCF sont des cadres contre 25 % des bénéficiaires « 1ère version du CPF ». Quant au niveau de diplôme, il n’était connu que pour environ 84 % des bénéficiaires avant démarrage de Mon Compte Formation. Ainsi, 40 % des bénéficiaires MCF sont d’un niveau inférieur au BAC, là où ils étaient environ 33 % dans la première version du CPF, les 7 points d’écart se répartissant pour les deux tiers sur le niveau Bac + 2 ou supérieur. Cette observation est cohérente avec l’évolution observée sur la CSP. Les demandeurs d’emploi sont globalement moins diplômés que les salariés, alors que 43 % des bénéficiaires MCF salariés sont de niveau bac+2, 33 % des demandeurs d’emplois sont de niveau équivalent. Quelle que soit la population concernée (salariés ou demandeurs d’emploi), les coûts moyens sont nettement inférieurs pour les dossiers MCF : en moyenne, 1 290 euros pour les salariés et 1 100 euros pour les demandeurs d’emploi (respectivement 2 165 euros et 1 540 euros pour la 1ère version du CPF). Ceci est à mettre en parallèle avec les modifications du comportement de consommation de formation à la mise en place du parcours autonome. Le choix se porte en effet davantage sur des formations courtes et à distance (effets du confinement), accessibles financièrement (la possibilité d’abonder les formations pour Pôle Emploi, les régions et les OPCA disparait au démarrage de Mon Compte Formation et pour ne réapparaitre que très progressivement en juillet 2020 pour Pôle Emploi et fin 2020 pour les Régions).
 
 <!-- p. 121 -->

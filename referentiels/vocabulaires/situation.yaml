@@ -1,5 +1,5 @@
 cle: situation
-sens: la situation des bénéficiaires que compte la valeur (type de droit, famille, carrière, accompagnement)
+sens: la situation des bénéficiaires que compte la valeur (type de droit, famille, carrière, accompagnement, emploi)
 absent: tous les bénéficiaires
 valeurs:
   majore:
@@ -54,3 +54,9 @@ valeurs:
     nom: "Accompagnement « renforcé » de Pôle emploi"
   accompagnement-global:
     nom: "Accompagnement « global » de Pôle emploi"
+  inscrits-a-france-travail:
+    nom: Inscrits à France Travail
+    # « demandeurs d'emploi » dans les bilans de Mon compte formation
+  non-inscrits-a-france-travail:
+    nom: Non-inscrits à France Travail
+    # « salariés et autres » ou « actifs occupés » dans les bilans de Mon compte formation : tous les autres titulaires

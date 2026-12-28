@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 80
+    tableau: p080-t367
+    cellule: ["APL moyen des territoires de vie-santé dont l’APL est inférieur à 2,5 consultations par an et par habitant", "2017*"]
+    imprime: "0,1"
+    correct: "2,2"
+    motif: "colonne 2017 décalée d'une rangée ; le texte dit cet APL stable et les éditions suivantes impriment 2,2"
+  - page: 80
+    tableau: p080-t367
+    cellule: ["APL moyen", "2017*"]
+    imprime: "2,2"
+    correct: "3,6"
+    motif: "colonne 2017 décalée d'une rangée ; les éditions suivantes impriment 3,6"
 ---
 
 <!-- p. 1 -->
