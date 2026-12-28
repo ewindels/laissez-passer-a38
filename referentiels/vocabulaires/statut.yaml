@@ -1,8 +1,7 @@
 cle: statut
 sens: si la valeur est prévue ou constatée
 absent: statut non précisé par la source (ou déduit de `etape`)
-# Déduite de l'étape quand il y en a une ; écrite sur une estimation (edition). Ancienne clé nature, renommée : « nature » désigne déjà
-# la nature d'une dépense ou d'une recette (titre, comptes M57).
+# Déduite de l'étape quand il y en a une ; écrite sur une estimation (edition).
 valeurs:
   prevision:
     nom: Prévision

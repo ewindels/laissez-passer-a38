@@ -39,5 +39,5 @@ python3 -m outils.etat --depuis origin/main
 python3 -m outils.verifier_arithmetique --depuis origin/main
 
 # 5. Si `referentiels/vocabulaires/` a été modifié : vérifier l'absence de collisions et quasi-doublons
-python3 -m outils.audit_vocabulaire --sans-git
+python3 -m outils.audit_vocabulaire
 ```

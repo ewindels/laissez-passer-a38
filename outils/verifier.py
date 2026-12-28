@@ -131,7 +131,7 @@ def a_verifier(depuis):
     return docs, sorted(pts)
 
 
-def verifier(fichiers=None, strict=False):
+def verifier(fichiers=None):
     """{chemin relatif à documents/: [erreurs]} pour `fichiers` (tous si None) et pour le corpus entier."""
     documents = DOCUMENTS.resolve()
     erreurs = collections.defaultdict(list)
@@ -164,7 +164,7 @@ def verifier(fichiers=None, strict=False):
             continue
         if rel in metas:
             try:
-                fmt.lire(open(chemin, encoding="utf-8", newline="").read(), strict=strict)
+                fmt.lire(open(chemin, encoding="utf-8", newline="").read())
             except fmt.ErreurFormat as e:
                 erreurs[rel].append(str(e))
     return {rel: e for rel, e in erreurs.items() if e}, len(metas)
@@ -172,15 +172,17 @@ def verifier(fichiers=None, strict=False):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    p.add_argument("fichiers", nargs="*")
-    p.add_argument("--tout", action="store_true", help="lire tout le corpus en entier")
-    p.add_argument(
+    p.add_argument("fichiers", nargs="*", help="fichiers .md ou .tsv à vérifier")
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--tout", action="store_true", help="lire tout le corpus en entier")
+    mode.add_argument(
         "--depuis", help="lire en entier les documents changés depuis ce commit"
     )
-    p.add_argument(
-        "--strict", action="store_true", help="imposer toutes les règles v2 (format.lire(strict=True))"
-    )
     args = p.parse_args(argv)
+    if (args.tout or args.depuis) and args.fichiers:
+        p.error("ne pas combiner des fichiers avec --tout ou --depuis")
+    if not (args.tout or args.depuis or args.fichiers):
+        p.error("indiquer des fichiers, --depuis <ref> ou --tout")
     if args.tout:
         fichiers, fichiers_points = None, None
     elif args.depuis:
@@ -188,7 +190,7 @@ def main(argv=None):
     else:
         fichiers = [f for f in args.fichiers if not str(f).endswith(".tsv")]
         fichiers_points = [f for f in args.fichiers if str(f).endswith(".tsv")]
-    erreurs, n = verifier(fichiers, strict=args.strict)
+    erreurs, n = verifier(fichiers)
     for rel, es in sorted(erreurs.items()):
         for e in es:
             print(f"documents/{rel}: {e}")

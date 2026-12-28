@@ -1,6 +1,5 @@
 cle: etape
 sens: l'acte du cycle budgétaire qui arrête la valeur (le projet, la loi votée, l'exécution)
-# « etape » plutôt que « phase », que referentiels/composants.json de l'atelier emploie déjà pour propose, vote, execute.
 absent: "valeur qu'aucun acte n'arrête : une estimation (elle a alors une edition), une statistique"
 # Un acte arrête une valeur une fois pour toutes : il n'y a qu'un PLF 2026, qu'une LFI 2026. Une estimation
 # (prévision révisée, chiffrage d'une dépense fiscale, cible d'indicateur) n'a pas d'étape, même imprimée dans
@@ -33,4 +32,3 @@ valeurs:
     nom: Exécution
     implique:
       statut: realisation
-  # Pour ne pas bloquer les autres familles : plfr, lfss.

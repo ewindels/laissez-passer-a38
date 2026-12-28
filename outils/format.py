@@ -93,13 +93,10 @@ def _pages(pages):
     return str(pages[0]) if len(pages) == 1 else f"{pages[0]}-{pages[-1]}"
 
 
-def _ecrire_champs_avant(out, t, legende=None):
-    titre = t.get("titre")
-    if not titre and legende:
-        titre = legende if isinstance(legende, str) else " ".join(legende)
+def _ecrire_champs_avant(out, t):
     avant = []
-    if titre:
-        avant.append(f"- **Titre** : {' '.join(_propre(titre).split())}")
+    if t.get("titre"):
+        avant.append(f"- **Titre** : {' '.join(_propre(t['titre']).split())}")
     if t.get("unite"):
         avant.append(f"- **Unité** : {' '.join(_propre(t['unite']).split())}")
     if avant:
@@ -140,15 +137,15 @@ def _ecrire_grille(out, t, niveaux=None):
         out.append("| " + " | ".join(cells) + " |")
 
 
-def ecrire_tableau(t, legende=None, niveaux=None):
-    """La région Markdown d'un tableau (format v2). `t` : `id`, `pages`, `titre`, `unite`, `chemins`,
+def ecrire_tableau(t, niveaux=None):
+    """La région Markdown d'un tableau. `t` : `id`, `pages`, `titre`, `unite`, `chemins`,
     `suites` (les colonnes qui continuent la première, section 5.4), `lignes`, `champ`, `lecture`, `notes`,
-    `source`, `termes` (la légende des lignes d'une rangée, section 5.5) ; `legende` : alias de `titre` ;
+    `source`, `termes` (la légende des lignes d'une rangée, section 5.5) ;
     `niveaux` : pour chaque rangée, (niveau, suite)."""
     out = [
         f"<!-- tableau{_attrs({'id': t['id'], 'pages': None if t.get('feuille') else _pages(t.get('pages')), 'feuille': t.get('feuille'), 'plage': t.get('plage'), 'lignes': '|'.join(t.get('termes') or [])})} -->"
     ]
-    _ecrire_champs_avant(out, t, legende=legende)
+    _ecrire_champs_avant(out, t)
     _ecrire_grille(out, t, niveaux=niveaux)
     _ecrire_champs_apres(out, t)
     out.append("<!-- /tableau -->")
@@ -156,7 +153,7 @@ def ecrire_tableau(t, legende=None, niveaux=None):
 
 
 def ecrire_figure(f, niveaux=None):
-    """La région Markdown d'une figure / graphique (format v2, section 5.7)."""
+    """La région Markdown d'une figure / graphique (section 5.7)."""
     out = [
         f"<!-- figure{_attrs({'id': f['id'], 'pages': None if f.get('feuille') else _pages(f.get('pages')), 'feuille': f.get('feuille'), 'plage': f.get('plage'), 'lignes': '|'.join(f.get('termes') or [])})} -->"
     ]
@@ -358,7 +355,7 @@ def _lire_pages(attrs, n):
     return list(range(int(a), int(b or a) + 1))
 
 
-def _lire_grille(attrs, grille, n0, suite_avec_texte=False):
+def _lire_grille(attrs, grille, n0):
     if len(grille) < 2:
         raise ErreurFormat(
             n0,
@@ -395,7 +392,7 @@ def _lire_grille(attrs, grille, n0, suite_avec_texte=False):
                 raise ErreurFormat(
                     n, "« + » continue la rangée du dessus : il n'y en a pas"
                 )
-            if c0 and not suite_avec_texte:
+            if c0:
                 raise ErreurFormat(
                     n, "« + » est seul : le libellé s'écrit entier sur la première ligne de la rangée"
                 )
@@ -434,10 +431,11 @@ def _lire_grille(attrs, grille, n0, suite_avec_texte=False):
     return chemins, suites, lignes, termes, colonne, rangees
 
 
-def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, strict=False):
+def _lire_region_tabulaire(sorte, attrs, contenu, n0):
     """Lit une région `tableau` (grille obligatoire) ou `figure` (grille facultative).
     Tout le texte hors grille s'écrit en champs fermés (`Titre`, `Unité` avant ; `Champ`, `Lecture`,
-    `Note`, `Source` après). Les paragraphes libres restants sur `tableau` ne sont tolérés que si `strict=False`."""
+    `Note`, `Source` après). Dans `tableau`, les paragraphes libres restent tolérés à la lecture
+    et signalés dans `etat/`."""
     avant, grille, apres_libres, etat, para = [], [], [], 0, []
     champs = {
         "titre": None,
@@ -495,7 +493,7 @@ def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, st
                 champs[cible] = val
                 vus_champs.add(cle)
             continue
-        if sorte == "figure" or strict:
+        if sorte == "figure":
             raise ErreurFormat(
                 n,
                 f"texte libre dans {sorte} : utiliser un champ (- **Titre** : …, - **Unité** : …, - **Champ** : …, - **Lecture** : …, - **Note** : …, - **Source** : …)",
@@ -506,7 +504,7 @@ def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, st
     pages = _lire_pages(attrs, n0 - 1)
     if grille:
         chemins, suites, lignes, termes, colonne, rangees = _lire_grille(
-            attrs, grille, n0, suite_avec_texte=suite_avec_texte
+            attrs, grille, n0
         )
     elif sorte == "tableau":
         raise ErreurFormat(
@@ -542,12 +540,6 @@ def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, st
     return res
 
 
-def _lire_tableau(attrs, contenu, n0, suite_avec_texte=False, strict=False):
-    return _lire_region_tabulaire(
-        "tableau", attrs, contenu, n0, suite_avec_texte=suite_avec_texte, strict=strict
-    )
-
-
 CLES = {"id", "titre", "sous_titre", "emetteur", "millesime", "serie", "type", "date_publication", "langue",
         "identifiants", "relations", "source", "reutilisation", "errata"}
 OBLIGATOIRES = ("id", "titre", "millesime", "source")
@@ -558,7 +550,7 @@ CLES_ERRATUM = {"page", "feuille", "tableau", "cellule", "imprime", "correct", "
 
 
 def _entete(lignes):
-    """L'en-tête YAML entre deux « --- » (format v2, section 3) : (meta, rang de la ligne qui le suit)."""
+    """L'en-tête YAML entre deux « --- » (section 3) : (meta, rang de la ligne qui le suit)."""
     if not lignes or lignes[0] != "---":
         raise ErreurFormat(1, "le fichier commence par un en-tête YAML entre deux lignes « --- »")
     fin = next((k for k in range(1, len(lignes)) if lignes[k] == "---"), None)
@@ -626,10 +618,8 @@ def iterer_blocs(blocs):
             yield from iterer_blocs(b["blocs"])
 
 
-def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadre=False):
+def _lire_blocs(lignes, debut, offset, ids, page=None, dans_encadre=False):
     blocs, para = [], []
-    notes_page = set()
-    niveau_titre = 0
     i = debut
 
     def fin_para():
@@ -649,7 +639,6 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
             fin_para()
             if m := _PAGE.match(l):
                 page = int(m.group(1))
-                notes_page = set()
                 i += 1
                 continue
             if m := _HORS_FLUX.match(l):
@@ -691,7 +680,7 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                 if attrs["id"] in ids:
                     raise ErreurFormat(n, f"id déjà employé : {attrs['id']}")
                 ids.add(attrs["id"])
-                t = _lire_tableau(attrs, contenu, n + 1, strict=strict)
+                t = _lire_region_tabulaire("tableau", attrs, contenu, n + 1)
                 for lg in t.pop("legende"):
                     blocs.append(
                         {
@@ -715,8 +704,6 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                         }
                     )
                 if t["pages"]:
-                    if t["pages"][-1] != page:
-                        notes_page = set()
                     page = t["pages"][-1]
             elif sorte == "figure":
                 if "id" not in attrs:
@@ -724,13 +711,11 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                 if attrs["id"] in ids:
                     raise ErreurFormat(n, f"id déjà employé : {attrs['id']}")
                 ids.add(attrs["id"])
-                f = _lire_region_tabulaire("figure", attrs, contenu, n + 1, strict=True)
+                f = _lire_region_tabulaire("figure", attrs, contenu, n + 1)
                 blocs.append(
                     {"type": "figure", "page": (f["pages"] or [page])[0], "figure": f}
                 )
                 if f["pages"]:
-                    if f["pages"][-1] != page:
-                        notes_page = set()
                     page = f["pages"][-1]
             elif sorte == "encadre":
                 if "id" not in attrs:
@@ -759,7 +744,6 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                     n,
                     ids,
                     page=(pages_enc[0] if pages_enc else page),
-                    strict=strict,
                     dans_encadre=True,
                 )
                 blocs.append(
@@ -772,10 +756,7 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                         "blocs": blocs_enc,
                     }
                 )
-                page_apres = pages_enc[-1] if pages_enc else page_fin
-                if page_apres != page:
-                    notes_page = set()
-                page = page_apres
+                page = pages_enc[-1] if pages_enc else page_fin
             elif sorte == "champs":
                 if "id" not in attrs:
                     raise ErreurFormat(n, "une région champs a un id")
@@ -801,8 +782,6 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                     }
                 )
                 if pages_ch:
-                    if pages_ch[-1] != page:
-                        notes_page = set()
                     page = pages_ch[-1]
             else:
                 entrees = []
@@ -832,32 +811,20 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                 n, "une grille de tableau vit dans une région <!-- tableau … -->"
             )
         if m := _TITRE.match(l):
-            lvl = len(m.group(1))
-            if strict and niveau_titre and lvl > niveau_titre + 1:
-                raise ErreurFormat(
-                    n, f"saut de niveau de titre : niveau {lvl} après niveau {niveau_titre}"
-                )
-            niveau_titre = lvl
             blocs.append(
                 {
                     "type": "titre",
                     "page": page,
-                    "niveau": lvl,
+                    "niveau": len(m.group(1)),
                     "texte": m.group(2),
                 }
             )
         elif m := _NOTE.match(l):
-            num = m.group(1)
-            if strict and num in notes_page:
-                raise ErreurFormat(
-                    n, f"note [^{num}]: déjà définie sur la page {page}"
-                )
-            notes_page.add(num)
             blocs.append(
                 {
                     "type": "note",
                     "page": page,
-                    "numero": num,
+                    "numero": m.group(1),
                     "texte": m.group(2),
                 }
             )
@@ -870,14 +837,14 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
     return blocs, page
 
 
-def lire(texte, strict=False):
+def lire(texte):
     """Lit un document : (meta, blocs). Chaque bloc a `type`, `page` et, selon son type, `texte`, `niveau`,
     `numero`, `champs`, `entrees`, `tableau`, `figure` ou `blocs` (encadre). Lève `ErreurFormat` à la première
-    ligne qui n'est pas au format, avec son numéro. Avec `strict=True`, impose les règles v2 complètes."""
+    ligne qui n'est pas au format, avec son numéro."""
     if m := _CONTROLE.search(texte):
         ligne = texte.count("\n", 0, m.start()) + 1
         raise ErreurFormat(ligne, f"caractère de contrôle {m.group()!r} : du bruit d'extraction, à retirer")
     lignes = texte.split("\n")
     meta, i = _entete(lignes)
-    blocs, _ = _lire_blocs(lignes, i, 0, set(), page=None, strict=strict, dans_encadre=False)
+    blocs, _ = _lire_blocs(lignes, i, 0, set(), page=None, dans_encadre=False)
     return meta, blocs

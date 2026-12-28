@@ -18,7 +18,7 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 ENTETE = "tableau\trangee\tcolonne\tvaleur\tfacteur\ttags"
 CLES_ENTIERES = {"exercice", "edition", "maquette"}
 CLE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
-# Le signe peut être suivi d'une espace (« - 0,1 ») : l'imprimé l'espace souvent, l'atelier le lit déjà ainsi.
+# Le signe peut être suivi d'une espace (« - 0,1 »), fréquent dans l'imprimé.
 NUM_FR = re.compile(r"^[−–\-+]? ?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]? ?\d+(?:,\d+)?$")
 NUM_DOT = re.compile(r"^[−–\-+]? ?\d+\.\d+$")
 NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
@@ -45,9 +45,11 @@ NUM_FR_DEBUT = re.compile(
 NUM_DOT_DEBUT = re.compile(r"^[−–\-+]? ?\d+\.\d+(?=\s|$)")
 
 
-def extraire_valeur_debut(texte, points=False):
+def extraire_valeur_debut(texte, point_milliers=False):
     """`(nombre, comparateur, morceau_nombre)` lus en tête d'un champ texte (« 17 079 Entreprises »,
-    « 1,27 Millions », « 6.500 »), ou `(None, None, None)`."""
+    « 1,27 Millions », « 6.500 »), ou `(None, None, None)`.
+    Avec `point_milliers=True`, un point unique suivi de trois chiffres (« 6.500 ») est lu comme
+    séparateur de milliers plutôt que décimal (fallback utilisé par `compiler`)."""
     c = (texte or "").strip()
     comp = None
     for motif, nom in COMPARATEURS:
@@ -61,7 +63,7 @@ def extraire_valeur_debut(texte, points=False):
     if m := NUM_POINTS_DEBUT.match(c):
         raw = m.group(0)
         s = raw.replace(".", "")
-    elif points and (m := NUM_POINT_DEBUT.match(c)):
+    elif point_milliers and (m := NUM_POINT_DEBUT.match(c)):
         raw = m.group(0)
         s = raw.replace(".", "")
     elif m := NUM_DOT_DEBUT.match(c):
@@ -74,8 +76,10 @@ def extraire_valeur_debut(texte, points=False):
     return float(re.sub(r"[\s\u00a0\u202f]", "", s).replace(",", ".")), comp, raw
 
 
-def extraire_valeur(cellule, points=False):
-    """`(nombre, comparateur)` lus dans une cellule (« >1 », « 19.7 », « \\+4% », « 1 (provisoire) », « 6,4 Md€ »), ou `(None, None)`."""
+def extraire_valeur(cellule, point_milliers=False):
+    """`(nombre, comparateur)` lus dans une cellule (« >1 », « 19.7 », « \\+4% », « 1 (provisoire) »,
+    « 6,4 Md€ »), ou `(None, None)`. Avec `point_milliers=True`, un point unique suivi de trois chiffres
+    est lu comme séparateur de milliers (fallback utilisé par `compiler`)."""
     c = (cellule or "").strip()
     comp = None
     for motif, nom in COMPARATEURS:
@@ -89,7 +93,7 @@ def extraire_valeur(cellule, points=False):
         c = c[:-1].strip()
     if c.startswith((r"\+", r"\-")):
         c = c[1:]
-    if NUM_POINTS.match(c) or (points and NUM_POINT.match(c)):
+    if NUM_POINTS.match(c) or (point_milliers and NUM_POINT.match(c)):
         c = c.replace(".", "")
     elif NUM_DOT.match(c):
         pass
@@ -99,12 +103,13 @@ def extraire_valeur(cellule, points=False):
     return float(re.sub(r"[\s\u00a0\u202f]", "", c).replace(",", ".")), comp
 
 
-def nombre(cellule, points=False):
-    """Nombre français lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 »), ou None."""
+def nombre(cellule, point_milliers=False):
+    """Nombre français lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 »), ou None.
+    Avec `point_milliers=True`, un point unique suivi de trois chiffres est lu comme séparateur de milliers."""
     c = (cellule or "").strip()
     if c.endswith("%"):
         c = c[:-1].strip()
-    if NUM_POINTS.match(c) or (points and NUM_POINT.match(c)):
+    if NUM_POINTS.match(c) or (point_milliers and NUM_POINT.match(c)):
         c = c.replace(".", "")
     elif not NUM_FR.match(c):
         return None
@@ -524,7 +529,7 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             brut_tol = brut
             val_md, comp_md = extraire_valeur(brut)
             if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
-                alt, alt_comp = extraire_valeur(brut, points=True)
+                alt, alt_comp = extraire_valeur(brut, point_milliers=True)
                 if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
                     val_md, comp_md = alt, alt_comp
                 else:
@@ -540,7 +545,7 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             brut = ch[r]["valeur"]
             val_md, comp_md, brut_tol = extraire_valeur_debut(brut)
             if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
-                alt, alt_comp, alt_raw = extraire_valeur_debut(brut, points=True)
+                alt, alt_comp, alt_raw = extraire_valeur_debut(brut, point_milliers=True)
                 if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
                     val_md, comp_md, brut_tol = alt, alt_comp, alt_raw
                 else:

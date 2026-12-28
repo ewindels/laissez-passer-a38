@@ -2,7 +2,7 @@
 
     python3 -m outils.etat --depuis origin/main     # incrémental (~5 s) : texte modifié + tous les .tsv + effet
     python3 -m outils.etat                          # recalcul complet (tous les Markdown + tous les .tsv)
-    python3 -m outils.etat <doc-id>… --sans-ecrire  # itérer sur quelques documents sans écrire etat/
+    python3 -m outils.etat <doc-id>…                # inspecter quelques documents sans écrire etat/
 
 L'état suit les problèmes que les détecteurs trouvent, document par document :
 `etat/documents/<chemin du document>.jsonl` tient les anomalies d'un document, `etat/resume.md` la vue d'ensemble.
@@ -813,13 +813,11 @@ def tous_documents(racine=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("ids", nargs="*", help="seulement ces documents (avec --sans-ecrire)")
+    ap.add_argument("ids", nargs="*", help="inspecter seulement ces documents (sans écrire etat/)")
     ap.add_argument("--depuis", help="mode incrémental : recalcule le texte des documents modifiés depuis ce commit + tous les .tsv, et affiche l'effet")
-    ap.add_argument("--tout", action="store_true", help="forcer le recalcul complet de tous les documents Markdown (même avec --depuis)")
-    ap.add_argument("--sans-ecrire", action="store_true", help="ne pas écrire etat/")
     a = ap.parse_args(argv)
-    if a.ids and not a.sans_ecrire:
-        raise SystemExit("un état partiel ne s'écrit pas : ajoute --sans-ecrire")
+    if a.ids and a.depuis:
+        ap.error("ne pas combiner des ids avec --depuis")
 
     tous = tous_documents(RACINE)
     vocs = op.charger_vocabulaires(RACINE)
@@ -828,7 +826,7 @@ def main(argv=None):
         cibles = {i: tous[i] for i in a.ids if i in tous}
         du_texte = detecteurs_texte(cibles)
         par_doc, erreurs = lire_points_corpus(RACINE, vocs, docs_filtre=set(cibles))
-    elif a.depuis and not a.tout and (RACINE / "etat" / "documents").exists():
+    elif a.depuis and (RACINE / "etat" / "documents").exists():
         # Incrémental : relire seulement les `.md` modifiés depuis `--depuis`, sauf si `outils/etat.py` a changé.
         mod_outils = (_git("diff", "--name-only", a.depuis, "--", "outils/etat.py") or "").strip()
         if mod_outils:
@@ -854,7 +852,7 @@ def main(argv=None):
 
     anomalies = controler([p for ps in par_doc.values() for p in ps], vocs) + du_texte
     texte = resume(par_doc, anomalies, erreurs)
-    if not a.sans_ecrire:
+    if not a.ids:
         ecrire(tous, anomalies, RACINE)
         (RACINE / "etat" / "resume.md").write_text(texte, encoding="utf-8")
     print(texte)

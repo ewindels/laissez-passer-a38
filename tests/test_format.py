@@ -12,6 +12,7 @@ ENTETE = "---\nid: x-2025\ntitre: T\nmillesime: 2025\nsource:\n  sha256: ab\n"
 TABLEAU = {
     "id": "p012-t243",
     "pages": [12, 13],
+    "titre": "Récapitulation",
     "unite": "(en euros)",
     "chemins": [["Action"], ["AE", "2017"], ["AE", "2018 | révisé"]],
     "lignes": [
@@ -46,14 +47,13 @@ class TestFormatMarkdown(unittest.TestCase):
     def test_aller_retour(self):
         md = fmt.ecrire_tableau(
             TABLEAU,
-            legende="Récapitulation",
             niveaux=[(1, False), (1, True), (2, False), (2, False)],
         )
         self.assertNotIn('unite="', md)
         self.assertIn("- **Titre** : Récapitulation", md)
         self.assertIn("- **Unité** : (en euros)", md)
         self.assertIn("- **Source** : Direction du budget.", md)
-        meta, blocs = fmt.lire(document(md), strict=True)
+        meta, blocs = fmt.lire(document(md))
         self.assertEqual(meta, META)
         self.assertEqual(
             [b["type"] for b in blocs],
@@ -80,7 +80,7 @@ class TestFormatMarkdown(unittest.TestCase):
         )
         self.assertEqual([r.get("ligne") for r in t["rangees"]], [1, 2, None, None])
 
-    def test_texte_libre_tolere_hors_strict(self):
+    def test_texte_libre_tolere(self):
         md = (
             ENTETE
             + "---\n\n<!-- p. 12 -->\n\n"
@@ -134,7 +134,7 @@ class TestFormatMarkdown(unittest.TestCase):
                 },
             ],
         )
-        _, blocs = fmt.lire(doc, strict=True)
+        _, blocs = fmt.lire(doc)
         self.assertEqual([b["type"] for b in blocs], ["figure", "encadre", "champs"])
         self.assertEqual(blocs[0]["figure"]["titre"], "Graphique 1 – Évolution")
         self.assertEqual(blocs[0]["figure"]["lignes"], [])
@@ -170,9 +170,9 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual(blocs[0]["texte"], "xy\nz")
         self.assertEqual(blocs[1]["tableau"]["lignes"], [["a\nb"], ["+ c"]])
 
-    def refus(self, md, morceau, entete=ENTETE + "---\n", strict=False):
+    def refus(self, md, morceau, entete=ENTETE + "---\n"):
         with self.assertRaises(fmt.ErreurFormat) as e:
-            fmt.lire(entete + md, strict=strict)
+            fmt.lire(entete + md)
         self.assertIn(morceau, str(e.exception))
 
     def test_refus(self):
@@ -236,9 +236,8 @@ class TestFormatMarkdown(unittest.TestCase):
             entete=ENTETE + "errata:\n  - {page: 3, imprime: a, correct: b}\n---\n",
         )
 
-    def test_refus_v2(self):
+    def test_refus_regions(self):
         grille = "| A | B |\n| --- | --- |\n| 1 | 2 |\n"
-        # Règles v2 toujours vérifiées (même hors strict)
         self.refus("<!-- tableau id=t1 -->\n- **Inconnu** : x\n\n" + grille + "<!-- /tableau -->", "champ inconnu")
         self.refus("<!-- tableau id=t1 -->\n- **Source** : x\n\n" + grille + "<!-- /tableau -->", "mal placé")
         self.refus("<!-- tableau id=t1 -->\n" + grille + "\n- **Titre** : x\n<!-- /tableau -->", "mal placé")
@@ -251,12 +250,6 @@ class TestFormatMarkdown(unittest.TestCase):
         self.refus("<!-- figure id=f1 -->\n- **Source** : A\n- **Titre** : B\n<!-- /figure -->", "mal placé")
         self.refus("<!-- encadre id=e1 -->\n<!-- encadre id=e2 -->\nx\n<!-- /encadre -->\n<!-- /encadre -->", "dans un encadré")
         self.refus("<!-- encadre id=e1 -->\n<!-- tableau id=e1 -->\n" + grille + "<!-- /tableau -->\n<!-- /encadre -->", "id déjà employé")
-        # Mode strict v2 (écarts restants suivis dans etat/)
-        self.refus("<!-- tableau id=t1 -->\nLégende libre\n\n" + grille + "<!-- /tableau -->", "texte libre dans tableau", strict=True)
-        self.refus("<!-- p. 1 -->\n\n[^1]: a\n\n[^1]: b\n", "déjà définie sur la page 1", strict=True)
-        # Même numéro de note sur deux pages distinctes : autorisé en strict
-        fmt.lire(ENTETE + "---\n\n<!-- p. 1 -->\n\n[^1]: a\n\n<!-- p. 2 -->\n\n[^1]: b\n", strict=True)
-        self.refus("# Titre\n\n### Saut\n", "saut de niveau", strict=True)
 
 
 if __name__ == "__main__":
