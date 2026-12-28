@@ -257,7 +257,17 @@ CODE_FORMULAIRE = re.compile(r"\(\d{1,2}\)(?: = .*)?")
 SUIVI_CP = re.compile(r"suivi des cr[ée]dits de paiement", re.I)
 BANDEAU = re.compile(r"AUTORISATIONS D.ENGAGEMENT AE ouvertes")
 PAGE = re.compile(r"<!-- p\. (\d+) -->")
-TABLEAU = re.compile(r"<!-- tableau id=(\S+)")
+TABLEAU = re.compile(r'<!-- tableau id=(?:"([^"]+)"|(\S+))')
+CHAMPS_OUVRE = re.compile(r'<!-- champs id=(?:"([^"]+)"|(\S+))')
+ATTR_OBSOLETE = re.compile(r"\b(?:unite|titre)=")
+CHAMP_TABLEAU = re.compile(r"^- \*\*(?:Titre|Unité|Champ|Lecture|Note|Source)\*\* :(?: .*)?$")
+CHAMP_STRICT = re.compile(r"^- \*\*.+?\*\* :(?: .*)?$")
+PIED_TABLEAU_DEHORS = re.compile(
+    r"^(?:Sources?|Champs?|Lecture|Notes?|Note de lecture)\s*[:>]", re.I
+)
+PIED_PAGE = re.compile(r"^<!-- pied-page: ")
+NOTE_DEF = re.compile(r"^\[\^([^\]]+)\]: ")
+TITRE_MD = re.compile(r"^(#{1,6}) ")
 
 ESPACE = re.compile(r"[\u202f\xa0 ]")
 NB = re.compile(r"^[-−]?\d{1,3}(?:[\u202f\xa0 ]\d{3})*(?:,\d+)?$")
@@ -471,6 +481,11 @@ def detecteurs_document(textes):
         vus, tableau, grille = collections.Counter(), None, []
         lignes = texte.splitlines()
         page, region, suivi = None, False, False
+        champs_id = None
+        dernier_tableau = None
+        apres_tableau = False
+        notes_page = set()
+        niveau_titre = 0
         isoles = collections.defaultdict(list)
 
         def ajouter(nom, **lieu):
@@ -525,13 +540,44 @@ def detecteurs_document(textes):
         for n, ligne_txt in enumerate(lignes, 1):
             if ligne_txt.startswith("<!--") and (m := PAGE.match(ligne_txt)):
                 page = int(m.group(1))
+                notes_page = set()
+                apres_tableau = False
+                continue
+            if PIED_PAGE.match(ligne_txt):
+                ajouter("pied-page-obsolete", page=page or 0)
+                continue
             if ligne_txt.startswith("<!--") and (m := TABLEAU.match(ligne_txt)):
-                tableau, region, suivi = m.group(1), True, False
+                tableau, region, suivi = m.group(1) or m.group(2), True, False
+                apres_tableau = False
+                if ATTR_OBSOLETE.search(ligne_txt):
+                    ajouter("tableau-attribut-obsolete", tableau=tableau)
+                continue
             elif ligne_txt.startswith("<!-- /tableau"):
-                region = False
-            elif region and not ligne_txt.startswith("|") and SUIVI_CP.search(ligne_txt):
-                suivi = True
+                fin_de_grille()
+                dernier_tableau = tableau
+                region, apres_tableau = False, True
+                continue
+            elif ligne_txt.startswith("<!--") and (m := CHAMPS_OUVRE.match(ligne_txt)):
+                champs_id = m.group(1) or m.group(2)
+                apres_tableau = False
+                continue
+            elif ligne_txt.startswith("<!-- /champs"):
+                champs_id = None
+                continue
+            elif champs_id is not None:
+                if ligne_txt.strip() and not CHAMP_STRICT.match(ligne_txt):
+                    ajouter("champs-sans-deux-points", tableau=champs_id)
+                continue
+            elif region and not ligne_txt.startswith("|"):
+                if SUIVI_CP.search(ligne_txt):
+                    suivi = True
+                if ligne_txt.strip() and not CHAMP_TABLEAU.match(ligne_txt):
+                    ajouter("tableau-texte-non-type", tableau=tableau)
             nu = ligne_txt.strip()
+            if apres_tableau and nu:
+                if not nu.startswith(("<!--", "#", "|", "- ")) and PIED_TABLEAU_DEHORS.match(nu):
+                    ajouter("pied-de-tableau-hors-bloc", tableau=dernier_tableau)
+                apres_tableau = False
             if (
                 not region
                 and NOMBRE_SEUL.match(nu)
@@ -541,7 +587,17 @@ def detecteurs_document(textes):
                 isoles[page].append(n)
             if not region and nu.startswith("Socle") and re.match(r"^Socle [Ee]xécution", nu):
                 ajouter("masse-salariale-en-texte", page=page)
-            if ligne_txt.startswith("|") and tableau:
+            if not region and (m := NOTE_DEF.match(ligne_txt)):
+                num = m.group(1)
+                if num in notes_page:
+                    ajouter("note-en-double-page", page=page or 0)
+                notes_page.add(num)
+            if not region and (m := TITRE_MD.match(ligne_txt)):
+                lvl = len(m.group(1))
+                if niveau_titre and lvl > niveau_titre + 1:
+                    ajouter("saut-niveau-titre", page=page or 0)
+                niveau_titre = lvl
+            if ligne_txt.startswith("|") and region and tableau:
                 grille.append((n, [c.strip() for c in ligne_txt.strip().strip("|").split("|")]))
             elif grille:
                 fin_de_grille()
