@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-<!-- tableau id=p001-t001 feuille="Crédits budgétaires" plage=A1:U1047 -->
-- **Titre** : Crédits budgétaires
+# Crédits budgétaires
 
+<!-- tableau id=p001-t001 feuille="Crédits budgétaires" plage=A1:U1047 -->
 | Type ligne | Base | Type Budget | Mission | Norme | Code programme | Programme | Code action | Action | Code sous-action | Libellé | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | PLF 2023 | Exécution 2021 format PLF 2023 | LFI 2022 format PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | PLF2020 | BG | Justice | PDE | P101 | Accès au droit et à la justice | 101-01 | Aide juridictionnelle | 101-01 | Aide juridictionnelle | 0 | 0 | 0 | 0 | 0 | 0 | Neutre | 641 075 861 | 552 647 937 | 615 209 431 |
@@ -1074,9 +1074,9 @@ errata: []
 | ACT | PLF2022 | CCF | Prêts et avances à des particuliers ou à des organismes privés | Hors PDE | P878 | Soutien à la filière nickel en Nouvelle Calédonie | 878-01 | Soutien à la filière nickel en Nouvelle-Calédonie | 878-01 | Soutien à la filière nickel en Nouvelle-Calédonie | NC | NC | NC | NC | NC | NC | NC | 0 | 200 000 000 | 220 000 000 |
 <!-- /tableau -->
 
-<!-- tableau id=p002-t001 feuille="Taxes affectées" plage=A1:N67 -->
-- **Titre** : Taxes affectées
+# Taxes affectées
 
+<!-- tableau id=p002-t001 feuille="Taxes affectées" plage=A1:N67 -->
 | MISSION | Numéro du programme | PROGRAMME (LIBELLE) | DESCRIPTION | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | PLF 2023 | Exécution 2021 format PLF 2023 | LFI 2022 format PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Travail et emploi | 103 | Accompagnement des mutations économiques et développement de l'emploi | Contribution unique à la formation professionnelle et à l'alternance | 0 | 0 | 0 | 0 | 0 | 0 | Neutre | 9 900 000 000 | 9 475 409 000 | 9 475 409 000 |
@@ -1147,9 +1147,9 @@ errata: []
 | Administration générale et territoriale de l'État | 354 | Administration territoriale de l'État | Taxe sur les titres de séjour et de voyage électroniques | 0 | 0 | 0 | 0 | 0 | 0 | Neutre | 14 490 000 | 14 490 000 | 14 490 000 |
 <!-- /tableau -->
 
-<!-- tableau id=p003-t001 feuille="Dépenses fiscales" plage=A1:P481 -->
-- **Titre** : Dépenses fiscales
+# Dépenses fiscales
 
+<!-- tableau id=p003-t001 feuille="Dépenses fiscales" plage=A1:P481 -->
 | Mission | Numéro | Programme | Impôt | Libellé législatif | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation | PLF 2023 | Exécution 2021 | LFI 2022 | Dépenses Logement : quote-part défavorable |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Justice | 110308 | 101 | Impôt sur le revenu | Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation | 0 | 0 | 0 | 0 | 0 | 0 | Neutre | ε | ε | ε |  |

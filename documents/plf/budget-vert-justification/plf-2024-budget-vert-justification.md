@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-<!-- tableau id=p001-t001 feuille="Crédits budgétaires" plage=A1:Q181 -->
-- **Titre** : Crédits budgétaires
+# Crédits budgétaires
 
+<!-- tableau id=p001-t001 feuille="Crédits budgétaires" plage=A1:Q181 -->
 | Type de dépense | Mission | Numéro programme | Programme | Sous-action | Catégorie | Libellé mesure | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation | Pourcentage | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BG | Action extérieure de l'État | 105 | Action de la France en Europe et dans le monde | 105-04 | Action extérieure | Contributions internationales liées à des objectifs environnementaux | 3 | 3 | 3 | 3 | 3 | 3 | Favorable | 3 % | Cette action finance les contributions versées par le ministère de l'Europe et des affaires étrangères aux organisations internationales dont certaines appartiennent au système des Nations Unies. | Une quote-part est appliquée à cette dépense. En effet, la majorité des contributions sont versées à des organisations internationales sans lien avec la protection de l'environnement, qui travaillent sur des thématiques telles que les droits de l'homme ou la sécurité. Le montant de ces contributions est coté neutre. 2,5% des contributions totales sont versées à des organisations à visée environnementale, à savoir principalement : - le Programme des Nations Unies pour l'Environnement (PNUE) qui oeuvre pour la coordination de l'action environnementale des NU ; - l'Accord sur la conservation des cétacés de la mer Noire, de la Méditerranée et de la zone Atlantique adjacente (ACCOBAMS) qui a pour objectif de réduire les menaces qui pèsent sur les cétacés notamment en améliorant l’état des connaissances sur ces animaux ; - la Convention CITES qui veille à ce que le commerce international des spécimens d'animaux et de plantes sauvages ne menace pas la survie des espèces auxquelles ils appartiennent ; - l'accord PELAGOS qui a créé le Sanctuaire pour les mammifères marins en Méditerranée. |
@@ -208,9 +208,9 @@ errata: []
 | › BG | Écologie, développement et mobilité durables | 181 | Prévention des risques | 181-12 | Compétitivité verte | Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | 3 | 3 | 3 | 3 | 3 | 3 | Favorable |  | Depuis la loi de finances pour 2018, les actions de l'ADEME sont financées par cette sous-action (subventions pour charges de service public). | Les actions de l'ADEME (financement d'études, de projets via divers appels à projet qu'elle opère, etc.) contribuent directement à la bonne atteinte des objectifs de politiques publiques en matière climatique (atténuation, adaptation, maitrise de la demande d'énergie) et environnementale (économie circulaire, gestion de l'eau, dépollution et limitation de l'artificialisation via le Fonds Friche, etc.). |
 <!-- /tableau -->
 
-<!-- tableau id=p002-t001 feuille="Taxes affectées plafonnées" plage=A1:T27 -->
-- **Titre** : Taxes affectées plafonnées
+# Taxes affectées plafonnées
 
+<!-- tableau id=p002-t001 feuille="Taxes affectées plafonnées" plage=A1:T27 -->
 | Norme | MISSION | PROG | PROGRAMME (LIBELLE) | Code TA | AFFECTATAIRE | AFFECTATAIRE (SIGLE) | DESCRIPTION | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | Pourcentage 2023 | Pourcentage 2024 | Catégorie | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PDE | Aide publique au développement | 110 | Aide économique et financière au développement | AFF40-TA13 | Fonds de solidarité pour le développement (FSD) P110 | FSD P110 | Taxe de 0,2% sur chaque transaction financière - FSD (P110) - part climat | 2 | 2 | 2 | 2 | 2 | 2 | Favorable | 61,2 % | 61,2 % | Action extérieure | La part climat de la taxe de 0,2% sur chaque transaction financière correspond à la part de cette taxe affectée au fonds vert pour le climat, géré par l'Agence Française de Développement. | Le fonds vert pour le climat est un mécanisme financier de l'Organisation des Nations unies, qui vise à transférer des fonds des pays les plus avancés à destination des pays les plus vulnérables pour mettre en place des projets combattant les effets des changements climatiques ou d'adaptation au changement climatique.  Le Fonds vert pour le climat est le principal fonds multilatéral de lutte contre le changement climatique et ses effets dans les pays en développement. À mi-2023, le Fonds vert a approuvé 228 projets pour un montant total d’engagements de 12,8 Mds$, 48,3 Mds$ avec les co-financements. En 2019, la France a doublé sa contribution pour la période 2019-2023, portant l’engagement français à 1 548 M€, composé à la fois de prêts et de dons, et scindé entre les crédits budgétaires du programme P110 et cette taxe affectée.  Le fonds vert pour le climat est lancé en 2011 lors de la COP 17 à Durban, avec pour objectif initial un investissement de 100 Md de dollars par an d'ici 2020, pour financer notamment la diminution des émissions de gaz à effet de serre, la lutte contre la déforestation et le développement des mesures d'adaptation aux conséquences du changement climatique. Il est rattaché à la Convention-cadre des Nations unies sur les changements climatiques (CCNUCC), et rassemble aujourd'hui 27 pays donateurs.  Le fonds vert pour le climat finance des projets transversaux concernant tous les pans de la protection de l'environnement, c'est pourquoi la note 2 a été retenue sur tous les axes afin de retranscrire l'impact favorable, au moins indirect, de ces projets sur l'ensemble des critères (atténuation, adaptation, eau, déchets, pollution, biodiversité).  Source : PAP P110 PLF 2024 |
@@ -345,9 +345,9 @@ errata: []
 | Total Relance |  |  | 477 550 000 |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p004-t001 feuille="Cotations France 2030" plage=A1:I171 -->
-- **Titre** : Cotations France 2030
+# Cotations France 2030
 
+<!-- tableau id=p004-t001 feuille="Cotations France 2030" plage=A1:I171 -->
 | Titre de l'arrêté | Publié au JORF | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAP « i-Démo – soutien aux projets structurants de R&D » | 2021-05-16 | 0 | 0 | 0 | 0 | 0 | 0 | neutre |

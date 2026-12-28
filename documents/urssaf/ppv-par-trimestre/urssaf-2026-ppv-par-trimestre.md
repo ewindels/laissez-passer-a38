@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-<!-- tableau id=p001-t001 feuille=Sheet1 plage=A1:L52 -->
-- **Titre** : Sheet1
+# Sheet1
 
+<!-- tableau id=p001-t001 feuille=Sheet1 plage=A1:L52 -->
 | champ | annee | trimestre | dernier_jour_du_trimestre | nombre_etablissement_prime_ppv | total_etablissements_actifs | part_etablissements_avec_primes | nombre_individus_prime_ppv | montant_prime_ppv | montant_ppv_moyen_par_indiv | montant_di_ppv | taux_de_couverture_des_di |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Secteur privé (champ des ETE) | 2026 | 3 | 2026-09-30 | 92300 | 1956725 | 4,7170655049 | 754614 | 544770592,61 | 717,22807981 | 541230350,22 | 99,350140694 |

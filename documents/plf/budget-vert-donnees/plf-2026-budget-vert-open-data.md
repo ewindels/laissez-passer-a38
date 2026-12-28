@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-<!-- tableau id=p001-t001 feuille="Open data PLF 2026" plage=A1:X1817 -->
-- **Titre** : Open data PLF 2026
+# Open data PLF 2026
 
+<!-- tableau id=p001-t001 feuille="Open data PLF 2026" plage=A1:X1817 -->
 | Type dépense | Mission | Numéro programme | Programme | Code action (si crédit budgétaire) | Action (si crédit budgétaire) | Affectataire (si taxe affectée) | Impôt (si dépense fiscale) | Code dépense | Libellé | Atténuation climat | Adaptation climat | Eau | Déchets | Pollutions | Biodiversité | Cotation globale | % 2024 (si différent de 100) | % 2025 (si différent de 100) | % 2026 (si différent de 100) | Catégorie générale | Exécution 2024 (CP) | LFI 2025 (CP) (ou prévision 2025 si dépense fiscale) | PLF 2026 (CP) (ou prévision 2026 si dépense fiscale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits budgétaires | Justice | 101 | Accès au droit et à la justice | 101-01 | Aide juridictionnelle |  |  | 101-01 | Aide juridictionnelle | 0 | 0 | 0 | 0 | 0 | 0 | Neutre |  |  |  | Régalien | 657 318 310 | 660 951 691 | 714 176 431 |

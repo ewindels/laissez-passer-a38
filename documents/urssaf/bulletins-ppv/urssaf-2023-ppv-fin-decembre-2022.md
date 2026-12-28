@@ -25,9 +25,9 @@ errata: []
 
 Des jeux de données, comprenant des croisements secteurs x zones géograhiques, sont disponibles sur open.urssaf.fr.
 
-<!-- tableau id=p002-t004 feuille=cadrage plage=A4:D8 -->
-- **Titre** : cadrage
+# cadrage
 
+<!-- tableau id=p002-t004 feuille=cadrage plage=A4:D8 -->
 | champ | Montant de la prime PPV | en % | Nombre d'établissements versant la prime PPV |
 | --- | --- | --- | --- |
 | Secteur privé (champ des ETE) | 4 397 130 325 | 99,3 % | 461 215 |
@@ -65,9 +65,9 @@ Des jeux de données, comprenant des croisements secteurs x zones géograhiques,
 
 * DI = données individuelles par salarié
 
-<!-- tableau id=p004-t001 feuille=n38 plage=A1:G37 -->
-- **Titre** : n38
+# n38
 
+<!-- tableau id=p004-t001 feuille=n38 plage=A1:G37 -->
 | an_prime | secteur_NA38_i | grand_secteur_i | mt_dadi_510 | nbetab_dadi_510 | nbindiv_510 | B52_mttdi_tot |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | BZ Industries extractives | GS1 Industrie | 4 207 164 | 692 | 5 971 | 4 066 612 |
@@ -230,9 +230,9 @@ Des jeux de données, comprenant des croisements secteurs x zones géograhiques,
 | Total | 4 397 130 325 | 461 215 | 21,5 % | 5 479 233 | 4 323 720 354 | 789 |
 <!-- /tableau -->
 
-<!-- tableau id=p007-t008 feuille="sexe âge " plage=B8:K20 -->
-- **Titre** : sexe âge
+# sexe âge
 
+<!-- tableau id=p007-t008 feuille="sexe âge " plage=B8:K20 -->
 | Sexe | Montant de la prime PPV (DI seule) | Nombre de salariés bénéficiaires de la prime PPV | Montant moyen PPV | Tranche âge | Montant de la prime PPV (DI seule) | Nombre de salariés bénéficiaires de la prime PPV | Montant moyen PPV |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Femme | 1 842 396 181 | 2 350 477 | 784 | moins de 20 ans | 42 397 255 | 121 847 | 348 |
@@ -249,9 +249,9 @@ Des jeux de données, comprenant des croisements secteurs x zones géograhiques,
 |  |  |  |  | Total général | 4 323 720 354 | 5 479 233 | 789 |
 <!-- /tableau -->
 
-<!-- tableau id=p008-t004 feuille="distribution de la prime" plage=B4:D4 -->
-- **Titre** : distribution de la prime
+# distribution de la prime
 
+<!-- tableau id=p008-t004 feuille="distribution de la prime" plage=B4:D4 -->
 |  |  |
 | --- | --- |
 | montant moyen en € | 789 |
@@ -276,9 +276,9 @@ Des jeux de données, comprenant des croisements secteurs x zones géograhiques,
 | Total | 5 479 233 | 100,0 % | 4 323 720 354 | 100,0 % |
 <!-- /tableau -->
 
-<!-- tableau id=p009-t001 feuille=reg plage=A1:M27 -->
-- **Titre** : reg
+# reg
 
+<!-- tableau id=p009-t001 feuille=reg plage=A1:M27 -->
 | an_prime | code_region | region | code_ancienne_region | ancienne_region | mt_dadi_510 | nbetab_dadi_510 | nbindiv_510 | B52_PRI_MTPPV3m | nbindiv_510ppv3m | B52_PRI_MTPPV3p | nbindiv_510ppv3p | B52_mttdi_tot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 01 | Guadeloupe | 01 | Guadeloupe | 6 052 370 | 920 | 7 097 | 5 397 056 | 6 589 | 511 228 | 522 | 5 908 284 |

@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-<!-- tableau id=p001-t001 feuille="taxes affectées" plage=A1:U310 -->
-- **Titre** : taxes affectées
+# taxes affectées
 
+<!-- tableau id=p001-t001 feuille="taxes affectées" plage=A1:U310 -->
 | Nature juridique du bénéficiaire › Secteur | Nature juridique du bénéficiaire › Catégorie d'opérateur ou répartition nature juridique | Nature juridique du bénéficiaire › Catégorie d'opérateur ou nature juridique | Nature juridique du bénéficiaire › Numéro SIREN | Rattachement d'un operateur › Mission | Rattachement d'un operateur › Programme | Bénéficiaire de la taxe › Code | Bénéficiaire de la taxe › Libellé | Taxe affectée › Code | Taxe affectée › Libellé | Exécution 2018 | Plafond 2018 | Reversement BG 2018 | Exécution 2019 | Plafond 2019 | Reversement BG 2019 | Exécution 2020 | Plafond 2020 | Reversement BG 2020 | Référence juridique › Début du plafonnement | Référence juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Organismes d'administration centrale | Etablissements publics nationaux (non opérateurs) | Établissement public national à caractère administratif | 180020174 |  |  | 96 | Caisse d'amortissement de la dette sociale (CADES) | 96 | Contributions pour le remboursement de la dette sociale (CRDS) | 7 454 000 000 |  |  | 7 670 000 000 |  |  | 7 854 000 000 |  |  |  | Art. 1600-0 G à 1600-0 J du CGI et art. L136-1 et suiv. du Code de la sécurité sociale |

@@ -25,9 +25,9 @@ errata: []
 
 Des jeux de données, comprenant des croisements secteurs x zones géograhiques, sont disponibles sur open.urssaf.fr.
 
-<!-- tableau id=p002-t001 feuille=dbeaver plage=A1:O20 -->
-- **Titre** : dbeaver
+# dbeaver
 
+<!-- tableau id=p002-t001 feuille=dbeaver plage=A1:O20 -->
 | annee | antrim | champ | mt_dadi_total | ppv | b52_pri_mt902 | b52_pri_mt904 | b52_pri_mt905 | da_510 | nbetab_dadi | nbetab_ind_510ppv3p | nbetab_ind_510ppv3m | nbindiv_510 | nbindiv_510ppv3m | nbindiv_510ppv3p |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Secteur privé (hors champ des ETE) |  |  |  |  |  |  |  | 378 | 230 | 43 | 1700 | 1664 |
@@ -79,9 +79,9 @@ choix trimestre (liste déroulante)
 
 ** DI = données individuelles par salarié
 
-<!-- tableau id=p004-t001 feuille="source cadrage 1" plage=A1:M7 -->
-- **Titre** : source cadrage 1
+# source cadrage 1
 
+<!-- tableau id=p004-t001 feuille="source cadrage 1" plage=A1:M7 -->
 | Année | champ | Montant prime PPV | Nombre établissements prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes | liste_an |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | Secteur privé (champ des ETE) | 5 403 928 660 | 553 121 | 6 764 366 | 5 271 051 029 | 779 | 98 | 2 140 789 | 26 | 2 022 |
@@ -156,9 +156,9 @@ choix année (liste déroulante)
 
 * DI = données individuelles par salarié
 
-<!-- tableau id=p006-t001 feuille="source n38" plage=A1:K73 -->
-- **Titre** : source n38
+# source n38
 
+<!-- tableau id=p006-t001 feuille="source n38" plage=A1:K73 -->
 | Année | Secteur NA38i | Grand secteur d'activité | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | BZ Industries extractives | GS1 Industrie | 6539990,471077561 | 958 | 8140 | 6297966,471077561 | 773,7059546778331 | 96,29932182515668 | 2113 | 45,33838144817794 |
@@ -299,9 +299,9 @@ choix année (liste déroulante)
 | Total | 5 271 999 008 | 519 292 | 24,0 % | 5 888 839 | 5 213 574 384 | 885 | 2 167 207 |
 <!-- /tableau -->
 
-<!-- tableau id=p008-t001 feuille="source région" plage=A1:M27 -->
-- **Titre** : source région
+# source région
 
+<!-- tableau id=p008-t001 feuille="source région" plage=A1:M27 -->
 | Année | Code région | Région | Code ancienne région | Ancienne région | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 01 | Guadeloupe | 01 | Guadeloupe | 14982213,359682985 | 2521 | 17295 | 14587829,749545045 | 843,4709308785802 | 97,367654560312 | 13222 | 19,06670700347905 |
@@ -384,9 +384,9 @@ choix an (liste déroulante)
 | Total | 5 271 999 008 | 519 292 | 24,0 % | 5 888 839 | 5 213 574 384 | 885 | 702 635 216 712 | 100,0 % | 1,00 | 2 167 207 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p010-t001 feuille="source tranche eff" plage=A1:N17 -->
-- **Titre** : source tranche eff
+# source tranche eff
 
+<!-- tableau id=p010-t001 feuille="source tranche eff" plage=A1:N17 -->
 | Année | Tranche EMA | Libellé tranche EMA | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 0000-0009 | 0  à    9 | 1 172 166 556 | 341 304 | 1 102 209 | 1 154 727 475 | 1 048 | 99 | 1 611 192 | 21 | 2022 |
@@ -407,9 +407,9 @@ choix an (liste déroulante)
 | 2023 | 2000-plus | 2000 et plus | 1 017 771 554 | 32 608 | 1 184 208 | 1 012 552 142 | 855 | 99 | 78 960 | 41 |  |
 <!-- /tableau -->
 
-<!-- tableau id=p011-t003 feuille="âge et sexe" plage=A3:J17 -->
-- **Titre** : âge et sexe
+# âge et sexe
 
+<!-- tableau id=p011-t003 feuille="âge et sexe" plage=A3:J17 -->
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2023 |  |  |  | 2023 |  |  |  |
@@ -429,9 +429,9 @@ choix an (liste déroulante)
 |  |  |  |  | Total | 5 213 574 384 | 5 888 839 | 885 |
 <!-- /tableau -->
 
-<!-- tableau id=p012-t001 feuille="source age et sexe" plage=A1:M178 -->
-- **Titre** : source age et sexe
+# source age et sexe
 
+<!-- tableau id=p012-t001 feuille="source age et sexe" plage=A1:M178 -->
 | sexe | libellé du sexe | tr_age | libellé de l'âge | an_prime | nbindiv_510 | nbindiv_510ppv3m | nbindiv_510ppv3p | prime_tot | prime_tot3m | prime_tot3p |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Homme | 00-20 | moins de 20 ans | 2023 | 7 | 7 |  | 3 044 | 3 044 |  | 2023 |
@@ -637,9 +637,9 @@ choix an (liste déroulante)
 
 0
 
-<!-- tableau id=p013-t001 feuille="assiette sala" plage=A1:K73 -->
-- **Titre** : assiette sala
+# assiette sala
 
+<!-- tableau id=p013-t001 feuille="assiette sala" plage=A1:K73 -->
 | periode | secteur_NA38_i | ass_sala |  |  | treff_ema | ass_sala | an |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | BZ Industries extractives | 407467922 |  | 0  à    9 | 0  à    9 | 62 547 614 869 | 2022 |
@@ -716,9 +716,9 @@ choix an (liste déroulante)
 | 2023 | SZ autres activités de services | 12783436925 |  |  |  |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p014-t004 feuille="distribution de la prime" plage=B4:D4 -->
-- **Titre** : distribution de la prime
+# distribution de la prime
 
+<!-- tableau id=p014-t004 feuille="distribution de la prime" plage=B4:D4 -->
 |  |  |
 | --- | --- |
 | montant moyen en € | 885 |
