@@ -9,12 +9,9 @@
 {"controle": "chevron-seul", "tableau": "p057-t054"}
 {"controle": "chevron-seul", "tableau": "p058-t054"}
 {"controle": "chevron-seul", "tableau": "p059-t054"}
-{"controle": "chevron-seul", "tableau": "p060-t070"}
 {"controle": "chevron-seul", "tableau": "p062-t237"}
-{"controle": "chevron-seul", "tableau": "p064-t230"}
 {"controle": "chevron-seul", "tableau": "p067-t073"}
 {"controle": "chevron-seul", "tableau": "p069-t294"}
-{"controle": "chevron-seul", "tableau": "p071-t295"}
 {"controle": "chevron-seul", "tableau": "p073-t246"}
 {"controle": "chevron-seul", "tableau": "p075-t166"}
 {"controle": "chevron-seul", "tableau": "p086-t230"}
@@ -64,6 +61,8 @@
 {"controle": "chevron-seul", "tableau": "p311-t452"}
 {"controle": "chevron-seul", "tableau": "p318-t182"}
 {"controle": "chevron-seul", "tableau": "p320-t339"}
+{"controle": "contradiction", "tableaux": ["plfss-2020-annexe-5#p011-t079", "plfss-2020-annexe-5#p060-t070"]}
+{"controle": "contradiction", "tableaux": ["plfss-2020-annexe-5#p011-t079", "plfss-2020-annexe-5#p071-t295"]}
 {"controle": "en-tete-repete", "tableau": "p012-t467"}
 {"controle": "en-tete-repete", "tableau": "p019-t086"}
 {"controle": "en-tete-repete", "tableau": "p022-t054"}
