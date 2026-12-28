@@ -3,7 +3,7 @@ p011-t384	*	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realis
 p011-t384	*	1			grandeur:montant-verse unite:euro
 p011-t384	*	2			grandeur:beneficiaires unite:etablissement
 p011-t384	*	3			grandeur:beneficiaires unite:salarie
-p011-t384	*	4			grandeur:montant-moyen unite:euro
+p011-t384	*	4			calcul:moyenne grandeur:montant unite:euro
 p011-t384	0	*			exercice:2019
 p011-t384	1	*			exercice:2020
 p011-t384	2	*			periode:2021-2022

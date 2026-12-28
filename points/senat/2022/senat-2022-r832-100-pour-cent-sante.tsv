@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p054-t137	*	*			grandeur:part-des-volumes soin:protheses-dentaires statut:realisation unite:pourcentage
+p054-t137	*	*			calcul:part grandeur:volume soin:protheses-dentaires statut:realisation unite:pourcentage
 p054-t137	*	1			exercice:2019
 p054-t137	*	2			exercice:2020
 p054-t137	*	3			exercice:2021
@@ -39,7 +39,7 @@ p054-t137	7	3	2
 p054-t137	8	1	59		
 p054-t137	8	2	30		
 p054-t137	8	3	26		
-p054-t494	*	*			financeur:menages grandeur:part-de-la-depense soin:soins-et-protheses-dentaires statut:realisation unite:pourcentage
+p054-t494	*	*			calcul:part financeur:menages grandeur:depense soin:soins-et-protheses-dentaires statut:realisation unite:pourcentage
 p054-t494	0	0	26.4		exercice:2010
 p054-t494	0	1	26.3		exercice:2011
 p054-t494	0	2	25.6		exercice:2012
@@ -50,13 +50,13 @@ p054-t494	0	6	22.5		exercice:2016
 p054-t494	0	7	22		exercice:2017
 p054-t494	0	8	20.2		exercice:2018
 p054-t494	0	9	21.1		exercice:2019
-p056-t137	*	*			grandeur:part-des-volumes panier:100-pour-cent-sante soin:audioprotheses statut:realisation unite:pourcentage
+p056-t137	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante soin:audioprotheses statut:realisation unite:pourcentage
 p056-t137	*	1			exercice:2019
 p056-t137	*	2			exercice:2020
 p056-t137	*	3			exercice:2021
-p056-t137	1	*			couverture:hors-c2s population:adultes
-p056-t137	2	*			couverture:beneficiaires-de-la-c2s population:adultes
-p056-t137	3	*			population:enfants
+p056-t137	1	*			age:adultes couverture:hors-c2s
+p056-t137	2	*			age:adultes couverture:beneficiaires-de-la-c2s
+p056-t137	3	*			age:enfants
 p056-t137	0	1	13		
 p056-t137	0	2	12		
 p056-t137	0	3	39		
@@ -73,14 +73,14 @@ p058-t138	*	1			exercice:2018
 p058-t138	*	2			exercice:2019
 p058-t138	*	3			exercice:2020
 p058-t138	*	4			exercice:2021
-p058-t138	1	*			population:20-ans-ou-moins
-p058-t138	2	*			population:plus-de-20-ans
+p058-t138	1	*			age:20-ou-moins
+p058-t138	2	*			age:plus-de-20
 p058-t138	3	*			couverture:beneficiaires-de-la-c2s
-p058-t138	4	*			couverture:beneficiaires-de-la-c2s population:20-ans-ou-moins
-p058-t138	5	*			couverture:beneficiaires-de-la-c2s population:plus-de-20-ans
+p058-t138	4	*			age:20-ou-moins couverture:beneficiaires-de-la-c2s
+p058-t138	5	*			age:plus-de-20 couverture:beneficiaires-de-la-c2s
 p058-t138	6	*			couverture:hors-c2s
-p058-t138	7	*			couverture:hors-c2s population:20-ans-ou-moins
-p058-t138	8	*			couverture:hors-c2s population:plus-de-20-ans
+p058-t138	7	*			age:20-ou-moins couverture:hors-c2s
+p058-t138	8	*			age:plus-de-20 couverture:hors-c2s
 p058-t138	0	1	444000	1000	
 p058-t138	0	2	447000	1000	
 p058-t138	0	3	448000	1000	
@@ -117,7 +117,7 @@ p058-t138	8	1	416000	1000
 p058-t138	8	2	421000	1000	
 p058-t138	8	3	414000	1000	
 p058-t138	8	4	714000	1000	
-p060-t330	*	*			grandeur:part-des-volumes panier:100-pour-cent-sante statut:realisation unite:pourcentage
+p060-t330	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante statut:realisation unite:pourcentage
 p060-t330	*	1			exercice:2020
 p060-t330	*	2			exercice:2021
 p060-t330	0	*			soin:montures
@@ -156,7 +156,7 @@ p060-t330	10	1	87
 p060-t330	10	2	89		
 p060-t330	11	1	4		
 p060-t330	11	2	4		
-p061-t231	*	*			financeur:menages grandeur:part-de-la-depense soin:optique-medicale statut:realisation unite:pourcentage
+p061-t231	*	*			calcul:part financeur:menages grandeur:depense soin:optique-medicale statut:realisation unite:pourcentage
 p061-t231	0	0	35		exercice:2010
 p061-t231	0	1	33		exercice:2011
 p061-t231	0	2	30		exercice:2012
@@ -200,7 +200,7 @@ p066-t332	3	3	22
 p066-t332	3	4	10		
 p066-t332	3	5	41		
 p066-t332	3	6	34		
-p070-t151	*	*			edition:2022 grandeur:part-des-volumes panier:100-pour-cent-sante publication:rapport statut:prevision unite:pourcentage
+p070-t151	*	*			calcul:part edition:2022 grandeur:volume panier:100-pour-cent-sante publication:rapport statut:prevision unite:pourcentage
 p070-t151	*	1			exercice:2019
 p070-t151	*	2			exercice:2020
 p070-t151	*	3			exercice:2021
@@ -224,7 +224,7 @@ p070-t151	2	2	26
 p070-t151	2	3	26		
 p070-t151	2	4	26		
 p070-t151	2	5	26		
-p070-t213	*	*			edition:2022 grandeur:part-des-volumes periode:2019-2023 publication:rapport soin:protheses-dentaires statut:prevision unite:pourcentage
+p070-t213	*	*			calcul:part edition:2022 grandeur:volume periode:2019-2023 publication:rapport soin:protheses-dentaires statut:prevision unite:pourcentage
 p070-t213	0	1	46		panier:100-pour-cent-sante
 p070-t213	0	2	25		panier:tarifs-maitrises
 p070-t213	0	3	29		panier:tarifs-libres
@@ -312,7 +312,7 @@ p071-t137	10	4	386000000	1000000
 p071-t137	10	5	35000000	1000000	
 p071-t137	10	6	-202000000	1000000	
 p071-t137	10	7	167000000	1000000	
-p073-t337	*	*			financeur:securite-sociale grandeur:variation-de-la-depense statut:realisation unite:euro
+p073-t337	*	*			calcul:variation financeur:securite-sociale grandeur:depense statut:realisation unite:euro
 p073-t337	*	5			periode:2019-2021
 p073-t337	0	*			soin:optique-medicale
 p073-t337	1	*			soin:optique-medicale
@@ -364,7 +364,7 @@ p075-t151	4	1	269000000	1000000
 p075-t151	4	2	249000000	1000000	
 p075-t151	5	1	144000000	1000000	
 p075-t151	5	2	338000000	1000000	
-p077-t191	*	*			exercice:2020 grandeur:part-de-la-depense statut:realisation unite:pourcentage
+p077-t191	*	*			calcul:part exercice:2020 grandeur:depense statut:realisation unite:pourcentage
 p077-t191	*	1			panier:100-pour-cent-sante soin:protheses-dentaires
 p077-t191	*	2			panier:100-pour-cent-sante soin:audioprotheses
 p077-t191	*	3			panier:100-pour-cent-sante soin:optique-medicale
@@ -444,7 +444,7 @@ p099-t161	4	1	3173626
 p099-t161	4	2	1667069		
 p099-t161	4	3	2792234		
 p099-t161	4	4	1535319		
-p101-t189	*	*			grandeur:part-des-volumes panier:100-pour-cent-sante unite:pourcentage
+p101-t189	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante unite:pourcentage
 p101-t189	*	2			exercice:2019
 p101-t189	*	3			exercice:2020
 p101-t189	*	4			exercice:2021
@@ -508,14 +508,14 @@ p102-t553	*	*			methode:estimation-contrefactuelle soin:audioprotheses statut:re
 p102-t553	0	1	346000000	1000000	dispositif:reforme-du-100-pour-cent-sante financeur:securite-sociale grandeur:cout periode:2019-2021 unite:euro
 p102-t553	1	1	46000000	1000000	dispositif:reforme-du-100-pour-cent-sante-hausse-du-recours financeur:securite-sociale grandeur:cout periode:2019-2021 unite:euro
 p102-t553	2	1	381392		dispositif:reforme-du-100-pour-cent-sante-hausse-du-recours grandeur:quantite periode:2019-2021 unite:nombre
-p102-t553	3	1	119.8		exercice:2018 financeur:securite-sociale grandeur:montant-moyen unite:euro
+p102-t553	3	1	119.8		calcul:moyenne exercice:2018 financeur:securite-sociale grandeur:montant unite:euro
 p102-t645	*	*			methode:estimation-contrefactuelle soin:audioprotheses statut:realisation
 p102-t645	*	1			exercice:2019
 p102-t645	*	2			exercice:2020
 p102-t645	*	3			exercice:2021
 p102-t645	0	*			dispositif:reforme-du-100-pour-cent-sante-bases-de-remboursement financeur:securite-sociale grandeur:cout unite:euro
-p102-t645	1	*			dispositif:reforme-du-100-pour-cent-sante-bases-de-remboursement financeur:securite-sociale grandeur:montant-moyen unite:euro
-p102-t645	2	*			grandeur:quantite population:plus-de-20-ans unite:nombre
+p102-t645	1	*			calcul:moyenne dispositif:reforme-du-100-pour-cent-sante-bases-de-remboursement financeur:securite-sociale grandeur:montant unite:euro
+p102-t645	2	*			age:plus-de-20 grandeur:quantite unite:nombre
 p102-t645	0	1	49000000	1000000	
 p102-t645	0	2	74000000	1000000	
 p102-t645	0	3	177000000	1000000	

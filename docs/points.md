@@ -102,10 +102,12 @@ Pour chaque fichier de `points/` :
    `>=`, `<`, `<=` et suivi d'un renvoi, d'une échelle ou d'une catégorie),
    `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`, et le tag `comparateur` correspond exactement au
    comparateur imprimé.
-4. **Acte ou estimation :** une fois les tags déduits, un point n'a pas à la fois `etape` et `edition` (ou
-   `publication`), `edition` et `publication` vont toujours ensemble, et une prévision ou un objectif sans `etape`
-   a une `edition` et une `publication` (`referentiels/vocabulaires/README.md`). Une `maquette` va toujours avec
-   une `etape`, et n'est jamais l'année de l'`exercice`.
+4. **Cohérence des tags :** une fois les tags déduits, un point porte toujours une `unite`, exactement l'un de
+   `grandeur` ou `indicateur`, jamais `exercice` avec `periode`, jamais `categorie-exoneration` avec `dispositif`,
+   jamais `categorie-recette` avec `impot` ou `ligne-recette`, et `repartition` uniquement avec `calcul:part`.
+   Côté temps, il n'a pas à la fois `etape` et `edition` (ou `publication`), `edition` et `publication` vont
+   toujours ensemble, une prévision ou un objectif sans `etape` a une `edition` et une `publication`, et une
+   `maquette` va toujours avec une `etape` (différente de l'`exercice`).
 
 Les anomalies de fond (`hors-vocabulaire`, `cellules-indiscernables`, `contradiction`, `somme-des-actions`)
 continuent d'être suivies dans `etat/`.

@@ -48,3 +48,11 @@ valeurs:
   territoires-de-vie-sante-sous-denses:
     nom: "Territoires de vie-santé sous-denses"
     # où l'accessibilité potentielle localisée aux généralistes est inférieure à 2,5 consultations par an et par habitant
+  ile-de-france:
+    nom: Île-de-France
+  autres-regions-metropolitaines:
+    nom: Autres régions métropolitaines (hors Île-de-France)
+  dom-tom:
+    nom: DOM-TOM
+  mayotte:
+    nom: Mayotte

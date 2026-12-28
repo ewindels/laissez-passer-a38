@@ -228,7 +228,7 @@ p002-t003	12	14	10833000000	1000000
 p002-t003	12	15	10858000000	1000000	
 p002-t003	12	16	10751000000	1000000	
 p002-t003	12	17	10715000000	1000000	
-p003-t003	*	*			grandeur:montant-mensuel-moyen prix:constants-2025 statut:realisation unite:euro
+p003-t003	*	*			calcul:moyenne-mensuelle grandeur:montant prix:constants-2025 statut:realisation unite:euro
 p003-t003	*	1			exercice:2009
 p003-t003	*	2			exercice:2010
 p003-t003	*	3			exercice:2011

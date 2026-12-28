@@ -1,19 +1,19 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p004-t233	*	*			dispositif:heures-supplementaires exercice:2023 statut:realisation
 p004-t233	*	1			grandeur:taux-de-recours unite:pourcentage
-p004-t233	*	2			grandeur:nombre-moyen-d-heures unite:heure
-p004-t233	*	3			grandeur:montant-moyen unite:euro
-p004-t233	2	*			population:hommes
-p004-t233	3	*			population:femmes
-p004-t233	5	*			population:moins-de-30-ans
-p004-t233	6	*			population:30-39-ans
-p004-t233	7	*			population:40-49-ans
-p004-t233	8	*			population:50-59-ans
-p004-t233	9	*			population:60-ans-ou-plus
-p004-t233	11	*			population:cadres-et-professions-intellectuelles-superieures
-p004-t233	12	*			population:professions-intermediaires
-p004-t233	13	*			population:employes
-p004-t233	14	*			population:ouvriers
+p004-t233	*	2			calcul:moyenne grandeur:nombre-d-heures unite:heure
+p004-t233	*	3			calcul:moyenne grandeur:montant unite:euro
+p004-t233	2	*			sexe:hommes
+p004-t233	3	*			sexe:femmes
+p004-t233	5	*			age:moins-de-30
+p004-t233	6	*			age:30-39
+p004-t233	7	*			age:40-49
+p004-t233	8	*			age:50-59
+p004-t233	9	*			age:60-et-plus
+p004-t233	11	*			categorie-sociale:cadres-et-professions-intellectuelles-superieures
+p004-t233	12	*			categorie-sociale:professions-intermediaires
+p004-t233	13	*			categorie-sociale:employes
+p004-t233	14	*			categorie-sociale:ouvriers
 p004-t233	16	*			taille-d-entreprise:0-a-9-salaries
 p004-t233	17	*			taille-d-entreprise:10-a-19-salaries
 p004-t233	18	*			taille-d-entreprise:20-a-49-salaries

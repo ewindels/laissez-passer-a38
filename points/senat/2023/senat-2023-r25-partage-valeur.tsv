@@ -3,7 +3,7 @@ p049-t226	*	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realis
 p049-t226	*	1			grandeur:montant-verse unite:euro
 p049-t226	*	2			grandeur:beneficiaires unite:etablissement
 p049-t226	*	3			grandeur:beneficiaires unite:salarie
-p049-t226	*	4			grandeur:montant-moyen unite:euro
+p049-t226	*	4			calcul:moyenne grandeur:montant unite:euro
 p049-t226	0	*			exercice:2019
 p049-t226	1	*			exercice:2020
 p049-t226	2	*			exercice:2021

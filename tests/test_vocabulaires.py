@@ -9,6 +9,7 @@ from outils import vocabulaires
 NATURE = {
     "cle": "nature",
     "sens": "prévision ou réalisation",
+    "absent": "non précisé",
     "valeurs": {
         "prevision": {"nom": "Prévision"},
         "realisation": {"nom": "Réalisation"},
@@ -17,6 +18,7 @@ NATURE = {
 REFERENCE = {
     "cle": "reference",
     "sens": "le moment du cycle budgétaire",
+    "absent": "hors cycle budgétaire",
     "valeurs": {
         "lfi": {"nom": "Loi de finances initiale", "implique": {"nature": "prevision"}}
     },
@@ -68,7 +70,7 @@ class TestVocabulaires(unittest.TestCase):
 
     def test_code_remplace(self):
         def cle(*regles):
-            return {"cle": "fiche", "sens": "un numéro", "ouvert": True, "forme": r"\d{6}",
+            return {"cle": "fiche", "sens": "un numéro", "absent": "aucune fiche", "ouvert": True, "forme": r"\d{6}",
                     "regles": [{"pourquoi": "renumérotée", **r} for r in regles]}
 
         juste = {"motif": "230302", "remplace-par": "200401"}

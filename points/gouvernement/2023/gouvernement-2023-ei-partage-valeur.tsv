@@ -3,7 +3,7 @@ p069-t071	*	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realis
 p069-t071	*	1			grandeur:montant-verse unite:euro
 p069-t071	*	2			grandeur:beneficiaires unite:etablissement
 p069-t071	*	3			grandeur:beneficiaires unite:salarie
-p069-t071	*	4			grandeur:montant-moyen unite:euro
+p069-t071	*	4			calcul:moyenne grandeur:montant unite:euro
 p069-t071	0	*			exercice:2019
 p069-t071	1	*			exercice:2020
 p069-t071	2	*			exercice:2021

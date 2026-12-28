@@ -1,5 +1,6 @@
 cle: mission
 sens: mission budgétaire
+absent: toutes les missions (ou valeur hors budget de l'État)
 # Sur un programme, la mission est un rattachement : on la cherche, mais elle n'entre pas dans
 # l'identité du point, car 402 programmes ont changé de mission d'une édition à l'autre.
 rattachement-avec:
@@ -321,3 +322,11 @@ valeurs:
     nom: Ville et logement
     motifs:
     - ^ville et logement$
+  avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres:
+    nom: Avances au fonds d'aide à l'acquisition de véhicules propres
+    motifs:
+    - ^avances au fonds d aide a l acquisition de vehicules propres$
+  financement-national-du-developpement-et-de-la-modernisation-de-l-apprentissage:
+    nom: Financement national du développement et de la modernisation de l'apprentissage
+    motifs:
+    - ^financement national du developpement et de la modernisation de l apprentissage$

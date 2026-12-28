@@ -1,0 +1,14 @@
+cle: repartition
+sens: l'axe sur lequel une part (`calcul:part`) somme à 100 %, quand plusieurs axes sont présents
+absent: part dans le total général (ou un seul axe ventilé)
+valeurs:
+  formation:
+    nom: Répartition par formation ou domaine de formation
+  categorie-de-formation:
+    nom: Part dans la catégorie de formation immédiatement supérieure
+  modalite-pedagogique:
+    nom: Répartition par modalité pédagogique
+  mois:
+    nom: Répartition mensuelle (part du mois dans l'année)
+  profil:
+    nom: Répartition par profil des personnes (sexe, âge, diplôme, situation, catégorie sociale)

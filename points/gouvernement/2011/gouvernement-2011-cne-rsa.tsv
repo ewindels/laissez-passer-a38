@@ -42,7 +42,7 @@ p053-t118	2	1	258000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
 p053-t118	2	2	39000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
 p053-t118	2	3	136000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
 p053-t118	2	4	432000000	1000000	
-p054-t104	*	*			exercice:2010 grandeur:montant-mensuel-moyen statut:realisation territoire:france-metropolitaine unite:euro
+p054-t104	*	*			calcul:moyenne-mensuelle exercice:2010 grandeur:montant statut:realisation territoire:france-metropolitaine unite:euro
 p054-t104	*	1			prestation:rsa situation:socle-seul
 p054-t104	*	2			prestation:rsa situation:socle-et-activite
 p054-t104	*	3			prestation:rsa-activite situation:sans-rsa-socle

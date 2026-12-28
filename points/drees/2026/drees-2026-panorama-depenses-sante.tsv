@@ -6,9 +6,9 @@ p108-t345	*	3			exercice:2022
 p108-t345	*	4			exercice:2023
 p108-t345	*	5			exercice:2024
 p108-t345	*	6			exercice:2025
-p108-t345	*	7			exercice:2025 grandeur:evolution-annuelle-de-la-depense unite:pourcentage
-p108-t345	*	8			grandeur:evolution-annuelle-moyenne-de-la-depense periode:2015-2024 unite:pourcentage
-p108-t345	*	9			exercice:2025 grandeur:part-de-la-consommation unite:pourcentage
+p108-t345	*	7			calcul:evolution-annuelle exercice:2025 grandeur:depense unite:pourcentage
+p108-t345	*	8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024 unite:pourcentage
+p108-t345	*	9			calcul:part exercice:2025 grandeur:consommation unite:pourcentage
 p108-t345	0	*			soin:soins-et-protheses-dentaires
 p108-t345	1	*			soin:honoraires-dentaires
 p108-t345	2	*			soin:honoraires-des-chirurgiens-dentistes
@@ -16,9 +16,9 @@ p108-t345	3	*			soin:honoraires-des-orthodontistes
 p108-t345	4	*			soin:honoraires-des-medecins-specialistes-des-soins-dentaires
 p108-t345	5	*			soin:contrats-des-soins-dentaires
 p108-t345	6	*			soin:prise-en-charge-des-cotisations-des-soins-dentaires
-p108-t345	7	*			grandeur:evolution-annuelle-de-la-depense soin:soins-et-protheses-dentaires unite:pourcentage
-p108-t345	8	*			grandeur:evolution-annuelle-du-volume soin:soins-et-protheses-dentaires unite:pourcentage
-p108-t345	9	*			grandeur:evolution-annuelle-des-prix soin:soins-et-protheses-dentaires unite:pourcentage
+p108-t345	7	*			calcul:evolution-annuelle grandeur:depense soin:soins-et-protheses-dentaires unite:pourcentage
+p108-t345	8	*			calcul:evolution-annuelle grandeur:volume soin:soins-et-protheses-dentaires unite:pourcentage
+p108-t345	9	*			calcul:evolution-annuelle grandeur:prix soin:soins-et-protheses-dentaires unite:pourcentage
 p108-t345	10	*			soin:prevention-dentaire
 p108-t345	0	1	12081000000	1000000	grandeur:depense unite:euro
 p108-t345	0	2	14386000000	1000000	grandeur:depense unite:euro
@@ -111,8 +111,8 @@ p110-t091	*	2			exercice:2022 grandeur:depense unite:euro
 p110-t091	*	3			exercice:2023 grandeur:depense unite:euro
 p110-t091	*	4			exercice:2024 grandeur:depense unite:euro
 p110-t091	*	5			exercice:2025 grandeur:depense unite:euro
-p110-t091	*	6			exercice:2025 grandeur:evolution-annuelle-de-la-depense unite:pourcentage
-p110-t091	*	7			exercice:2025 grandeur:part-des-honoraires unite:pourcentage
+p110-t091	*	6			calcul:evolution-annuelle exercice:2025 grandeur:depense unite:pourcentage
+p110-t091	*	7			calcul:part exercice:2025 grandeur:honoraires unite:pourcentage
 p110-t091	0	*			soin:honoraires-dentaires
 p110-t091	1	*			soin:soins-conservateurs-radiologie-et-non-remboursables
 p110-t091	2	*			soin:protheses-dentaires
@@ -169,13 +169,13 @@ p110-t091	6	4	2245000000	1000000
 p110-t091	6	5	2287000000	1000000	
 p110-t091	6	6	1.9		
 p110-t091	6	7	14.5		
-p113-t512	*	*			exercice:2025 statut:realisation
-p113-t512	*	1			grandeur:depense soin:soins-et-protheses-dentaires unite:euro
-p113-t512	*	2			grandeur:part-de-la-depense soin:soins-et-protheses-dentaires unite:pourcentage
-p113-t512	*	3			grandeur:depense soin:soins-dentaires-hors-protheses unite:euro
-p113-t512	*	4			grandeur:part-de-la-depense soin:soins-dentaires-hors-protheses unite:pourcentage
-p113-t512	*	5			grandeur:depense soin:protheses-dentaires unite:euro
-p113-t512	*	6			grandeur:part-de-la-depense soin:protheses-dentaires unite:pourcentage
+p113-t512	*	*			exercice:2025 grandeur:depense statut:realisation
+p113-t512	*	1			soin:soins-et-protheses-dentaires unite:euro
+p113-t512	*	2			calcul:part soin:soins-et-protheses-dentaires unite:pourcentage
+p113-t512	*	3			soin:soins-dentaires-hors-protheses unite:euro
+p113-t512	*	4			calcul:part soin:soins-dentaires-hors-protheses unite:pourcentage
+p113-t512	*	5			soin:protheses-dentaires unite:euro
+p113-t512	*	6			calcul:part soin:protheses-dentaires unite:pourcentage
 p113-t512	0	*			financeur:securite-sociale
 p113-t512	1	*			financeur:administrations-publiques
 p113-t512	2	*			financeur:organismes-complementaires
@@ -210,13 +210,13 @@ p113-t512	4	3	8426000000	1000000
 p113-t512	4	4	100		
 p113-t512	4	5	7939000000	1000000	
 p113-t512	4	6	100		
-p114-t104	*	*			exercice:2025 soin:protheses-dentaires statut:realisation
-p114-t104	*	1			grandeur:depense panier:100-pour-cent-sante unite:euro
-p114-t104	*	2			grandeur:part-de-la-depense panier:100-pour-cent-sante unite:pourcentage
-p114-t104	*	3			grandeur:depense panier:tarifs-maitrises unite:euro
-p114-t104	*	4			grandeur:part-de-la-depense panier:tarifs-maitrises unite:pourcentage
-p114-t104	*	5			grandeur:depense panier:tarifs-libres unite:euro
-p114-t104	*	6			grandeur:part-de-la-depense panier:tarifs-libres unite:pourcentage
+p114-t104	*	*			exercice:2025 grandeur:depense soin:protheses-dentaires statut:realisation
+p114-t104	*	1			panier:100-pour-cent-sante unite:euro
+p114-t104	*	2			calcul:part panier:100-pour-cent-sante unite:pourcentage
+p114-t104	*	3			panier:tarifs-maitrises unite:euro
+p114-t104	*	4			calcul:part panier:tarifs-maitrises unite:pourcentage
+p114-t104	*	5			panier:tarifs-libres unite:euro
+p114-t104	*	6			calcul:part panier:tarifs-libres unite:pourcentage
 p114-t104	0	*			financeur:securite-sociale
 p114-t104	1	*			financeur:complementaire-sante-solidaire
 p114-t104	2	*			financeur:administrations-publiques
@@ -261,9 +261,9 @@ p154-t096	*	3			exercice:2022
 p154-t096	*	4			exercice:2023
 p154-t096	*	5			exercice:2024
 p154-t096	*	6			exercice:2025
-p154-t096	*	7			exercice:2025 grandeur:evolution-annuelle-de-la-depense unite:pourcentage
-p154-t096	*	8			grandeur:evolution-annuelle-moyenne-de-la-depense periode:2015-2024 unite:pourcentage
-p154-t096	*	9			exercice:2025 grandeur:part-de-la-consommation unite:pourcentage
+p154-t096	*	7			calcul:evolution-annuelle exercice:2025 grandeur:depense unite:pourcentage
+p154-t096	*	8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024 unite:pourcentage
+p154-t096	*	9			calcul:part exercice:2025 grandeur:consommation unite:pourcentage
 p154-t096	0	*			soin:optique-medicale
 p154-t096	1	*			panier:100-pour-cent-sante soin:optique-medicale
 p154-t096	2	*			soin:verres
@@ -273,9 +273,9 @@ p154-t096	5	*			soin:montures
 p154-t096	6	*			panier:100-pour-cent-sante soin:montures
 p154-t096	7	*			panier:tarifs-libres soin:montures
 p154-t096	8	*			soin:lentilles-correctrices
-p154-t096	9	*			grandeur:evolution-annuelle-de-la-depense soin:optique-medicale unite:pourcentage
-p154-t096	10	*			grandeur:evolution-annuelle-du-volume soin:optique-medicale unite:pourcentage
-p154-t096	11	*			grandeur:evolution-annuelle-des-prix soin:optique-medicale unite:pourcentage
+p154-t096	9	*			calcul:evolution-annuelle grandeur:depense soin:optique-medicale unite:pourcentage
+p154-t096	10	*			calcul:evolution-annuelle grandeur:volume soin:optique-medicale unite:pourcentage
+p154-t096	11	*			calcul:evolution-annuelle grandeur:prix soin:optique-medicale unite:pourcentage
 p154-t096	0	1	6598000000	1000000	grandeur:depense unite:euro
 p154-t096	0	2	7568000000	1000000	grandeur:depense unite:euro
 p154-t096	0	3	7590000000	1000000	grandeur:depense unite:euro
@@ -369,15 +369,15 @@ p154-t096	11	3	0.8
 p154-t096	11	4	2.4		
 p154-t096	11	5	1.4		
 p154-t096	11	6	0		
-p155-t211	*	*			exercice:2025 statut:realisation
-p155-t211	*	1			grandeur:depense soin:optique-medicale unite:euro
-p155-t211	*	2			grandeur:part-de-la-depense soin:optique-medicale unite:pourcentage
-p155-t211	*	3			grandeur:depense panier:100-pour-cent-sante soin:optique-medicale unite:euro
-p155-t211	*	4			grandeur:part-de-la-depense panier:100-pour-cent-sante soin:optique-medicale unite:pourcentage
-p155-t211	*	5			grandeur:depense panier:tarifs-libres soin:optique-medicale unite:euro
-p155-t211	*	6			grandeur:part-de-la-depense panier:tarifs-libres soin:optique-medicale unite:pourcentage
-p155-t211	*	7			grandeur:depense soin:lentilles-correctrices unite:euro
-p155-t211	*	8			grandeur:part-de-la-depense soin:lentilles-correctrices unite:pourcentage
+p155-t211	*	*			exercice:2025 grandeur:depense statut:realisation
+p155-t211	*	1			soin:optique-medicale unite:euro
+p155-t211	*	2			calcul:part soin:optique-medicale unite:pourcentage
+p155-t211	*	3			panier:100-pour-cent-sante soin:optique-medicale unite:euro
+p155-t211	*	4			calcul:part panier:100-pour-cent-sante soin:optique-medicale unite:pourcentage
+p155-t211	*	5			panier:tarifs-libres soin:optique-medicale unite:euro
+p155-t211	*	6			calcul:part panier:tarifs-libres soin:optique-medicale unite:pourcentage
+p155-t211	*	7			soin:lentilles-correctrices unite:euro
+p155-t211	*	8			calcul:part soin:lentilles-correctrices unite:pourcentage
 p155-t211	0	*			financeur:securite-sociale
 p155-t211	1	*			financeur:complementaire-sante-solidaire
 p155-t211	2	*			financeur:administrations-publiques
@@ -430,14 +430,14 @@ p158-t084	*	3			exercice:2022
 p158-t084	*	4			exercice:2023
 p158-t084	*	5			exercice:2024
 p158-t084	*	6			exercice:2025
-p158-t084	*	7			exercice:2025 grandeur:evolution-annuelle-de-la-depense unite:pourcentage
-p158-t084	*	8			grandeur:evolution-annuelle-moyenne-de-la-depense periode:2015-2024 unite:pourcentage
-p158-t084	*	9			exercice:2025 grandeur:part-de-la-consommation unite:pourcentage
+p158-t084	*	7			calcul:evolution-annuelle exercice:2025 grandeur:depense unite:pourcentage
+p158-t084	*	8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024 unite:pourcentage
+p158-t084	*	9			calcul:part exercice:2025 grandeur:consommation unite:pourcentage
 p158-t084	1	*			panier:100-pour-cent-sante
 p158-t084	2	*			panier:tarifs-libres
-p158-t084	3	*			grandeur:evolution-annuelle-de-la-depense unite:pourcentage
-p158-t084	4	*			grandeur:evolution-annuelle-du-volume unite:pourcentage
-p158-t084	5	*			grandeur:evolution-annuelle-des-prix unite:pourcentage
+p158-t084	3	*			calcul:evolution-annuelle grandeur:depense unite:pourcentage
+p158-t084	4	*			calcul:evolution-annuelle grandeur:volume unite:pourcentage
+p158-t084	5	*			calcul:evolution-annuelle grandeur:prix unite:pourcentage
 p158-t084	0	1	951000000	1000000	grandeur:depense unite:euro
 p158-t084	0	2	2021000000	1000000	grandeur:depense unite:euro
 p158-t084	0	3	1975000000	1000000	grandeur:depense unite:euro
@@ -481,13 +481,13 @@ p158-t084	5	3	-0.1
 p158-t084	5	4	1.3		
 p158-t084	5	5	0.2		
 p158-t084	5	6	0.1		
-p159-t363	*	*			exercice:2025 soin:audioprotheses statut:realisation
-p159-t363	*	1			grandeur:depense unite:euro
-p159-t363	*	2			grandeur:part-de-la-depense unite:pourcentage
-p159-t363	*	3			grandeur:depense panier:100-pour-cent-sante unite:euro
-p159-t363	*	4			grandeur:part-de-la-depense panier:100-pour-cent-sante unite:pourcentage
-p159-t363	*	5			grandeur:depense panier:tarifs-libres unite:euro
-p159-t363	*	6			grandeur:part-de-la-depense panier:tarifs-libres unite:pourcentage
+p159-t363	*	*			exercice:2025 grandeur:depense soin:audioprotheses statut:realisation
+p159-t363	*	1			unite:euro
+p159-t363	*	2			calcul:part unite:pourcentage
+p159-t363	*	3			panier:100-pour-cent-sante unite:euro
+p159-t363	*	4			calcul:part panier:100-pour-cent-sante unite:pourcentage
+p159-t363	*	5			panier:tarifs-libres unite:euro
+p159-t363	*	6			calcul:part panier:tarifs-libres unite:pourcentage
 p159-t363	0	*			financeur:securite-sociale
 p159-t363	1	*			financeur:complementaire-sante-solidaire
 p159-t363	2	*			financeur:administrations-publiques

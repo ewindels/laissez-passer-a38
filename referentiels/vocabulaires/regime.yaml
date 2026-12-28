@@ -24,3 +24,5 @@ valeurs:
     nom: "Ensemble des régimes de salariés"
   anciens-non-salaries:
     nom: "Ensemble des régimes de non-salariés"
+  regime-minier:
+    nom: Régime minier

@@ -3,17 +3,17 @@ p134-t115	*	*			dispositif:compte-personnel-de-formation exercice:2022 statut:re
 p134-t115	*	4			situation:inscrits-a-france-travail
 p134-t115	*	6			situation:non-inscrits-a-france-travail
 p134-t115	1	*			grandeur:entrees-en-formation unite:nombre
-p134-t115	3	*			grandeur:part-de-beneficiaires population:femmes unite:pourcentage
-p134-t115	4	*			grandeur:part-de-beneficiaires population:hommes unite:pourcentage
-p134-t115	6	*			grandeur:part-de-beneficiaires population:moins-de-25-ans unite:pourcentage
-p134-t115	7	*			grandeur:part-de-beneficiaires population:25-39-ans unite:pourcentage
-p134-t115	8	*			grandeur:part-de-beneficiaires population:40-49-ans unite:pourcentage
-p134-t115	9	*			grandeur:part-de-beneficiaires population:50-ans-ou-plus unite:pourcentage
-p134-t115	11	*			grandeur:part-de-beneficiaires population:prequalification-bepc-ou-sans-diplome unite:pourcentage
-p134-t115	12	*			grandeur:part-de-beneficiaires population:cap-ou-bep unite:pourcentage
-p134-t115	13	*			grandeur:part-de-beneficiaires population:baccalaureat-ou-brevet-professionnel unite:pourcentage
-p134-t115	14	*			grandeur:part-de-beneficiaires population:bac-2-ou-superieur unite:pourcentage
-p134-t115	15	*			grandeur:part-de-beneficiaires population:diplome-non-renseigne unite:pourcentage
+p134-t115	3	*			calcul:part grandeur:beneficiaires sexe:femmes unite:pourcentage
+p134-t115	4	*			calcul:part grandeur:beneficiaires sexe:hommes unite:pourcentage
+p134-t115	6	*			age:moins-de-25 calcul:part grandeur:beneficiaires unite:pourcentage
+p134-t115	7	*			age:25-39 calcul:part grandeur:beneficiaires unite:pourcentage
+p134-t115	8	*			age:40-49 calcul:part grandeur:beneficiaires unite:pourcentage
+p134-t115	9	*			age:50-et-plus calcul:part grandeur:beneficiaires unite:pourcentage
+p134-t115	11	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires unite:pourcentage
+p134-t115	12	*			calcul:part diplome:niveau-3 grandeur:beneficiaires unite:pourcentage
+p134-t115	13	*			calcul:part diplome:niveau-4 grandeur:beneficiaires unite:pourcentage
+p134-t115	14	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires unite:pourcentage
+p134-t115	15	*			calcul:part diplome:non-renseigne grandeur:beneficiaires unite:pourcentage
 p134-t115	1	2	1813611		
 p134-t115	1	4	527636		
 p134-t115	1	6	1285975		
@@ -50,12 +50,12 @@ p134-t115	14	6	38.1
 p134-t115	15	2	0.2		
 p134-t115	15	4	0.2		
 p134-t115	15	6	0.2		
-p134-t115	17	6	14.9		grandeur:part-de-beneficiaires population:ingenieurs-et-cadres unite:pourcentage
-p134-t115	18	6	85.1		grandeur:part-de-beneficiaires population:non-cadres unite:pourcentage
+p134-t115	17	6	14.9		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
+p134-t115	18	6	85.1		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires unite:pourcentage
 p135-t255	*	*			dispositif:compte-personnel-de-formation statut:realisation
-p135-t255	*	1			exercice:2021 grandeur:montant-moyen unite:euro
+p135-t255	*	1			calcul:moyenne exercice:2021 grandeur:montant unite:euro
 p135-t255	*	2			exercice:2021 grandeur:duree-moyenne-de-formation unite:heure
-p135-t255	*	3			exercice:2022 grandeur:montant-moyen unite:euro
+p135-t255	*	3			calcul:moyenne exercice:2022 grandeur:montant unite:euro
 p135-t255	*	4			exercice:2022 grandeur:duree-moyenne-de-formation unite:heure
 p135-t255	0	*			situation:inscrits-a-france-travail
 p135-t255	1	*			situation:non-inscrits-a-france-travail

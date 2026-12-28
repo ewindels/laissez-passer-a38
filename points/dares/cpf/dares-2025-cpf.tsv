@@ -1,10 +1,10 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p002-t074	*	*			dispositif:compte-personnel-de-formation statut:realisation unite:pourcentage
-p002-t074	*	1			exercice:2023 grandeur:part-des-entrees-en-formation
-p002-t074	*	2			exercice:2024 grandeur:part-des-entrees-en-formation
-p002-t074	*	3			exercice:2025 grandeur:part-des-entrees-en-formation
-p002-t074	*	4			exercice:2024 grandeur:evolution-annuelle-des-entrees-en-formation
-p002-t074	*	5			exercice:2025 grandeur:evolution-annuelle-des-entrees-en-formation
+p002-t074	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation statut:realisation unite:pourcentage
+p002-t074	*	1			calcul:part exercice:2023
+p002-t074	*	2			calcul:part exercice:2024
+p002-t074	*	3			calcul:part exercice:2025
+p002-t074	*	4			calcul:evolution-annuelle exercice:2024
+p002-t074	*	5			calcul:evolution-annuelle exercice:2025
 p002-t074	0	*			formation:transports-manutention-magasinage
 p002-t074	1	*			formation:permis-b
 p002-t074	2	*			formation:permis-moto
@@ -129,31 +129,31 @@ p002-t074	20	2	100
 p002-t074	20	3	100		
 p002-t074	20	4	4		
 p002-t074	20	5	-11		
-p003-t074	*	*			dispositif:compte-personnel-de-formation statut:realisation unite:pourcentage
-p003-t074	*	1			exercice:2023 grandeur:part-de-beneficiaires
-p003-t074	*	2			exercice:2024 grandeur:part-de-beneficiaires
-p003-t074	*	3			exercice:2025 grandeur:part-de-beneficiaires
-p003-t074	*	4			exercice:2024 grandeur:evolution-annuelle-des-beneficiaires
-p003-t074	*	5			exercice:2025 grandeur:evolution-annuelle-des-beneficiaires
-p003-t074	1	*			population:femmes
-p003-t074	2	*			population:hommes
-p003-t074	4	*			population:moins-de-30-ans
-p003-t074	5	*			population:30-ans-et-plus
-p003-t074	6	*			population:30-39-ans
-p003-t074	7	*			population:40-49-ans
-p003-t074	8	*			population:50-59-ans
-p003-t074	9	*			population:60-ans-ou-plus
-p003-t074	11	*			population:inferieur-au-baccalaureat
-p003-t074	12	*			population:sans-niveau-specifique
-p003-t074	13	*			population:niveau-3
-p003-t074	14	*			population:baccalaureat-et-plus
-p003-t074	15	*			population:niveau-4
-p003-t074	16	*			population:niveau-5
-p003-t074	17	*			population:niveau-6
-p003-t074	18	*			population:niveaux-7-et-8
-p003-t074	20	*			population:residents-d-ile-de-france
-p003-t074	21	*			population:residents-des-autres-regions-metropolitaines
-p003-t074	22	*			population:residents-des-dom-tom
+p003-t074	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires statut:realisation unite:pourcentage
+p003-t074	*	1			calcul:part exercice:2023
+p003-t074	*	2			calcul:part exercice:2024
+p003-t074	*	3			calcul:part exercice:2025
+p003-t074	*	4			calcul:evolution-annuelle exercice:2024
+p003-t074	*	5			calcul:evolution-annuelle exercice:2025
+p003-t074	1	*			sexe:femmes
+p003-t074	2	*			sexe:hommes
+p003-t074	4	*			age:moins-de-30
+p003-t074	5	*			age:30-et-plus
+p003-t074	6	*			age:30-39
+p003-t074	7	*			age:40-49
+p003-t074	8	*			age:50-59
+p003-t074	9	*			age:60-et-plus
+p003-t074	11	*			diplome:inferieur-au-baccalaureat
+p003-t074	12	*			diplome:sans-niveau-specifique
+p003-t074	13	*			diplome:niveau-3
+p003-t074	14	*			diplome:baccalaureat-et-plus
+p003-t074	15	*			diplome:niveau-4
+p003-t074	16	*			diplome:niveau-5
+p003-t074	17	*			diplome:niveau-6
+p003-t074	18	*			diplome:niveaux-7-et-8
+p003-t074	20	*			territoire:ile-de-france
+p003-t074	21	*			territoire:autres-regions-metropolitaines
+p003-t074	22	*			territoire:dom-tom
 p003-t074	24	*			situation:inscrits-a-france-travail
 p003-t074	25	*			situation:non-inscrits-a-france-travail
 p003-t074	1	1	49		

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p059-t529	*	*			exercice:2024 grandeur:montant-mensuel-moyen statut:realisation unite:euro
+p059-t529	*	*			calcul:moyenne-mensuelle exercice:2024 grandeur:montant statut:realisation unite:euro
 p059-t529	0	1	120		prestation:minimum-contributif regime:regime-general
 p059-t529	0	2	50		prestation:minimum-contributif regime:msa
 p059-t529	0	3	180		prestation:minimum-garanti regime:sre
@@ -162,4 +162,4 @@ p061-t372	2	12	125400		exercice:2023
 p061-t372	2	13	87500		exercice:2024
 p063-t317	*	*			exercice:2025 prestation:majoration-exceptionnelle-de-pension regime:regime-general statut:realisation
 p063-t317	2	1	1279428		grandeur:beneficiaires unite:retraite
-p063-t317	2	4	53.02		grandeur:montant-mensuel-moyen unite:euro
+p063-t317	2	4	53.02		calcul:moyenne-mensuelle grandeur:montant unite:euro

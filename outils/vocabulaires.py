@@ -46,6 +46,8 @@ def forme(nom, v):
         es.append("`cle` doit être le nom du fichier, en minuscules et tirets")
     if not isinstance(v.get("sens"), str) or not v["sens"].strip():
         es.append("`sens` dit ce que la clé veut dire")
+    if v.get("cle") != "unite" and (not isinstance(v.get("absent"), str) or not v["absent"].strip()):
+        es.append("`absent` dit ce que veut dire l'absence de la clé")
     valeurs = v.get("valeurs")
     if v.get("ouvert"):
         if valeurs is not None:

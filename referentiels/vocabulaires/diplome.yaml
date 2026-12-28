@@ -1,0 +1,38 @@
+cle: diplome
+sens: le niveau de diplôme des personnes que compte ou que concerne la valeur
+absent: tous les niveaux de diplôme
+valeurs:
+  inferieur-au-baccalaureat:
+    nom: Diplôme inférieur au baccalauréat
+  sans-niveau-specifique:
+    nom: Sans niveau spécifique ou préqualification
+  sans-diplome-ou-bepc:
+    nom: Sans diplôme ou BEPC
+  prequalification:
+    nom: Préqualification
+  prequalification-bepc-ou-sans-diplome:
+    nom: Préqualification, BEPC ou sans diplôme
+  niveau-3:
+    nom: Diplôme de niveau 3 (CAP, BEP)
+    motifs:
+    - ^cap ou bep$
+    - ^niveau 3\b
+  niveau-4:
+    nom: Diplôme de niveau 4 (baccalauréat, BP, BT)
+    motifs:
+    - ^baccalaureat ou brevet professionnel$
+    - ^niveau 4\b
+  niveau-5:
+    nom: Diplôme de niveau 5 (BTS, DUT, DEUG)
+  niveau-6:
+    nom: Diplôme de niveau 6 (licence, maîtrise)
+  niveaux-7-et-8:
+    nom: Diplôme de niveau 7 ou 8 (bac + 5 et plus)
+  baccalaureat-et-plus:
+    nom: Baccalauréat et plus
+  bac-2-ou-superieur:
+    nom: Bac + 2 ou supérieur
+  non-renseigne:
+    nom: Diplôme non renseigné
+    motifs:
+    - ^(niveau de )?diplome non renseigne$

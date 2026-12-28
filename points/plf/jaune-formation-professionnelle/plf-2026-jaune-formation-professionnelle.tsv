@@ -5,8 +5,8 @@ p097-t511	0	1	2580000000	1000000000	exercice:2021 statut:realisation
 p097-t511	0	2	2400000000	1000000000	exercice:2022 statut:realisation
 p097-t511	0	3	1930000000	1000000000	exercice:2023 statut:realisation
 p097-t511	0	4	2040000000	1000000000	exercice:2024 statut:realisation
-p097-t511	0	5	1850000000	1000000000	edition:2026 exercice:2025 methode:estimation-basse publication:plf statut:prevision
-p097-t511	0	6	1900000000	1000000000	edition:2026 exercice:2025 methode:estimation-haute publication:plf statut:prevision
+p097-t511	0	5	1850000000	1000000000	edition:2026 exercice:2025 publication:plf scenario:estimation-basse statut:prevision
+p097-t511	0	6	1900000000	1000000000	edition:2026 exercice:2025 publication:plf scenario:estimation-haute statut:prevision
 p153-t428	*	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:entrees-en-formation statut:realisation unite:nombre
 p153-t428	0	1	472000		situation:inscrits-a-france-travail
 p153-t428	1	1	914900		situation:non-inscrits-a-france-travail
@@ -15,17 +15,17 @@ p154-t112	*	*			dispositif:compte-personnel-de-formation exercice:2024 statut:re
 p154-t112	*	2			situation:inscrits-a-france-travail
 p154-t112	*	3			situation:non-inscrits-a-france-travail
 p154-t112	0	*			grandeur:entrees-en-formation unite:nombre
-p154-t112	2	*			grandeur:part-de-beneficiaires population:femmes unite:pourcentage
-p154-t112	3	*			grandeur:part-de-beneficiaires population:hommes unite:pourcentage
-p154-t112	5	*			grandeur:part-de-beneficiaires population:moins-de-25-ans unite:pourcentage
-p154-t112	6	*			grandeur:part-de-beneficiaires population:25-39-ans unite:pourcentage
-p154-t112	7	*			grandeur:part-de-beneficiaires population:40-49-ans unite:pourcentage
-p154-t112	8	*			grandeur:part-de-beneficiaires population:50-ans-ou-plus unite:pourcentage
-p154-t112	10	*			grandeur:part-de-beneficiaires population:prequalification-bepc-ou-sans-diplome unite:pourcentage
-p154-t112	11	*			grandeur:part-de-beneficiaires population:cap-ou-bep unite:pourcentage
-p154-t112	12	*			grandeur:part-de-beneficiaires population:baccalaureat-ou-brevet-professionnel unite:pourcentage
-p154-t112	13	*			grandeur:part-de-beneficiaires population:bac-2-ou-superieur unite:pourcentage
-p154-t112	14	*			grandeur:part-de-beneficiaires population:diplome-non-renseigne unite:pourcentage
+p154-t112	2	*			calcul:part grandeur:beneficiaires sexe:femmes unite:pourcentage
+p154-t112	3	*			calcul:part grandeur:beneficiaires sexe:hommes unite:pourcentage
+p154-t112	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires unite:pourcentage
+p154-t112	6	*			age:25-39 calcul:part grandeur:beneficiaires unite:pourcentage
+p154-t112	7	*			age:40-49 calcul:part grandeur:beneficiaires unite:pourcentage
+p154-t112	8	*			age:50-et-plus calcul:part grandeur:beneficiaires unite:pourcentage
+p154-t112	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires unite:pourcentage
+p154-t112	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires unite:pourcentage
+p154-t112	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires unite:pourcentage
+p154-t112	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires unite:pourcentage
+p154-t112	14	*			calcul:part diplome:non-renseigne grandeur:beneficiaires unite:pourcentage
 p154-t112	0	1	1386900		
 p154-t112	0	2	472000		
 p154-t112	0	3	914900		

@@ -116,14 +116,14 @@ p033-t150	1	3	1677114
 p033-t150	1	4	1253406		
 p033-t150	1	5	1327462		
 p033-t150	1	6	1204643		
-p033-t616	*	*			administration:france-competences statut:realisation
+p033-t616	*	*			administration:france-competences grandeur:depense statut:realisation
 p033-t616	*	1			exercice:2022
 p033-t616	*	2			exercice:2023
 p033-t616	*	3			exercice:2024
 p033-t616	*	4			exercice:2025
-p033-t616	0	*			dispositif:compte-personnel-de-formation grandeur:depense unite:euro
-p033-t616	1	*			grandeur:depense unite:euro
-p033-t616	2	*			dispositif:compte-personnel-de-formation grandeur:part-de-la-depense unite:pourcentage
+p033-t616	0	*			dispositif:compte-personnel-de-formation unite:euro
+p033-t616	1	*			unite:euro
+p033-t616	2	*			calcul:part dispositif:compte-personnel-de-formation unite:pourcentage
 p033-t616	0	1	2086000000	1000000	
 p033-t616	0	2	1839000000	1000000	
 p033-t616	0	3	1898000000	1000000	
@@ -146,8 +146,8 @@ p034-t647	0	5	673000000	1000000	etape:plf exercice:2026
 p056-t135	*	*			dispositif:compte-personnel-de-formation exercice:2025 statut:realisation
 p056-t135	*	1			grandeur:dossiers unite:nombre
 p056-t135	*	2			grandeur:depense unite:euro
-p056-t135	*	3			grandeur:montant-moyen unite:euro
-p056-t135	*	4			grandeur:montant-horaire-moyen unite:euro
+p056-t135	*	3			calcul:moyenne grandeur:montant unite:euro
+p056-t135	*	4			calcul:moyenne-horaire grandeur:montant unite:euro
 p056-t135	0	*			formation:permis-b
 p056-t135	1	*			formation:bilans-de-competences
 p056-t135	2	*			formation:vae
@@ -251,8 +251,8 @@ p056-t135	19	4	74.1
 p057-t217	*	*			dispositif:compte-personnel-de-formation exercice:2025 statut:realisation
 p057-t217	*	1			grandeur:dossiers unite:nombre
 p057-t217	*	2			grandeur:depense unite:euro
-p057-t217	*	3			grandeur:montant-moyen unite:euro
-p057-t217	*	4			grandeur:montant-horaire-moyen unite:euro
+p057-t217	*	3			calcul:moyenne grandeur:montant unite:euro
+p057-t217	*	4			calcul:moyenne-horaire grandeur:montant unite:euro
 p057-t217	0	*			formation:transports-manutention-magasinage
 p057-t217	1	*			formation:langues-vivantes
 p057-t217	2	*			formation:orientation-et-insertion
@@ -361,7 +361,7 @@ p061-t296	*	4			exercice:2023
 p061-t296	*	5			exercice:2024
 p061-t296	*	6			exercice:2025
 p061-t296	0	*			grandeur:cout-pedagogique
-p061-t296	1	*			grandeur:montant-moyen
+p061-t296	1	*			calcul:moyenne grandeur:montant
 p061-t296	0	1	1377000000	1000000	
 p061-t296	0	2	3175000000	1000000	
 p061-t296	0	3	2998000000	1000000	
@@ -374,12 +374,12 @@ p061-t296	1	3	1438
 p061-t296	1	4	1559		
 p061-t296	1	5	1587		
 p061-t296	1	6	1777		
-p062-t144	*	*			dispositif:compte-personnel-de-formation exercice:2023 statut:realisation unite:euro
+p062-t144	*	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:montant statut:realisation unite:euro
 p062-t144	*	1			formation:rncp
 p062-t144	*	2			formation:repertoire-specifique
 p062-t144	*	3			formation:non-certifiantes
-p062-t144	0	*			grandeur:montant-moyen
-p062-t144	1	*			grandeur:montant-horaire-moyen
+p062-t144	0	*			calcul:moyenne
+p062-t144	1	*			calcul:moyenne-horaire
 p062-t144	0	1	2208		
 p062-t144	0	2	1549		
 p062-t144	0	3	1229		
@@ -388,17 +388,17 @@ p062-t144	1	2	46
 p062-t144	1	3	55		
 p064-t131	*	*			dispositif:compte-personnel-de-formation statut:realisation
 p064-t131	*	1			exercice:2020 grandeur:cout-pedagogique unite:euro
-p064-t131	*	2			exercice:2020 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	2			calcul:part exercice:2020 grandeur:depense unite:pourcentage
 p064-t131	*	3			exercice:2021 grandeur:cout-pedagogique unite:euro
-p064-t131	*	4			exercice:2021 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	4			calcul:part exercice:2021 grandeur:depense unite:pourcentage
 p064-t131	*	5			exercice:2022 grandeur:cout-pedagogique unite:euro
-p064-t131	*	6			exercice:2022 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	6			calcul:part exercice:2022 grandeur:depense unite:pourcentage
 p064-t131	*	7			exercice:2023 grandeur:cout-pedagogique unite:euro
-p064-t131	*	8			exercice:2023 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	8			calcul:part exercice:2023 grandeur:depense unite:pourcentage
 p064-t131	*	9			exercice:2024 grandeur:cout-pedagogique unite:euro
-p064-t131	*	10			exercice:2024 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	10			calcul:part exercice:2024 grandeur:depense unite:pourcentage
 p064-t131	*	11			exercice:2025 grandeur:cout-pedagogique unite:euro
-p064-t131	*	12			exercice:2025 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	12			calcul:part exercice:2025 grandeur:depense unite:pourcentage
 p064-t131	0	*			formation:repertoire-specifique
 p064-t131	1	*			formation:rncp
 p064-t131	2	*			formation:autres-actions

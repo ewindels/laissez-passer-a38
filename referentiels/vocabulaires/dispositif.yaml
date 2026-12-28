@@ -1,6 +1,6 @@
 cle: dispositif
-sens: un dispositif fiscal hors dépense fiscale ou d'exonération de cotisations sociales
-absent: tous les dispositifs (le total d'une catégorie)
+sens: un dispositif de politique publique ou fiscal (hors dépense fiscale, prestation sociale et total de catégorie d'exonérations)
+absent: tous les dispositifs (ou une catégorie dans `categorie-exoneration`)
 # Noms et motifs tirés des annexes « exonérations » du PLFSS (annexe 5 jusqu'en 2022, annexe 4 ensuite). Un
 # dispositif renommé reçoit un motif de plus, pas une valeur de plus, tant que son périmètre ne change pas.
 valeurs:
@@ -633,8 +633,6 @@ valeurs:
     nom: Restriction des permis de conduire au CPF
   subvention-a-france-competences:
     nom: Subvention à France compétences
-  allegements-generaux:
-    nom: Allègements généraux de cotisations
   passage-aux-35-heures:
     nom: Passage aux 35 heures
   passage-aux-35-heures-avec-aide:
@@ -731,8 +729,6 @@ valeurs:
     nom: "Formations hors CPF autonome"
   plan-de-developpement-des-competences:
     nom: "Plan de développement des compétences"
-  contrat-d-apprentissage:
-    nom: "Contrat d'apprentissage"
   projet-de-transition-professionnelle:
     nom: "Projet de transition professionnelle"
   formation-des-personnes-en-recherche-d-emploi:

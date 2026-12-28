@@ -4,32 +4,32 @@ p165-t378	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-comple
 p165-t378	*	2			grandeur:duree-annuelle-du-travail temps-de-travail:temps-partiel unite:heure
 p165-t378	*	3			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
 p165-t378	*	4			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-partiel unite:heure
-p165-t378	*	5			grandeur:part-a-temps-partiel unite:pourcentage
+p165-t378	*	5			calcul:part grandeur:effectifs temps-de-travail:temps-partiel unite:pourcentage
 p165-t378	0	*			employeur:fonction-publique-hors-enseignants
 p165-t378	1	*			employeur:fonction-publique-de-l-etat-hors-enseignants
 p165-t378	2	*			employeur:fonction-publique-territoriale
 p165-t378	3	*			employeur:fonction-publique-hospitaliere
-p165-t378	6	*			employeur:fonction-publique-hors-enseignants population:femmes
-p165-t378	7	*			employeur:fonction-publique-hors-enseignants population:hommes
-p165-t378	9	*			employeur:fonction-publique-hors-enseignants population:cadres-et-professions-intellectuelles-superieures
-p165-t378	10	*			employeur:fonction-publique-hors-enseignants population:professions-intermediaires
-p165-t378	11	*			employeur:fonction-publique-hors-enseignants population:employes-et-ouvriers
-p165-t378	13	*			employeur:fonction-publique-hors-enseignants population:fonctionnaires
-p165-t378	14	*			employeur:fonction-publique-hors-enseignants population:contractuels
-p165-t378	15	*			employeur:fonction-publique-hors-enseignants population:autres-statuts
-p165-t378	17	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-action-sociale
-p165-t378	18	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-administration
-p165-t378	19	*			employeur:fonction-publique-hors-enseignants population:metiers-du-batiment-et-des-travaux-publics
-p165-t378	20	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-entretien-et-de-la-maintenance
-p165-t378	21	*			employeur:fonction-publique-hors-enseignants population:metiers-des-espaces-verts
-p165-t378	22	*			employeur:fonction-publique-hors-enseignants population:metiers-des-finances-publiques
-p165-t378	23	*			employeur:fonction-publique-hors-enseignants population:metiers-de-l-education-hors-enseignants
-p165-t378	24	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-justice
-p165-t378	25	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-securite-et-de-la-defense
-p165-t378	26	*			employeur:fonction-publique-hors-enseignants population:metiers-des-services-a-la-personne
-p165-t378	27	*			employeur:fonction-publique-hors-enseignants population:metiers-des-soins
-p165-t378	28	*			employeur:fonction-publique-hors-enseignants population:metiers-du-sport-et-de-la-culture
-p165-t378	29	*			employeur:fonction-publique-hors-enseignants population:metiers-de-la-technique-et-des-transports
+p165-t378	6	*			employeur:fonction-publique-hors-enseignants sexe:femmes
+p165-t378	7	*			employeur:fonction-publique-hors-enseignants sexe:hommes
+p165-t378	9	*			categorie-sociale:cadres-et-professions-intellectuelles-superieures employeur:fonction-publique-hors-enseignants
+p165-t378	10	*			categorie-sociale:professions-intermediaires employeur:fonction-publique-hors-enseignants
+p165-t378	11	*			categorie-sociale:employes-et-ouvriers employeur:fonction-publique-hors-enseignants
+p165-t378	13	*			categorie-sociale:fonctionnaires employeur:fonction-publique-hors-enseignants
+p165-t378	14	*			categorie-sociale:contractuels employeur:fonction-publique-hors-enseignants
+p165-t378	15	*			categorie-sociale:autres-statuts employeur:fonction-publique-hors-enseignants
+p165-t378	17	*			categorie-sociale:metiers-de-l-action-sociale employeur:fonction-publique-hors-enseignants
+p165-t378	18	*			categorie-sociale:metiers-de-l-administration employeur:fonction-publique-hors-enseignants
+p165-t378	19	*			categorie-sociale:metiers-du-batiment-et-des-travaux-publics employeur:fonction-publique-hors-enseignants
+p165-t378	20	*			categorie-sociale:metiers-de-l-entretien-et-de-la-maintenance employeur:fonction-publique-hors-enseignants
+p165-t378	21	*			categorie-sociale:metiers-des-espaces-verts employeur:fonction-publique-hors-enseignants
+p165-t378	22	*			categorie-sociale:metiers-des-finances-publiques employeur:fonction-publique-hors-enseignants
+p165-t378	23	*			categorie-sociale:metiers-de-l-education-hors-enseignants employeur:fonction-publique-hors-enseignants
+p165-t378	24	*			categorie-sociale:metiers-de-la-justice employeur:fonction-publique-hors-enseignants
+p165-t378	25	*			categorie-sociale:metiers-de-la-securite-et-de-la-defense employeur:fonction-publique-hors-enseignants
+p165-t378	26	*			categorie-sociale:metiers-des-services-a-la-personne employeur:fonction-publique-hors-enseignants
+p165-t378	27	*			categorie-sociale:metiers-des-soins employeur:fonction-publique-hors-enseignants
+p165-t378	28	*			categorie-sociale:metiers-du-sport-et-de-la-culture employeur:fonction-publique-hors-enseignants
+p165-t378	29	*			categorie-sociale:metiers-de-la-technique-et-des-transports employeur:fonction-publique-hors-enseignants
 p165-t378	30	*			employeur:secteur-prive
 p165-t378	31	*			employeur:secteur-prive taille-d-entreprise:0-a-9-salaries
 p165-t378	32	*			employeur:secteur-prive taille-d-entreprise:10-a-49-salaries

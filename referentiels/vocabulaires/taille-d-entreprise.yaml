@@ -1,5 +1,5 @@
 cle: taille-d-entreprise
-sens: la taille des entreprises concernées, en salariés
+sens: la taille des entreprises concernées, en salariés ou en chiffre d'affaires
 absent: toutes les entreprises
 valeurs:
   0-a-9-salaries:
@@ -26,3 +26,8 @@ valeurs:
     nom: "500 salariés ou plus"
   50-a-499-salaries:
     nom: "50 à 499 salariés"
+  entreprises-de-moins-de-250-millions-d-euros-de-chiffre-d-affaires:
+    nom: Entreprises de moins de 250 millions d'euros de chiffre d'affaires
+  entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires:
+    nom: Entreprises de plus de 250 millions d'euros de chiffre d'affaires
+    # le taux normal de l'impôt sur les sociétés a baissé plus tard pour elles (2019 à 2021)

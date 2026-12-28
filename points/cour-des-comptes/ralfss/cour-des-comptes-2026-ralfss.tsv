@@ -2,10 +2,10 @@ tableau	rangee	colonne	valeur	facteur	tags
 p180-t197	*	*			dispositif:franchises-et-participations-forfaitaires statut:realisation unite:personne
 p180-t197	1	1	627000		grandeur:personnes-exemptees population:femmes-enceintes
 p180-t197	2	1	466000		grandeur:personnes-exemptees population:beneficiaires-de-l-aide-medicale-d-etat
-p180-t197	4	1	14007000		grandeur:personnes-exemptees population:enfants
-p180-t197	5	1	7440000		grandeur:personnes-exemptees population:beneficiaires-de-la-c2s
-p180-t197	6	1	217000		grandeur:personnes-exemptees population:assures-de-mayotte
-p180-t197	7	1	70000		grandeur:personnes-exemptees population:assures-du-regime-minier
+p180-t197	4	1	14007000		age:enfants grandeur:personnes-exemptees
+p180-t197	5	1	7440000		couverture:beneficiaires-de-la-c2s grandeur:personnes-exemptees
+p180-t197	6	1	217000		grandeur:personnes-exemptees territoire:mayotte
+p180-t197	7	1	70000		grandeur:personnes-exemptees regime:regime-minier
 p180-t197	8	1	1400		grandeur:personnes-exemptees population:titulaires-d-une-pension-militaire-d-invalidite
 p180-t197	11	1	48000000		grandeur:redevables
 p180-t408	*	*			grandeur:depense statut:realisation unite:euro
@@ -56,7 +56,7 @@ p181-t380	2	6	2054000000	1000000
 p181-t380	2	7	2290000000	1000000	
 p301-t208	*	*			exercice:2023 statut:realisation
 p301-t208	*	1			grandeur:beneficiaires unite:retraite
-p301-t208	*	2			grandeur:montant-mensuel-moyen unite:euro
+p301-t208	*	2			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p301-t208	*	3			grandeur:depense unite:euro
 p301-t208	0	*			prestation:minimum-contributif regime:regime-general
 p301-t208	1	*			prestation:minimum-contributif regime:msa
@@ -87,5 +87,5 @@ p301-t208	6	2	116
 p301-t208	6	3	9300000000	1000000000	
 p316-t222	*	*			exercice:2024 prestation:majoration-exceptionnelle-de-pension regime:regime-general statut:realisation
 p316-t222	0	1	1288974		grandeur:beneficiaires unite:retraite
-p316-t222	0	2	51		grandeur:montant-mensuel-moyen unite:euro
+p316-t222	0	2	51		calcul:moyenne-mensuelle grandeur:montant unite:euro
 p316-t222	0	3	800000000	1000000	grandeur:depense unite:euro

@@ -4,8 +4,8 @@ p064-t230	*	5			exercice:2020
 p064-t230	*	6			exercice:2021
 p064-t230	*	7			exercice:2022
 p064-t230	*	8			exercice:2023
-p064-t230	4	*			redevable:entreprises-de-moins-de-250-millions-d-euros-de-chiffre-d-affaires
-p064-t230	5	*			redevable:entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires
+p064-t230	4	*			taille-d-entreprise:entreprises-de-moins-de-250-millions-d-euros-de-chiffre-d-affaires
+p064-t230	5	*			taille-d-entreprise:entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires
 p064-t230	4	4	31		exercice:2019
 p064-t230	4	5	28		
 p064-t230	4	6	26.5		

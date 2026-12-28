@@ -1,16 +1,16 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p072-t151	*	*			exercice:2023 prestation:prime-d-activite statut:realisation
-p072-t151	*	2			grandeur:repartition-des-beneficiaires unite:pourcentage
-p072-t151	*	3			grandeur:montant-mensuel-moyen unite:euro
-p072-t151	0	*			situation:seul-sans-enfant
-p072-t151	1	*			situation:seul-avec-un-enfant
-p072-t151	2	*			situation:seul-avec-deux-enfants
-p072-t151	3	*			situation:seul-avec-trois-enfants
-p072-t151	4	*			situation:seul-avec-quatre-enfants-ou-plus
-p072-t151	5	*			situation:en-couple-sans-enfant
-p072-t151	6	*			situation:en-couple-avec-un-enfant
-p072-t151	7	*			situation:en-couple-avec-deux-enfants
-p072-t151	8	*			situation:en-couple-avec-trois-enfants
+p072-t151	*	2			calcul:part grandeur:beneficiaires repartition:profil unite:pourcentage
+p072-t151	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p072-t151	0	*			composition-familiale:seul-sans-enfant
+p072-t151	1	*			composition-familiale:seul-avec-un-enfant
+p072-t151	2	*			composition-familiale:seul-avec-deux-enfants
+p072-t151	3	*			composition-familiale:seul-avec-trois-enfants
+p072-t151	4	*			composition-familiale:seul-avec-quatre-enfants-ou-plus
+p072-t151	5	*			composition-familiale:en-couple-sans-enfant
+p072-t151	6	*			composition-familiale:en-couple-avec-un-enfant
+p072-t151	7	*			composition-familiale:en-couple-avec-deux-enfants
+p072-t151	8	*			composition-familiale:en-couple-avec-trois-enfants
 p072-t151	0	2	56		
 p072-t151	0	3	138.35		
 p072-t151	1	2	12		
@@ -32,7 +32,7 @@ p072-t151	8	3	244.39
 p115-t149	*	*			statut:realisation
 p115-t149	*	3			grandeur:part-du-pib unite:pourcentage
 p115-t149	*	4			grandeur:beneficiaires prestation:complement-de-revenu-des-travailleurs-modestes unite:allocataire
-p115-t149	*	5			grandeur:montant-moyen unite:euro
+p115-t149	*	5			calcul:moyenne grandeur:montant unite:euro
 p115-t149	0	*			exercice:2024 prestation:complement-de-revenu-des-travailleurs-modestes territoire:suede
 p115-t149	1	*			exercice:2022 prestation:complement-de-revenu-des-travailleurs-modestes territoire:canada
 p115-t149	2	*			exercice:2023 territoire:irlande

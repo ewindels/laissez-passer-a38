@@ -1,0 +1,8 @@
+cle: sexe
+sens: le sexe des personnes que compte ou que concerne la valeur
+absent: ensemble (femmes et hommes)
+valeurs:
+  femmes:
+    nom: Femmes
+  hommes:
+    nom: Hommes
