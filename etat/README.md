@@ -1,7 +1,8 @@
 # État du corpus
 
-Les problèmes que des détecteurs trouvent dans le corpus, document par document. Écrit par l'atelier
-(`a38md.etat`), jamais à la main, et mis à jour dans chaque *pull request* qui le change.
+Les problèmes que des détecteurs trouvent dans le corpus, document par document. Écrit par
+`python3 -m outils.etat` (`--depuis origin/main` en mode incrémental, ou sans option pour un recalcul complet),
+jamais à la main, et mis à jour dans chaque *pull request* qui le change.
 
 - `resume.md` : les points, et les anomalies par détecteur.
 - `documents/<chemin du document>.jsonl` : les anomalies d'un document. Un document sans anomalie n'a pas de fichier.
