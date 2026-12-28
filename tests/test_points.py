@@ -88,6 +88,17 @@ class TestPoints(unittest.TestCase):
         self.assertEqual(ancien["sens"]["depense-fiscale"], "200401")
         self.assertEqual(ancien["id"], nouveau["id"])
 
+    def test_unite_en_euros(self):
+        for texte, attendu in (
+            ("402 €", 402.0),
+            ("461 euros", 461.0),
+            ("2,26 Mds euros", 2.26),
+            ("3,5 millions d’euros", 3.5),
+            ("12 euros par mois", None),
+            ("2019 et 2020 euros", None),
+        ):
+            self.assertEqual(points.extraire_valeur(texte), (attendu, None), texte)
+
     def test_refus_forme(self):
         self.assertIn("en-tête", self.verifier_tmp("mauvais\n"))
         self.assertIn("6 colonnes", self.verifier_tmp(points.ENTETE + "\np001-t001\t0\t1\n"))
