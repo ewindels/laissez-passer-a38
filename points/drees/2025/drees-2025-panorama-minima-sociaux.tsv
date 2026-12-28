@@ -82,6 +82,33 @@ p072-t078	11	1	100		prestation:aide-a-la-vie-familiale-et-sociale
 p072-t078	12	1	10		prestation:allocation-equivalent-retraite
 p072-t078	13	1	4359200		prestation:minima-sociaux-allocations
 p072-t078	14	1	4196600		prestation:minima-sociaux
+p078-t332	*	*			exercice:2023 population:16-ans-ou-plus statut:realisation unite:pourcentage
+p078-t332	*	1			prestation:rsa situation:non-majore
+p078-t332	*	2			prestation:rsa situation:majore
+p078-t332	*	3			prestation:rsa
+p078-t332	*	4			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-80-pour-cent-ou-plus
+p078-t332	*	5			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-50-a-79-pour-cent
+p078-t332	*	6			prestation:allocation-adultes-handicapes
+p078-t332	*	7			prestation:allocation-de-solidarite-specifique
+p078-t332	*	8			prestation:minima-sociaux-d-insertion
+p078-t332	0	*			grandeur:taux-d-entree-dans-le-dispositif
+p078-t332	1	*			grandeur:taux-de-sortie-du-dispositif
+p078-t332	0	1	29		
+p078-t332	0	2	51		
+p078-t332	0	3	26		
+p078-t332	0	4	8		
+p078-t332	0	5	15		
+p078-t332	0	6	12		
+p078-t332	0	7	32		
+p078-t332	0	8	20		
+p078-t332	1	1	30		
+p078-t332	1	2	52		
+p078-t332	1	3	28		
+p078-t332	1	4	7		
+p078-t332	1	5	9		
+p078-t332	1	6	8		
+p078-t332	1	7	37		
+p078-t332	1	8	20		
 p080-t189	*	*			exercice:2023 statut:realisation
 p080-t189	*	1			grandeur:beneficiaires unite:allocataire
 p080-t189	*	3			grandeur:depense unite:euro
@@ -126,9 +153,141 @@ p080-t189	9	3	1000000	1000000
 p080-t189	10	1	10		
 p080-t189	10	3	0	1000000	
 p080-t189	11	3	31625000000	1000000	prestation:minima-sociaux
-p185-t245	*	*			exercice:2023 grandeur:taux-de-sortie statut:realisation unite:pourcentage
+p185-t245	*	*			exercice:2023 grandeur:taux-de-sortie population:16-58-ans statut:realisation unite:pourcentage
 p185-t245	8	2	26.6		prestation:rsa situation:non-majore
 p185-t245	8	3	22.6		prestation:rsa situation:majore
 p185-t245	8	4	26.1		prestation:rsa
 p185-t245	8	5	29.8		prestation:allocation-de-solidarite-specifique
 p185-t245	8	6	4.5		prestation:allocation-adultes-handicapes
+p185-t245	8	7	19.4		prestation:minima-sociaux-d-insertion
+p186-t505	*	*			exercice:2023 grandeur:taux-de-sortie statut:realisation unite:pourcentage
+p186-t505	*	1			prestation:rsa situation:non-majore
+p186-t505	*	2			prestation:rsa situation:majore
+p186-t505	*	3			prestation:rsa
+p186-t505	*	4			prestation:allocation-de-solidarite-specifique
+p186-t505	*	5			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-50-a-79-pour-cent
+p186-t505	*	6			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-80-pour-cent-ou-plus
+p186-t505	*	7			prestation:allocation-adultes-handicapes
+p186-t505	*	8			prestation:minima-sociaux-d-insertion
+p186-t505	0	*			population:16-ans-ou-plus
+p186-t505	1	*			population:16-58-ans
+p186-t505	2	*			population:59-ans-ou-plus
+p186-t505	0	1	27		
+p186-t505	0	2	23		
+p186-t505	0	3	26		
+p186-t505	0	4	31		
+p186-t505	0	5	8		
+p186-t505	0	6	6		
+p186-t505	0	7	7		
+p186-t505	0	8	20		
+p186-t505	1	1	27		
+p186-t505	1	2	23		
+p186-t505	1	3	26		
+p186-t505	1	4	30		
+p186-t505	1	5	5		
+p186-t505	1	6	4		
+p186-t505	1	7	5		
+p186-t505	1	8	19		
+p186-t505	2	1	27		
+p186-t505	2	3	27		
+p186-t505	2	4	35		
+p186-t505	2	5	32		
+p186-t505	2	6	12		
+p186-t505	2	7	18		
+p186-t505	2	8	24		
+p188-t261	*	*			exercice:2021 population:16-58-ans statut:realisation unite:pourcentage
+p188-t261	*	1			prestation:rsa situation:non-majore
+p188-t261	*	2			prestation:rsa situation:majore
+p188-t261	*	3			prestation:rsa
+p188-t261	*	4			prestation:allocation-de-solidarite-specifique
+p188-t261	*	5			prestation:allocation-adultes-handicapes
+p188-t261	*	6			prestation:minima-sociaux-d-insertion
+p188-t261	0	*			grandeur:taux-de-sortie
+p188-t261	1	*			grandeur:taux-de-sortie-vers-l-emploi
+p188-t261	2	*			grandeur:taux-de-sortie-vers-l-emploi-salarie
+p188-t261	3	*			grandeur:taux-de-sortie-vers-l-emploi-non-salarie
+p188-t261	5	*			grandeur:part-en-emploi-parmi-les-sortants
+p188-t261	0	1	27		
+p188-t261	0	2	23		
+p188-t261	0	3	26		
+p188-t261	0	4	29		
+p188-t261	0	5	5		
+p188-t261	0	6	20		
+p188-t261	1	1	14		
+p188-t261	1	2	12		
+p188-t261	1	3	14		
+p188-t261	1	4	15		
+p188-t261	1	5	1		
+p188-t261	1	6	10		
+p188-t261	2	1	12		
+p188-t261	2	2	11		
+p188-t261	2	3	12		
+p188-t261	2	4	14		
+p188-t261	2	5	1		
+p188-t261	2	6	9		
+p188-t261	3	1	3		
+p188-t261	3	2	1		
+p188-t261	3	3	2		
+p188-t261	3	4	2		
+p188-t261	3	5	0		
+p188-t261	3	6	2		
+p188-t261	5	1	53		
+p188-t261	5	2	53		
+p188-t261	5	3	53		
+p188-t261	5	4	53		
+p188-t261	5	5	28		
+p188-t261	5	6	51		
+p308-t095	*	*			grandeur:taux-de-sortie population:16-58-ans statut:realisation unite:pourcentage
+p308-t095	*	1			prestation:rsa serie:donnees-semi-definitives
+p308-t095	*	2			prestation:allocation-de-solidarite-specifique serie:donnees-semi-definitives
+p308-t095	*	3			prestation:allocation-adultes-handicapes serie:donnees-semi-definitives
+p308-t095	*	4			prestation:minima-sociaux-d-insertion serie:donnees-semi-definitives
+p308-t095	*	5			prestation:rsa
+p308-t095	*	6			prestation:allocation-de-solidarite-specifique
+p308-t095	*	7			prestation:allocation-adultes-handicapes
+p308-t095	*	8			prestation:minima-sociaux-d-insertion
+p308-t095	0	*			exercice:2018
+p308-t095	1	*			exercice:2019
+p308-t095	0	1	22.9		
+p308-t095	0	2	27.7		
+p308-t095	0	3	5.1		
+p308-t095	0	4	18.5		
+p308-t095	0	5	22.3		
+p308-t095	0	6	27.4		
+p308-t095	0	7	4.5		
+p308-t095	0	8	17.8		
+p308-t095	1	1	23.5		
+p308-t095	1	2	26		
+p308-t095	1	3	5.2		
+p308-t095	1	4	18.5		
+p308-t095	1	5	22.8		
+p308-t095	1	6	25.6		
+p308-t095	1	7	4.4		
+p308-t095	1	8	17.7		
+p308-t270	*	*			grandeur:taux-d-entree population:16-64-ans statut:realisation unite:pourcentage
+p308-t270	*	1			prestation:rsa serie:donnees-semi-definitives
+p308-t270	*	2			prestation:allocation-de-solidarite-specifique serie:donnees-semi-definitives
+p308-t270	*	3			prestation:allocation-adultes-handicapes serie:donnees-semi-definitives
+p308-t270	*	4			prestation:minima-sociaux-d-insertion serie:donnees-semi-definitives
+p308-t270	*	5			prestation:rsa
+p308-t270	*	6			prestation:allocation-de-solidarite-specifique
+p308-t270	*	7			prestation:allocation-adultes-handicapes
+p308-t270	*	8			prestation:minima-sociaux-d-insertion
+p308-t270	0	*			exercice:2018
+p308-t270	1	*			exercice:2019
+p308-t270	0	1	24.4		
+p308-t270	0	2	24.5		
+p308-t270	0	3	7.8		
+p308-t270	0	4	19.6		
+p308-t270	0	5	23.9		
+p308-t270	0	6	24.4		
+p308-t270	0	7	6.9		
+p308-t270	0	8	18.9		
+p308-t270	1	1	24.7		
+p308-t270	1	2	24.9		
+p308-t270	1	3	7.8		
+p308-t270	1	4	19.6		
+p308-t270	1	5	24.1		
+p308-t270	1	6	24.8		
+p308-t270	1	7	7.1		
+p308-t270	1	8	19		

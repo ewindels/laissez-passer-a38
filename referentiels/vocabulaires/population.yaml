@@ -102,3 +102,34 @@ valeurs:
     nom: Généralistes parmi les 20 % des médecins les plus aidés
   20-pour-cent-des-medecins-les-plus-aides-specialistes:
     nom: Spécialistes parmi les 20 % des médecins les plus aidés
+  16-ans-ou-plus:
+    nom: "16 ans ou plus"
+  16-58-ans:
+    nom: "16-58 ans"
+  59-ans-ou-plus:
+    nom: "59 ans ou plus"
+  16-64-ans:
+    nom: "16-64 ans"
+  foyers-eligibles:
+    nom: "Foyers éligibles à la prestation"
+  foyers-recourants:
+    nom: "Foyers recourants"
+  foyers-non-recourants:
+    nom: "Foyers non recourants"
+  foyers-eligibles-non-recourants:
+    nom: "Foyers simulés comme éligibles et non recourants"
+    # avant de retrancher les recourants non éligibles
+  foyers-recourants-non-eligibles:
+    nom: "Foyers recourants que la simulation ne juge pas éligibles"
+  beneficiaires-du-rsa:
+    nom: "Bénéficiaires du RSA"
+  demandeurs-d-emploi-hors-rsa:
+    nom: "Demandeurs d'emploi qui n'ont pas le RSA"
+  cadres-et-professions-intellectuelles-superieures:
+    nom: "Cadres et professions intellectuelles supérieures"
+  professions-intermediaires:
+    nom: "Professions intermédiaires"
+  employes:
+    nom: "Employés"
+  ouvriers:
+    nom: "Ouvriers"

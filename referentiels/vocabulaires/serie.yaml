@@ -5,3 +5,5 @@ absent: la série en cours
 valeurs:
   avant-rupture:
     nom: Ancienne série, avant la rupture
+  donnees-semi-definitives:
+    nom: "Données semi-définitives, avant les données définitives"

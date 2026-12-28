@@ -128,6 +128,67 @@ valeurs:
     nom: Taux d'entrée
   taux-de-sortie-hors-retraite:
     nom: Taux de sortie hors retraite
+  taux-de-non-recours:
+    nom: "Taux de non-recours"
+    # la part des foyers éligibles à une prestation qui ne la touchent pas
+  taux-de-non-recours-en-montant:
+    nom: "Taux de non-recours en montant"
+    # la part des droits qui n'est pas versée, faute de recours
+  part-de-recourants-non-eligibles:
+    nom: "Part de recourants non éligibles"
+    # parmi les foyers recourants, ceux que la simulation ne juge pas éligibles (« beta error »)
+  part-de-recourants-non-eligibles-en-montant:
+    nom: "Part des recourants non éligibles dans les montants versés"
+  nombre-de-foyers:
+    nom: "Nombre de foyers"
+  montant-des-droits-par-trimestre:
+    nom: "Montant des droits par trimestre"
+    # versés ou non : la population dit lesquels
+  montant-des-droits-par-mois:
+    nom: "Montant des droits par mois"
+    # versés ou non : la population dit lesquels
+  montant-mensuel-moyen-par-unite-de-consommation:
+    nom: "Montant mensuel moyen par unité de consommation"
+  taux-de-sortie-vers-l-emploi:
+    nom: "Taux de sortie vers l'emploi"
+    # la part des allocataires d'une fin d'année sortis des minima sociaux et en emploi un an après
+  taux-de-sortie-vers-l-emploi-salarie:
+    nom: "Taux de sortie vers l'emploi salarié"
+  taux-de-sortie-vers-l-emploi-non-salarie:
+    nom: "Taux de sortie vers l'emploi non salarié"
+  part-en-emploi-parmi-les-sortants:
+    nom: "Part en emploi parmi les sortants"
+  taux-d-entree-dans-le-dispositif:
+    nom: "Taux d'entrée dans le dispositif"
+    # y compris depuis un autre minimum social, à la différence de `taux-d-entree`
+  taux-de-sortie-du-dispositif:
+    nom: "Taux de sortie du dispositif"
+    # y compris vers un autre minimum social, à la différence de `taux-de-sortie`
+  taux-d-acces-a-l-emploi:
+    nom: "Taux mensuel moyen d'accès à l'emploi"
+    # les reprises d'emploi du mois, rapportées aux inscrits à Pôle emploi (catégories A et B) du mois d'avant
+  part-de-beneficiaires-dans-le-regime-principal:
+    nom: "Part de bénéficiaires dans leur régime principal"
+  part-de-beneficiaires-dans-un-regime-non-principal:
+    nom: "Part de bénéficiaires dans un régime non principal seulement"
+  part-de-non-beneficiaires:
+    nom: "Part de non-bénéficiaires"
+  repartition-des-beneficiaires:
+    nom: "Répartition des bénéficiaires"
+    # la part de chaque groupe dans l'ensemble des bénéficiaires
+  part-du-pib:
+    nom: "Part du PIB"
+    # la dépense, rapportée au produit intérieur brut
+  assiette-exoneree:
+    nom: "Assiette exonérée"
+  nombre-d-heures:
+    nom: "Nombre d'heures"
+  nombre-moyen-d-heures:
+    nom: "Nombre moyen d'heures"
+    # par salarié concerné, sur l'année
+  cout-par-annee-de-revenus:
+    nom: "Coût d'une dépense fiscale, par année de revenus"
+    # les Voies et moyens (grandeur `cout`) donnent le coût par année budgétaire
   # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
   # solde, emplois (ETPT), schema-d-emplois,
   # entrees, sorties, plafond, valeur-d-indicateur.
